@@ -99,15 +99,16 @@ Joint Operations Command Center, the alert brigades and trailed submarines), not
 ## 2. What the Seyari know (a reveal rung)
 - **[FIC, built on a REAL shift toward launch on warning]** The Seyari have watched China's nuclear force since its
   first test in 1964, as they watch everyone's. Paper orders can't be watched, but drills can: through 2026 they
-  watched brigades fire dummy rounds after a simulated CMC silence of a set number of hours.
+  watched brigades fire dummy rounds after a simulated CMC silence of a set number of hours. From that they judge that
+  sealed orders likely exist; they say so as a judgement, not a fact (Moshik).
 - **The mechanism, consistent with warhead custody:** warheads are held by the central storage base (Base 67, formerly
   Base 22; verify, Q-041) and issued on CMC order. So the 2026 change has two parts: (a) brigades on the new early
   warning alert keep a few missiles with warheads mated, with storage-base detachments co-located [how many are mated
   is CONTESTED in public reporting]; (b) the sealed order needs the brigade commander and his political commissar
   together, and opens only when the CMC is silent and attack warning is confirmed. The Party's dual command, the thing
   the Breakers call paralysis, is the lock on the envelope.
-- Mercer can't verify it, and neither can the reader at first. The proof comes later: a Keeper matches a Seyari detail
-  (a brigade, a date) to a buried NSA intercept nobody understood.
+- Mercer can't verify it, and neither can the reader. Confidence rises later, without proof: a Keeper matches a
+  Seyari detail (a brigade, a date) to a buried NSA intercept nobody understood.
 - **Why the Seyari can't simply stop it:** in the 1960s and 70s they shut down a few missiles in fixed silos (the book's version of the Malmstrom-type stories). They cannot stop dozens of launchers dispersed in tunnels
   plus submarines at sea in the same few minutes. They say so plainly: "We could stop some. Not enough." That honesty
   is what makes them believable, and it is what makes the strike unthinkable.
@@ -176,12 +177,12 @@ Each rung hurts one side, raises the rhetoric, and pushes a Breakers' estimate f
   race for good, because a world that knows the craft exist, and whose they are, can watch for anyone copying them. The detection network
   (race-motive's Baruch answer) gives both sides a way to verify.
 
-## 5. Open questions for Moshik
-1. The book's President is fictional, but the 2025-26 Iran war is real and happened under a real President. Proposed:
-   characters refer to "the Iran war" and "the strike that killed Khamenei" with no President named; the fictional
-   President's tenure is never dated. Alternative: fictionalize the Iran war too.
-2. Sealed orders: do the Seyari know this as fact (they watched), or do they only judge it likely? Fact is stronger;
-   judgement keeps more doubt for the Breakers to exploit.
+## 5. Decisions (Moshik, 2026-12-05)
+1. **The President is unnamed.** The real 2025-26 Iran war stays as background ("the Iran war", "the strike that killed
+   Khamenei"); no President is named, then or now.
+2. **The sealed orders are a judgement, not a fact.** The species watched the drills and judge the orders likely; they
+   cannot read paper. That leaves the Breakers room to dismiss it, and the Keepers' intercept match only raises
+   confidence, never proves it.
 
 ## Sources
 - Iran mosaic defence: The National, 5 Mar 2026 (Araghchi quotes from his Al Jazeera interview),

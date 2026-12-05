@@ -31,6 +31,15 @@ Scoring of candidate explanations against this map: `decisions/explanation-optio
 | E-18 | The present moment | established | Feb 2026: President orders file releases; batches May-June 2026; interagency UAP Governance Board and a science advisory council (Loeb) formed June 2026 (DefenseScoop) | Why the truth comes out now |
 | E-19 | Their behavior: watchful, rarely hostile | contested | No established case of UAP killing a person; frequent shadowing of aircraft and ships | Motive that fits observation without contact |
 | E-20 | The serious alternatives | established | Lomas, Case and Masters 2024, "The cryptoterrestrial hypothesis" (Philosophy and Cosmology 33): four variants of an Earth-hidden explanation; extraterrestrial; future-human; human programs | The book's answer must beat the obvious alternatives in the reader's mind |
+| E-21 | Sightings before 1947 | established (reports) | Foo fighters (1944-45), Scandinavian "ghost rockets" (1946), US airship wave (1896-97); older folklore | Either the phenomenon is older than the modern wave (and why it changed in 1947), or these are separate and mundane |
+| E-22 | High strangeness | claimed | Vallée's work; Skinwalker Ranch and the AAWSAP program's reported paranormal effects | Declared outside the answer (and why people report it), or explained |
+| E-23 | Physical harm | claimed | Cash-Landrum 1980 (radiation-like injuries); Colares, Brazil 1977 | Who or what hurt people, if anything; must square with E-19 |
+| E-24 | Shape variety | established (reports) | Discs, cigars, triangles (Belgium 1989-90, Phoenix 1997), orbs, Tic Tacs | Which shapes are the real core, and which are aircraft, drones, flares, balloons or misperception |
+| E-25 | Landmark military and radar cases | contested | Washington DC radar flap 1952; Tehran 1976 (F-4 systems failing); New Jersey drone flap 2024 | Each named case is placed in the answer (explained or mundane) |
+| E-26 | Occupant variety | folklore / claimed | Greys, "Nordics", "reptilians", contactee "space brothers" | Why one real people produces many reported types |
+| E-27 | Physical-evidence claims | claimed | "Metamaterials" acquired by TTSA; implant and soil-trace claims | Where these came from |
+| E-28 | Why so visible, if they hide | logic | Hidden for millennia, yet seen shadowing carriers, over missile fields, lit at night | Why the hiders are seen: what they must do in the open, and what our sensors changed |
+| E-29 | A secret across rival nations | logic | An 80-year secret held by more than one government; studies argue large conspiracies leak (e.g. Grimes 2016, PLOS ONE, to verify) | Who knows, how few, and why it leaks only as noise that the cover story absorbs |
 
 ## Rules for the book
 - Real cases are used accurately. Where a real case has a strong mundane explanation, the book acknowledges it.

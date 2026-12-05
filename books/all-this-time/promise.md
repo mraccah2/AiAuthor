@@ -48,19 +48,22 @@ non-fiction UFO readership (Graff, *The Age of Disclosure*). A reader finishes i
 to check, and finds they fit.
 
 ## Obligatory scenes and conventions
-Thriller (genres/thriller.md), tailored; the plan for each is set at the premise and spine stages.
-- [ ] Inciting event near 10% that forces the investigation and can't be ignored. It is tied to the mystery, not to unrelated politics.
-- [ ] A master villain or opposing force who wants the answer buried or misused, with a sincere reason.
-- [ ] Red herrings drawn from the real record (aliens from space, secret aircraft, hoaxes), each fairly debunked or kept.
-- [ ] Stakes become personal for the investigator (~20-25%).
-- [ ] A clock from Act II.
+Thriller (genres/thriller.md), tailored. Each line is the plan; premise and spine fill in who, where and when.
+- [ ] The central crime hasn't happened yet: the opening shows a threat to the answer itself, someone moving to bury, seize or destroy the hidden truth before the investigator can reach it.
+- [ ] Inciting event (~10%): a real-world anomaly that the investigator can't explain away, captured by evidence that can't be dismissed and then visibly suppressed.
+- [ ] A master villain or opposing force who wants the answer buried or misused, with a sincere reason (security, order, fear of what disclosure does).
+- [ ] MacGuffin: the physical proof (record, recording, specimen or witness) that would make the answer undeniable.
+- [ ] Red herrings from the real record: aliens from space, secret aircraft, hoaxes. Each is fairly tested and either debunked or folded into the answer.
+- [ ] Stakes become personal (~20-25%): someone the investigator loves, or the investigator's own past, is caught up in the cover story.
+- [ ] Hero learns the villain's goal (~50%), the same turn that delivers the midpoint piece of the answer.
+- [ ] Clock from Act II: a deadline after which the proof is destroyed, sealed or used.
 - [ ] Power imbalance: one investigator against institutions with eighty years of practice at hiding things.
-- [ ] Dramatic irony where it helps.
-- [ ] Speech in praise of the villain.
-- [ ] Hero becomes the victim.
-- [ ] Hero at the mercy of the villain, decided by the hero's gift.
-- [ ] False ending.
-- [ ] Justice prevails or fails.
+- [ ] Dramatic irony: short opposing-force POV chapters show the burial in progress.
+- [ ] Speech in praise of the villain: someone who knows the opposing force explains why it is good at this and why it believes it is right (Act I).
+- [ ] Hero becomes the victim: the cover-story machine turns on the investigator (discredited, ridiculed, stripped of access).
+- [ ] Hero at the mercy of the villain: a face-off decided by the investigator's gift, and that gift is understanding the evidence.
+- [ ] False ending: the truth seems out or safe, then the cover story re-forms around it.
+- [ ] Justice prevails or fails: what the public record finally says.
 
 Explanation overlay:
 - [ ] Evidence map covered.

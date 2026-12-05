@@ -20,3 +20,11 @@ Scored by a separate pass that read only `promise.md`, `rubrics/0-promise.md` an
 
 ## Still open
 - Comps: swapped The Mountain in the Sea and Shroud for Follett's *Never* (2021) and Jacobsen's *Nuclear War: A Scenario* (2024). Recency is still thin (two of five from 2024+); Moshik to confirm.
+
+---
+# Gate 0 re-score after the reset (2026-12-05)
+Critic pass on the rewritten promise: 1 FAIL (obligatory scenes had no one-line plans; MacGuffin and "hero learns the
+villain's goal" missing); WEAK on comps (one nonfiction) and on the explanation item (answer not yet chosen; evidence map
+gaps). Fixed: one-line plans for every scene, MacGuffin and ~50% goal added; evidence map extended E-21 to E-29;
+explanation options rescored with the X7 rival and the five strongest objections answered in plan. Still WEAK: comps;
+the answer awaits Moshik's choice.

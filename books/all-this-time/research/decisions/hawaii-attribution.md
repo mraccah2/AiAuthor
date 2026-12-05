@@ -5,11 +5,17 @@ plausibility map. Every clue in the book must fit at least two of the credible o
 an implausible one (D as fact, E). Rusk's guilt comes from what he does after the strike (how he uses it, what evidence
 he buries or misreads), not from who fired.
 
-**Update, Moshik 2026-12-05: North Korea is the most plausible launcher.** Reading: the reader still never gets proof,
-but North Korea is the author's truth and the evidence leans its way while Washington blames China. The 2026 objection
-(no North Korean boat can reach Hawaii) is answered by the nuclear-powered submarine North Korea showed in Dec 2025
-(F-013), placed at sea by the book's year. A land-based ICBM is ruled out: satellites would name the sender at once
-(F-014, F-007). See X-001 in `extrapolations.md` for the leap, the expert objection and the answer.
+**Update, Moshik 2026-12-05: two live candidates, North Korea (D2) and a rogue or cut-off Chinese submarine (B).**
+The reader never gets proof. The book is built so the evidence fits both, and both survive an expert reader:
+- D2, North Korea's nuclear submarine (F-013, X-001): opportunistic strike during the US-China war; a sea launch hides
+  the sender. A land ICBM is ruled out because satellites would name the sender at once (F-014, F-007).
+- B, a Chinese boat out of contact (F-004, F-005): fires under wartime predelegation after being hunted. Beijing's
+  denial is sincere either way.
+
+Clue design: one sea launch from open western Pacific water both navies could reach; US tracking lost the North Korean
+boat days before and was prosecuting Chinese boats nearby; satellites give an approximate launch point only; forensics
+take weeks and the book ends before they settle it (or their result stays classified). Each hypothesis gets a sincere
+champion in the story. Rusk's sin is choosing one (China) and burying what supports the other.
 
 Moshik's test: believability is key. The answer must survive a reader who knows nuclear forces. The public
 record in the book may keep saying "we don't know", but the reader learns the truth.

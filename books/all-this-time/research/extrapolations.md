@@ -24,6 +24,6 @@ One entry per speculative leap. The line between real and invented must always b
 - Strongest expert objection: a first North Korean SSBN would be noisy, untested and tracked from the pier; and Kim would not risk annihilation.
 - In-world answer: tracking was pulled south to the Taiwan fight, a known cost of war; the regime bets that a single shot from open water will be blamed on China, and the book never proves either way whether the bet was Kim's or a commander's.
 - What the book must never claim: real range, real readiness dates or a real patrol of the boat; that any of this happened.
-- Rules this creates: the book's year must be late enough for the boat to be at sea (decide at the premise stage). The evidence on the page must still fit China.
+- Rules this creates: the book's year must be late enough for the boat to be at sea (decide at the premise stage). The evidence on the page must fit a cut-off Chinese submarine equally well.
 - Where the reader learns it: never confirmed (promise decision 2). The reader sees the US lose the North Korean boat early; experts in the story raise it; the public record says "we don't know".
 - Hardness: plausible.

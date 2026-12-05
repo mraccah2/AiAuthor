@@ -77,9 +77,9 @@ understands it.
    already running on page one, and the strike (or a first public blow pointing to it) lands near 10%.
 2. The Hawaii launch stays unknown, to the public and to the reader (Moshik, decision card, 2026-12-05; this
    replaces the earlier "real answer" note). Believability still rules: the evidence on the page must fit more than one
-   credible launcher, and no clue may point to an implausible one. Moshik's update: North Korea is the most plausible
-   launcher and the author's truth (its new nuclear submarine at sea, see extrapolation X-001), while Washington blames
-   China; the reader never gets proof. See `research/decisions/hawaii-attribution.md`.
+   credible launcher, and no clue may point to an implausible one. Moshik's update: two live candidates, North Korea's new
+   nuclear submarine (extrapolation X-001) and a rogue or cut-off Chinese submarine. The evidence fits both; Washington
+   blames China; the reader never gets proof. See `research/decisions/hawaii-attribution.md`.
 3. Add short Rusk POV chapters (about 1,000-1,500 words) from Act I onward, each moving his plan while Mercer
    doesn't know. Rusk is sincere and capable.
 4. 90,000 words, about 60 chapters averaging 1,500 words.

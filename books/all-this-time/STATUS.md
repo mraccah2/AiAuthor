@@ -19,9 +19,11 @@ Only the author sets PASSED.
 2026-12-05 · 0 · Claude scored (separate critic): no FAIL; WEAK on comps, reader promise, obligatory-scene plans. Promise and scene plans revised; comps still WEAK. See review/gate-0-promise.md. Awaiting Moshik's sign-off.
 2026-12-05 · 0 · Moshik chose: Hawaii launcher stays unknown to the reader (promise decision 2 updated).
 2026-12-05 · 0 · PASSED — Moshik signed off.
+2026-12-05 · 1 · Moshik chose P1. Two critic passes (1 FAIL then 0 FAIL); fixes applied; see review/gate-1-premise.md. Awaiting sign-off.
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->
+2026-12-05 · Mercer is on leave with Leah on Molokai before Christmas when the strike hits; Kai is on Oahu; his commander calls him in to lead attribution (Moshik) · premise.md, Q-016
 2026-12-05 · Leah and Kai no longer live in Aiea; they live on another island (Molokai or Maui) and survive the Hawaii strike, hurt by it (Moshik) · promise.md, research/questions.md Q-009
 
 ## Waivers

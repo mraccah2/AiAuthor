@@ -22,6 +22,7 @@ Seeded 2026-12-05 from the 2026 story bible; refine at the premise stage.
 | Q-014 | technology | What could a hidden, advanced but bounded technology believably do against ballistic missiles (boost, midcourse, terminal), what must it fail at, and which real physics and detection timelines must it respect? | Midpoint interceptions; X-002 | load-bearing | open | |
 | Q-015 | institutions | How do officers in an operations center treat an ambiguous or unlawful authorization (UCMJ duty to refuse, order verification, chain of command), and what would make them stand down? | Climax | load-bearing | open | |
 | Q-016 | logistics | Getting from Molokai to a working command after a nuclear strike on Oahu: airfields (Molokai, Kalaupapa), military pickup, airspace closure, where an attribution cell would sit (Washington, or a Hawaii or mainland site if Oahu commands are hit), travel times and comms on the way. | Catalyst chapters | load-bearing | open | |
+| Q-017 | institutions | Would a US-China nuclear exchange limited to military targets stay limited, and what would follow in the next days (casualties, markets, public order, de-escalation channels)? | Midpoint aftermath; Act III | load-bearing | open | |
 
 Priority:
 - load-bearing — the premise or climax fails if the answer is wrong.

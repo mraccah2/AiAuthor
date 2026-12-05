@@ -46,7 +46,7 @@ wonder of first contact, and a page-turner pace.
 - [ ] Clock — visible from Act II and tightening (crisis clock, then the CINDER release window).
 - [ ] Power imbalance — one officer against a compartmented system and a hawk with presidential cover.
 - [ ] Dramatic irony — Rusk POV lets the reader see the threat before Mercer does.
-- [ ] Speech in praise of the villain (Act I, before the strike) — someone who served with Rusk, likely Hale, tells Mercer how capable and how sincere Rusk is.
+- [ ] Speech in praise of the villain (Act I, ~15%, after the strike; changed at stage 1 because Mercer is on leave before it) — someone who served with Rusk, likely Hale, tells Mercer how capable and how sincere Rusk is.
 - [ ] Hero becomes the victim — Mercer loses clearance, is hunted or detained before the climax.
 - [ ] Hero at the mercy of the villain — Mercer and Rusk face to face, Mercer's specific gift decides it (not the President alone). The gift is set at stage 3 (characters); working idea: he reads what a document leaves out, the skill he once failed to use.
 - [ ] False ending — the stand-down appears to hold, then the threat returns.

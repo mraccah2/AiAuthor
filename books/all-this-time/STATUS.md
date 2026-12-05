@@ -2,8 +2,8 @@
 
 | # | Stage | State | Signed off | Notes |
 |---|-------|-------|-----------|-------|
-| 0 | Promise | in review | | REOPENED 2026-12-05: rewritten around the UFO explanation |
-| 1 | Premise | not started | | Reset; old P1 archived in research/decisions/. Waits on the explanation decision |
+| 0 | Promise | PASSED | Moshik, 2026-12-05 | Rewritten around the UFO explanation (Subterrestrial Hypothesis) |
+| 1 | Premise | open | | Reset; old P1 archived in research/decisions/. New options being generated |
 | 2 | Story bible | not started | | |
 | 3 | Characters | not started | | |
 | 4 | Spine | not started | | |
@@ -23,6 +23,8 @@ Only the author sets PASSED.
 2026-12-05 · 0 · Moshik chose: Hawaii launcher stays unknown to the reader (promise decision 2 updated).
 2026-12-05 · 0 · PASSED — Moshik signed off.
 2026-12-05 · 1 · Moshik chose P1. Two critic passes (1 FAIL then 0 FAIL); fixes applied; see review/gate-1-premise.md. Awaiting sign-off.
+2026-12-05 · 0 · Moshik added: they are ahead because they were smarter from the start, their environment pushed them harder, and they never reset; 1,000+ year technology lead.
+2026-12-05 · 0 · PASSED (reworked promise) — Moshik: "The premise is correct." Stage 1 opened.
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->

@@ -1,0 +1,5 @@
+id,domain,claim,status,source_ids,confidence,load_bearing,scenes,world_rules,extrapolation_id,last_verified,notes
+F-001,geography,The dock is 3 km from the base,established,SRC-001,high,yes,S-01,,,2026-12-05,
+F-002,procedure,Launch needs two officers,established,SRC-002,high,no,,,,,
+F-003,science,Hominids adapted to low light,extrapolation,SRC-001,medium,yes,,,X-002,,
+F-004,vibes,Whatever,maybe,,,,,,,,

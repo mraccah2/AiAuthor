@@ -1,0 +1,8 @@
+kind,text,context,domain_guess,register_match,verdict,note
+acronym,SIGINT,km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,jargon,,,
+rank_or_title,Colonel Hart,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,institutions,,,
+number_unit,3 km,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SI,logistics,F-001,,
+number_unit,0400 hours,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,logistics,,,
+clock_time,0400 hours,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,logistics,,,
+proper_noun,Pier Nine,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,geography,,,
+proper_noun,Hart,Ana Reyes ran 3 km to Pier Nine. Colonel Hart waited at 0400 hours with the SIGINT team.,geography,,,

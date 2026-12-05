@@ -66,8 +66,14 @@ Stages 6 and 7 have rubrics; drafting and revision skills come after the plannin
 11. **Know the line between real and invented.** Every claim the prose presents as real must trace to an established or contested fact. Tier 4-5 sources support what characters believe, never what the narrative asserts. Never invent a citation; mark unknowns as unverified and raise a research question.
 12. **Authenticity is reviewed, not assumed.** Drafting invents details. No chapter is done until its authenticity review passes and the author signs off.
 13. **Tension before everything.** A scene that scores below the bar is rewritten or cut, never excused. Score blind to the plan.
+14. **Each book lives in its own folder, in git.** Everything for a book (research, sources and notes, canon, outlines,
+    drafts, reviews, decisions) is written under `books/<slug>/` and committed and pushed to the remote. Google Drive
+    and chat are never the source of truth: import anything useful from them into the book folder (as `legacy/` or
+    research notes), and record where it came from. Commit at the end of every working session.
 
 ## Starting a new book
+
+Each book gets its own folder, `books/<slug>/`, holding everything for that book. It is committed and pushed.
 
 ```
 cp -r templates books/<slug>/_templates   # reference copies

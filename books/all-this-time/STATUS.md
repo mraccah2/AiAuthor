@@ -17,6 +17,7 @@ Only the author sets PASSED.
 ## Gate log
 <!-- date · stage · result · one line -->
 2026-12-05 · 0 · REOPENED by Moshik: the book's big promise is a believable, coherent explanation of the UFO mystery, not a political drama; nothing from the original story must be kept. Promise rewritten; evidence map and explanation options added.
+2026-12-05 · 0 · Moshik chose the answer: X5 (hidden Earth-born people + cover story). Promise awaiting sign-off.
 2026-12-05 · 0 · Claude scored (separate critic): no FAIL; WEAK on comps, reader promise, obligatory-scene plans. Promise and scene plans revised; comps still WEAK. See review/gate-0-promise.md. Awaiting Moshik's sign-off.
 2026-12-05 · 0 · Moshik chose: Hawaii launcher stays unknown to the reader (promise decision 2 updated).
 2026-12-05 · 0 · PASSED — Moshik signed off.

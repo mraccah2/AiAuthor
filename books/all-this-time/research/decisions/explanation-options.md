@@ -1,6 +1,6 @@
 # Decision: what is the answer to the UFO mystery?
 
-Status: **options for Moshik** (2026-12-05). This is the book's central decision. Premise, characters and plot come after it.
+Status: **DECIDED by Moshik, 2026-12-05: X5.** This is the book's central decision. Premise, characters and plot come after it.
 
 Test: `research/evidence-map.md` (E-01 to E-20). Scores per feature:
 - A means it accounts for the feature naturally.

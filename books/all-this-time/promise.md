@@ -28,8 +28,9 @@ tense: past
   - A reveal ladder that is the book's spine. Each act turn gives a piece of the answer that reframes earlier evidence.
   - The full "click" lands late, when the whole real record suddenly makes sense.
   - The climax turns on the answer itself.
-- **The answer:** chosen at `research/decisions/explanation-options.md` (recommended: X5, a hidden Earth-born people
-  buried under a human cover story).
+- **The answer (Moshik, 2026-12-05): X5.** A hidden Earth-born people, descended from an offshoot of the human
+  lineage, buried under a government cover story that uses the alien myth. Most of the record is mundane or deliberate
+  deception. See `research/decisions/explanation-options.md` for the scoring and the five objections the book must answer.
 
 ## Reader promise
 The first believable answer to the UFO mystery, one that fits the real record from 1947 to the 2026 file releases,

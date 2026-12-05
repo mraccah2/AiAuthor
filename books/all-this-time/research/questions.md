@@ -15,6 +15,7 @@ Seeded 2026-12-05 from the 2026 story bible; refine at the premise stage.
 | Q-007 | geography | Aiea and the Pearl Harbor area: distances, sightlines, sirens and alert systems, what residents would see and hear | Leah and Kai; Hawaii strike scenes | supporting | open | |
 | Q-008 | jargon | How do intelligence analysts and national-security staff actually speak in briefings (terms, acronyms, register)? | Mercer, Rusk, Hale voice sheets | supporting | open | |
 | Q-009 | science | What would a family on Molokai or Maui (100-165 km from an Oahu airburst) see, hear and suffer: flash and cloud visibility by day or night, flash blindness risk, fallout drift with trade winds, power and phone outages, interisland flights and ferries, and what would happen to someone of theirs who was on Oahu that day? | Leah and Kai see the strike and are hurt by it; Mercer can't reach them | load-bearing | open | |
+| Q-010 | institutions | After a nuclear strike on US soil with an unknown launcher, could a President credibly hold retaliation for about 72 hours pending attribution? Who would push, who would resist, and what would the process look like (NSC, STRATCOM, IC attribution cell)? | Premise P1 clock; Rusk vs Mercer | load-bearing | open | |
 
 Priority:
 - load-bearing — the premise or climax fails if the answer is wrong.

@@ -17,6 +17,7 @@ Only the author sets PASSED.
 ## Gate log
 <!-- date · stage · result · one line -->
 2026-12-05 · 0 · Claude scored (separate critic): no FAIL; WEAK on comps, reader promise, obligatory-scene plans. Promise and scene plans revised; comps still WEAK. See review/gate-0-promise.md. Awaiting Moshik's sign-off.
+2026-12-05 · 0 · Moshik chose: Hawaii launcher stays unknown to the reader (promise decision 2 updated).
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->

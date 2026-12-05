@@ -36,7 +36,7 @@ Shelved with political and techno-thrillers (front table next to Brown, Flynn, A
 wonder of first contact, and a page-turner pace.
 
 ## Obligatory scenes and conventions (from genres/thriller.md, tailored)
-- [ ] Inciting crime pointing to a master villain (~10%) — depends on research/decisions/hawaii-attribution.md (recommended: an unordered Chinese launch provoked by the anti-submarine campaign Rusk champions, so the crime points back to him). A public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
+- [ ] Inciting crime pointing to a master villain (~10%) — the launcher stays unknown, so the crime points to Rusk through what he does with it (how he uses the strike and what evidence he buries), not through who fired. A public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
 - [ ] MacGuffin — what Rusk wants (control of, or a strike on, the hidden people); Mercer learns it near the midpoint.
 - [ ] Red herrings — foreign-technology explanations, black-program rivalry, crash lore.
 - [ ] Stakes become personal (~20-25%) — Mercer learns that Leah or Kai was on Oahu that day, or can't rule it out, and still can't reach them.
@@ -75,9 +75,10 @@ understands it.
 ## Decisions (Moshik, 2026-12-05)
 1. Keep the Taiwan war and the Hawaii nuclear strike as the public spine, but move the danger forward: the war is
    already running on page one, and the strike (or a first public blow pointing to it) lands near 10%.
-2. The Hawaii launch gets a real answer the reader learns, even if the public record keeps "We don't know".
-   Believability is the test: the answer must survive an expert reader. See
-   `research/decisions/hawaii-attribution.md` (analysis in progress; final choice at the premise stage).
+2. The Hawaii launch stays unknown, to the public and to the reader (Moshik, decision card, 2026-12-05; this
+   replaces the earlier "real answer" note). Believability still rules: the evidence on the page must fit more than one
+   credible launcher (an unordered Chinese boat, a Beijing order, a Russian catalytic strike), and no clue may point to
+   an implausible one. North Korea works only as an early wrong rumor. See `research/decisions/hawaii-attribution.md`.
 3. Add short Rusk POV chapters (about 1,000-1,500 words) from Act I onward, each moving his plan while Mercer
    doesn't know. Rusk is sincere and capable.
 4. 90,000 words, about 60 chapters averaging 1,500 words.

@@ -1,6 +1,9 @@
 # Decision: who launched the missile at Hawaii?
 
-Status: **recommendation, awaiting Moshik** (2026-12-05). Feeds the premise (stage 1) and canon.
+Status: **DECIDED by Moshik, 2026-12-05: the launcher stays unknown to the reader.** The analysis below is kept as the
+plausibility map. Every clue in the book must fit at least two of the credible options (A, B, C) and must not point to
+an implausible one (D as fact, E). Rusk's guilt comes from what he does after the strike (how he uses it, what evidence
+he buries or misreads), not from who fired.
 
 Moshik's test: believability is key. The answer must survive a reader who knows nuclear forces. The public
 record in the book may keep saying "we don't know", but the reader learns the truth.
@@ -35,7 +38,7 @@ Scores are 1 (weak) to 5 (strong).
 | D | North Korea | 1 | 3 | 1 | 2 | No platform reaches Hawaii. Keep it as the first wrong rumor. |
 | E | A US or Rusk false flag | 2 | 1 | 1 | 2 | Permissive action links, two-person control and the scale of the conspiracy make it cartoonish. It also breaks "Rusk is sincere". |
 
-## Recommendation: B, a Chinese submarine that fired without Beijing's order
+## Earlier recommendation (not chosen): B, a Chinese submarine that fired without Beijing's order
 
 **What happened.**
 1. In the first weeks of the war, US anti-submarine forces hunt Chinese attack submarines near the First Island Chain.

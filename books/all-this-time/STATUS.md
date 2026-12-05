@@ -35,6 +35,7 @@ Only the author sets PASSED.
 2026-12-05 · Leah and Kai no longer live in Aiea; they live on another island (Molokai or Maui) and survive the Hawaii strike, hurt by it (Moshik) · promise.md, research/questions.md Q-009
 2026-12-05 · The species is named the Seyari again (Moshik). The hero's job is AARO field operations, but the book follows one credible sighting he won't drop; scrutiny and danger rise with each discovery; the last rungs of the answer come from the Seyari themselves (Moshik) · premise.md
 2026-12-05 · Disclosure motive D2 (Moshik): one department (the Breakers, a legacy compartment) secretly broke the arrangement with the Seyari; another (the Keepers, NSC-tied) holds it; the hero (AARO) discloses with the Seyari's blessing to stop a secret war · premise.md, research/decisions/disclosure-motive.md
+2026-12-05 · Protagonist named Mercer. Breakers = Air Force waived SAP + contractor + CIA retrieval side, AI-cracked field propulsion, hunter craft for a disarming strike on China; Seyari can't stop it quietly (and the hunters can find enclaves); Keepers = diplomat (State/INR, NSC channel) + physicist + the Seyari (Moshik brief; design proposal reviewed) · premise.md, research/decisions/breakers-design.md, extrapolations X-003
 
 ## Waivers
 <!-- date · stage · what was skipped · author's reason -->

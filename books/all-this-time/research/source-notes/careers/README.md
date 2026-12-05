@@ -39,7 +39,7 @@ Four deep-research tracks (about 32,000 words, about 200 sources), each with sou
    saucer program, until a spring 2023 memo stopped it. A real instance of the government using the alien story as
    cover, which is our book's exact mechanism. (track B)
 7. **The Rush case (Oct 2026, DOJ):** a former CIA senior executive pleaded guilty to inventing a special access
-   program and taking about $194M. No UAP link, but proof that a fake compartment can run for years. (track B)
+   program and taking about $194M. No UAP link, but proof that a senior official can invent a compartment and be believed (how long it ran is not public). (track B)
 8. **Reprisal is paperwork first:** clearance reviews, released medical records (Grusch), blacklisting (Borland),
    an Air Force OSI inquiry (Elizondo), records destroyed on schedule (Nuccetelli). (tracks B, C)
 9. **How they talk:** they refuse by naming the room where they could answer ("I would prefer to address that in a

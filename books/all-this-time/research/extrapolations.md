@@ -34,3 +34,11 @@ One entry per speculative leap. The line between real and invented must always b
 - Where the book departs: Seyari craft can intercept some ballistic missiles in flight.
 - Limits already decided: partial success only; they lose craft; they cannot save the climax; rules planted before the midpoint.
 - Hardness: target plausible, currently hand-waved.
+
+## X-003 — Field propulsion ("anti-gravity") from reverse-engineered Seyari hardware, cracked with AI (2026-12-05)
+- Leap: craft that move through air and water without slowing, by a field effect, built by humans from Seyari
+  hardware with AI-designed models on national-lab compute.
+- Strongest expert objection: no known physics supports it (NASA Breakthrough Propulsion Physics found no path;
+  the Alcubierre metric needs negative energy; Podkletnov never replicated). See research/source-notes/breakers-home.md.
+- Rules the book must state before it matters: Seyari rules and limits first; the human copy is cruder, unsafe and
+  breaks some of them. Status: invention.

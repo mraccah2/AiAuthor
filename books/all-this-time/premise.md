@@ -61,15 +61,17 @@ The truth reaches the public when the man chosen to be the cover's honest face r
 
 ## The opponent (working sketch): one department against another (Moshik, 2026-12-05: D2)
 Full shape: `research/decisions/disclosure-motive.md`.
-- **The Breakers** (main opponent): a legacy compartment inside an intelligence agency, with its contractor, that has
-  secretly broken the old arrangement with the Seyari: chasing their technology, taking what it should not, and
-  planning a covert breach of an entrance. Its director is sincere: a species a thousand years ahead cannot be
-  trusted, and America needs leverage before a rival gets it. Her tools rise with each thing he discovers:
-  classification, surveillance, discrediting, pressure on his daughter, then deniable contractors (former special
-  operators like him). She routes the sea case to him on purpose: his daughter makes him controllable, and his honest
-  "nothing found" protects her program.
-- **The Keepers:** a tiny office tied to the White House and NSC that holds the arrangement (concealment on both
-  sides). They oppose him at first because they want secrecy too; later they need him.
+- **The Breakers** (main opponent): a decades-old Air Force waived special access program, with its hardware at a
+  fictional prime contractor and its retrieval side in CIA's science directorate. Since 2021, AI on national-lab
+  compute has cracked field propulsion from Seyari hardware; 8-12 autonomous transmedium hunter craft now exist. They
+  urge the President toward a disarming strike on China (missiles, bombers and submarines) before 2030, framed with
+  the real dispute over China's silos. The same hunters can find Seyari enclaves. Their director is sincere: a
+  species a thousand years ahead cannot be trusted, and America needs leverage before a rival gets it. Her tools
+  rise with each thing Mercer discovers: classification, surveillance, discrediting, pressure on his daughter, then
+  deniable contractors. Full design: `research/decisions/breakers-design.md`.
+- **The Keepers:** the diplomacy and science side that has been in contact with the Seyari for years: a State
+  Department intelligence officer who runs the NSC contact channel, and a retired national-lab physicist. They want
+  secrecy too, so they oppose him at first; later they, Mercer and the Seyari work together to stop the weapon.
 - **The Seyari** keep their own alien mask. When they learn the Breakers have betrayed them, they prepare to defend
   themselves.
 - Why disclosure is right: public knowledge is the only check on a secret war one department is starting without the

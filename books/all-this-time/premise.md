@@ -59,13 +59,23 @@ The truth reaches the public when the man chosen to be the cover's honest face r
   decides the face-off. His special-forces training keeps him alive long enough to use it once the conflict turns
   kinetic. His flaw: he trusts the chain of command he served all his life.
 
-## The opponent (working sketch)
-The director of the legacy compartment. Sincere: she believes disclosure means a war humanity loses. Her tools rise
-in steps, each one a reaction to something he has discovered: classification, surveillance, discrediting, legal
-pressure on his daughter, and, when he gets too close, deniable contractors (former special operators like him).
-She routes the sea case to his cell on purpose, because his daughter recorded it, which makes him controllable.
-The species keeps its own alien mask too, so he is pushing against two concealments. Short chapters from her side
-show the burial in progress (dramatic irony).
+## The opponent (working sketch): one department against another (Moshik, 2026-12-05: D2)
+Full shape: `research/decisions/disclosure-motive.md`.
+- **The Breakers** (main opponent): a legacy compartment inside an intelligence agency, with its contractor, that has
+  secretly broken the old arrangement with the Seyari: chasing their technology, taking what it should not, and
+  planning a covert breach of an entrance. Its director is sincere: a species a thousand years ahead cannot be
+  trusted, and America needs leverage before a rival gets it. Her tools rise with each thing he discovers:
+  classification, surveillance, discrediting, pressure on his daughter, then deniable contractors (former special
+  operators like him). She routes the sea case to him on purpose: his daughter makes him controllable, and his honest
+  "nothing found" protects her program.
+- **The Keepers:** a tiny office tied to the White House and NSC that holds the arrangement (concealment on both
+  sides). They oppose him at first because they want secrecy too; later they need him.
+- **The Seyari** keep their own alien mask. When they learn the Breakers have betrayed them, they prepare to defend
+  themselves.
+- Why disclosure is right: public knowledge is the only check on a secret war one department is starting without the
+  other. The Seyari bless his disclosure and set its terms (that they exist and what was done to them; not where,
+  how many, or what they can do). He acts for everyone involved.
+- Short chapters from the Breakers' side show the betrayal in progress (dramatic irony).
 
 ## Stakes
 | Layer | What can be lost | Who the reader sees lose it |
@@ -107,7 +117,8 @@ Each sentence carries a rung of the answer; each kinetic beat answers a discover
    re-frames it as the alien story (false ending), and he pushes it the last step by refusing the deal for his
    daughter, with her consent; the "click" lands as the whole real record falls into place, and the world learns it
    shares the Earth with a species far more advanced than itself (rung 5: the whole answer).
-   Guardrail: the Seyari tell him; they do not act for him. Disclosure is his choice and his act (no deus ex machina).
+   Guardrail: the Seyari tell him and consent; they do not act for him. Disclosure is his choice and his act (no deus
+   ex machina). The war stays a threat the disclosure prevents, never a set piece.
 
 ## Opening five chapters (plan for the higher bar)
 1. The encounter, from his daughter's station in the sonar room, live and dangerous (the boat is shadowed).

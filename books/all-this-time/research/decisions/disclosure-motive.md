@@ -1,6 +1,26 @@
 # Decision: why disclosure happens, and why the hero is right to drive it
 
-Status: OPTIONS, awaiting Moshik (2026-12-05).
+Status: **DECIDED by Moshik, 2026-12-05: D2**, "especially if it's one government department vs. another."
+
+## The chosen shape (proposal for the bible stage)
+- **The Keepers.** A tiny office that holds the old arrangement with the Seyari: concealment on both sides,
+  non-interference. Grounded in a real shape: Elizondo's office managed a special access program for the White House
+  and NSC, and its mission is still redacted (careers dossier, track A). They want secrecy kept, so at first they
+  oppose the hero too.
+- **The Breakers.** A legacy compartment inside an intelligence agency, with its contractor, that has secretly broken
+  the arrangement: trying to seize Seyari technology, taking material it should not, and planning a covert breach of
+  an entrance. Grounded in real shapes: Grusch's alleged contractor-held programs, "Yankee Blue" (fake saucer
+  briefings to new program commanders), and the Rush case (a fabricated SAP that ran for years). Their director is
+  the main opponent. Her sincere reason: a species a thousand years ahead cannot be trusted; America needs leverage
+  before a rival gets it.
+- **The hero** (AARO, a third department) pulls the string and finds both. The Breakers try to kill him; the Keepers
+  try to silence him, then need him. The Seyari are preparing to defend themselves. Public knowledge is the only check
+  on a secret war that one department is starting without the other, so the Seyari bless his disclosure. He acts for
+  everyone: the Seyari, the public, and the part of his own government that kept its word.
+- **D4 as terms:** the Seyari decide what is said (that they exist, what they are, what was done to them) and what is
+  kept (where, how many, what they can do).
+- **Guardrail:** Moshik ruled out a war plot. The war stays a threat that the disclosure prevents, never a set piece.
+
 Moshik: "the Seyari don't want to be known. The government agreed to that and wants to keep it a secret. Why would he
 force disclosure against their will? He needs to be operating for good, not do something that hurts everyone involved."
 

@@ -76,11 +76,16 @@ later electric light, not total darkness. That selects for large low-light eyes 
 lenses, visors or a nictitating membrane. Hyper-neoteny, a large cranium (medicine removed the birth-canal limit),
 a small gracile body and pale skin. After they could edit their own biology, form also follows function.
 
-**Why they are ahead (the Hardware Plateau).** No reset, ever: tens of thousands of years of unbroken continuity.
-Metallurgy about 30,000 BP, cultivation about 20,000 BP, electricity about 15,000 BP, then a long plateau. Computing
-about 2000 BC, AGI about 500 BC, then fusion, and gravitics and transmedium flight about AD 1000. Their advantage is
-continuity first and a modest intelligence edge second (author convention: mean 115 on a human-normed scale; never
-stated in dialogue).
+**Why they are ahead (Moshik, 2026-12-05).** Three causes that compound over 50,000 years:
+- They were more intelligent to begin with (founders about 105-110, today about 115 on a human-normed scale; author
+  convention, never stated in dialogue).
+- Their environment pushed them harder: life underground made air, light, water, food and excavation engineering
+  problems from the start, so necessity drove invention.
+- Continuity: no collapse and no reset, ever. Metallurgy about 30,000 BP, cultivation about 20,000 BP, electricity
+  about 15,000 BP, then a long Hardware Plateau; computing about 2000 BC, AGI about 500 BC, then fusion, and gravitics
+  and transmedium flight about AD 1000.
+- Result: today they are more than a thousand years ahead of us in technology. The book shows that gap through what
+  their craft and systems can do, with stated limits, not through speeches.
 
 **Their genes.** No interbreeding. One-way sampling of human genetic material, folded in by controlled editing to
 keep their small population healthy. Nothing flows back to us. (The old story's "blood banks since 1954" route is
@@ -141,7 +146,8 @@ investigator's own disbelief, broken down by evidence.
 
 1. **Technology gap.** A small population outflies the Navy. Planned answer (Q-020):
    - Most "five observables" sightings are sensor artifacts (the book says which).
-   - Continuity explains the lead: no collapse in 50,000 years, AGI since about 500 BC, fusion, then gravitics.
+   - A higher starting intelligence, a harder environment and 50,000 years without collapse compound into a lead of
+     more than a thousand years (AGI since about 500 BC, fusion, then gravitics).
    - The craft's rules and limits are stated before they matter. Still the largest extrapolation.
 2. **Hiding from science.** Heat, waste, seismic noise, mining, eDNA, genomes. Planned answer (Q-018, Q-019):
    - A small population, 0.2-20 GW, under ocean margins and geothermal regions where natural heat masks theirs.

@@ -30,7 +30,8 @@ tense: past
   - The climax turns on the answer itself.
 - **The answer (Moshik, 2026-12-05): X5, in Moshik's Subterrestrial Hypothesis.** Not hidden humans: a distinct,
   nonhuman, Earth-native species descended from a Neanderthal population that went underground about 50,000 years
-  ago, now a small, far more advanced civilization in deep-crustal and subsea enclaves. They hide behind the alien
+  ago, now a small civilization more than a thousand years ahead of us (smarter from the start, pushed
+  harder by their environment, and never reset) in deep-crustal and subsea enclaves. They hide behind the alien
   myth, and governments that hold fragments of the truth keep the same mask. Most of the record is mundane or
   deliberate deception. See `research/decisions/explanation-options.md` ("The chosen answer") and the objections the
   book must answer.

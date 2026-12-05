@@ -36,7 +36,7 @@ wonder of first contact, and a page-turner pace.
 - [ ] Inciting crime pointing to a master villain (~10%) — a public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
 - [ ] MacGuffin — what Rusk wants (control of, or a strike on, the hidden people); Mercer learns it near the midpoint.
 - [ ] Red herrings — foreign-technology explanations, black-program rivalry, crash lore.
-- [ ] Making it personal — Leah and Kai in Aiea survive the strike but are hurt by it, and Mercer's terror for them is real before he knows they are alive; Mercer's own signed report that buried evidence.
+- [ ] Making it personal — Leah and Kai (moved off Oahu, most likely Maui or Molokai) survive the strike but are hurt by it, and Mercer's terror for them is real before he knows they are alive; Mercer's own signed report that buried evidence.
 - [ ] Clock — visible from Act II and tightening (crisis clock, then the CINDER release window).
 - [ ] Power imbalance — one officer against a compartmented system and a hawk with presidential cover.
 - [ ] Dramatic irony — Rusk POV lets the reader see the threat before Mercer does.
@@ -79,5 +79,7 @@ understands it.
 4. 90,000 words, about 60 chapters averaging 1,500 words.
 5. Mercer's family is not killed, but the strike must hit them and his terror must be real. Leah and Kai survive and
    are physically and materially affected (for example injured, cut off, displaced, exposure unknown). Mercer does
-   not know they are alive for a real stretch of story time, and their aftermath keeps pressing on him. The strike's
-   target, yield and burst height must make survival in Aiea believable and still costly (see Q-009).
+   not know they are alive for a real stretch of story time, and their aftermath keeps pressing on him.
+   Moshik's direction: they may live on another island, far enough to see the blast but less affected by it. Aiea (the
+   2026 home) sits about 3-4 km from Pearl Harbor and Camp H.M. Smith, the likeliest aimpoints, where survival is not
+   believable. Candidate homes: west Molokai (~100 km, Oahu in plain view) or Maui (~145-165 km). See Q-009.

@@ -1,3 +1,6 @@
+> SUPERSEDED 2026-12-05: Moshik reset the book around the UFO explanation ("Rework everything"; "We don't need to keep
+> anything from the original story"). Kept for reference only.
+
 # Premise — All This Time (rewrite)
 
 Status: Moshik chose **P1, Seventy-two hours** (2026-12-05), with P2's irony (Rusk is Mercer's mentor) and P4's island

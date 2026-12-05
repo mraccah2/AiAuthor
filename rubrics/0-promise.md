@@ -10,3 +10,4 @@ The gate passes when no item is FAIL and the author signs off in STATUS.md.
 - [ ] Every obligatory scene and convention from the genre file is listed with a one-line plan.
 - [ ] One or two core topics are named (bestsellers spend ~30% of the book on 1-2 topics).
 - [ ] Authenticity domains the book depends on are named, with the hardness level promised for the speculative element.
+- [ ] If the book's big promise is an explanation, the central mystery is stated, the evidence the answer must account for is mapped (research/evidence-map.md), and the rest of the promise (genre, topics, obligatory scenes) serves its delivery.

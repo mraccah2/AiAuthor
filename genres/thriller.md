@@ -45,3 +45,10 @@ outside forces may help but must not decide. (Bestsellers: goal-oriented protago
 - Each load-bearing speculative idea has an entry in research/extrapolations.md with the strongest expert objection answered.
 - Reveal the speculative element on a ladder: each answer opens a bigger question.
 - Hardness promised in promise.md is kept: no hand-waving where the book promised rigour.
+
+## Explanation overlay (when the big promise is answering a real-world mystery: Crichton, Brown, Weir)
+- The answer accounts for the real record the reader already knows. `research/evidence-map.md` lists each well-known feature of the mystery, how the book explains it, and which feature it declares mundane, misperceived or hoaxed. An explanation that ignores a famous feature fails the gate.
+- Coherence: one explanation, consistent rules. Every feature is explained by the same few causes; no feature needs its own special excuse.
+- The reveal ladder is the spine: each act turn delivers a piece of the answer that reframes earlier evidence. The full "click" (the moment the whole record makes sense) lands late in Act II or at the climax, and the climax turns on the answer.
+- Plot serves the answer: action, politics and danger exist to force, test or threaten the discovery, never the other way round. Measure it: at least half the scenes advance the mystery thread.
+- The reader can re-read the real record afterwards and find it fits. Real cases are used accurately, with their mundane explanations acknowledged.

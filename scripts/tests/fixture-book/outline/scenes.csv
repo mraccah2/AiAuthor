@@ -1,0 +1,4 @@
+id,chapter,beat,act,pov,location,story_time,target_words,goal,conflict,opposition,turning_point,crisis,outcome,value_start,value_end,stakes_raised,scene_stakes,open_question,reader_knows,reversal,clock,villain_pressure,threads_open,threads_close,clues_plant,clues_payoff,research,hook_out
+S-01,1,Opening Image,1,Ana,Dock,D1,1000,g,c,o,t,cr,out,safe,hunted,personal,s,q,,r,,v,E-1,,,,F-001,hook
+S-02,1,Catalyst,1,Ana,Dock,D1,1000,g,c,o,t,cr,out,calm,calm,,,,,,,,,,,,F-009,
+S-03,2,Midpoint,2,Ana and Bo,Ship,D2,6000,g,c,o,t,cr,out,a,b,,,,,,,,,,,,,

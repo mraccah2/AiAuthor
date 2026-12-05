@@ -14,6 +14,7 @@ Seeded 2026-12-05 from the 2026 story bible; refine at the premise stage.
 | Q-006 | procedure | How do UAP reports move through current US reporting channels (AARO, military reporting) and who sees them? | Act I investigation | supporting | open | |
 | Q-007 | geography | Aiea and the Pearl Harbor area: distances, sightlines, sirens and alert systems, what residents would see and hear | Leah and Kai; Hawaii strike scenes | supporting | open | |
 | Q-008 | jargon | How do intelligence analysts and national-security staff actually speak in briefings (terms, acronyms, register)? | Mercer, Rusk, Hale voice sheets | supporting | open | |
+| Q-009 | science | Blast, thermal, radiation and fallout effects at Aiea's distance from plausible aimpoints (Pearl Harbor, Hickam, Camp Smith) for plausible SLBM yields and burst heights: what injuries, damage and exposure would survivors there face, and how long would phones and roads be down? | Leah and Kai survive but are hurt; Mercer can't reach them | load-bearing | open | |
 
 Priority:
 - load-bearing — the premise or climax fails if the answer is wrong.

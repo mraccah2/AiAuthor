@@ -36,7 +36,7 @@ wonder of first contact, and a page-turner pace.
 - [ ] Inciting crime pointing to a master villain (~10%) — a public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
 - [ ] MacGuffin — what Rusk wants (control of, or a strike on, the hidden people); Mercer learns it near the midpoint.
 - [ ] Red herrings — foreign-technology explanations, black-program rivalry, crash lore.
-- [ ] Making it personal — Leah and Kai in Aiea; Mercer's own signed report that buried evidence.
+- [ ] Making it personal — Leah and Kai in Aiea survive the strike but are hurt by it, and Mercer's terror for them is real before he knows they are alive; Mercer's own signed report that buried evidence.
 - [ ] Clock — visible from Act II and tightening (crisis clock, then the CINDER release window).
 - [ ] Power imbalance — one officer against a compartmented system and a hawk with presidential cover.
 - [ ] Dramatic irony — Rusk POV lets the reader see the threat before Mercer does.
@@ -68,8 +68,16 @@ understands it.
 - No "it was aliens from space": the answer is terrestrial and grounded.
 - No gore for its own sake; no cartoon villains (Rusk believes he is protecting the country).
 
-## Open questions for Moshik (decide before the premise stage)
-1. Keep the Taiwan war and Hawaii nuclear crisis as the public spine, or find a different public catastrophe?
-2. Keep the Hawaii launch permanently unattributed? The harness flags this as a risk to the thriller promise (an Inquiry thread that never closes).
-3. Add short Rusk POV chapters for dramatic irony? (Recommended.)
-4. Confirm 90,000 words and short chapters.
+## Decisions (Moshik, 2026-12-05)
+1. Keep the Taiwan war and the Hawaii nuclear strike as the public spine, but move the danger forward: the war is
+   already running on page one, and the strike (or a first public blow pointing to it) lands near 10%.
+2. The Hawaii launch gets a real answer the reader learns, even if the public record keeps "We don't know".
+   Believability is the test: the answer must survive an expert reader. See
+   `research/decisions/hawaii-attribution.md` (analysis in progress; final choice at the premise stage).
+3. Add short Rusk POV chapters (about 1,000-1,500 words) from Act I onward, each moving his plan while Mercer
+   doesn't know. Rusk is sincere and capable.
+4. 90,000 words, about 60 chapters averaging 1,500 words.
+5. Mercer's family is not killed, but the strike must hit them and his terror must be real. Leah and Kai survive and
+   are physically and materially affected (for example injured, cut off, displaced, exposure unknown). Mercer does
+   not know they are alive for a real stretch of story time, and their aftermath keeps pressing on him. The strike's
+   target, yield and burst height must make survival in Aiea believable and still costly (see Q-009).

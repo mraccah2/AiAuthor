@@ -75,9 +75,11 @@ Full shape: `research/decisions/disclosure-motive.md`.
   secrecy too, so they oppose him at first; later they, Mercer and the Seyari work together to stop the weapon.
 - **The Seyari** keep their own alien mask. When they learn the Breakers have betrayed them, they prepare to defend
   themselves.
-- Why disclosure is right: public knowledge is the only check on a secret war one department is starting without the
-  other. The Seyari bless his disclosure and set its terms (that they exist and what was done to them; not where,
-  how many, or what they can do). He acts for everyone involved.
+- Why disclosure is right: secrecy is what lets humans build weapons from the species' technology; shutting one
+  program only moves the work into another dark room (or China's). Public knowledge plus verification is the only
+  lasting stop. The Seyari resist (their safety has always been our ignorance); Mercer has to convince them, and they
+  set the terms (that they exist and what was done to them; not where, how many, or what they can do). He acts for
+  everyone involved. The Chinese were never as close as the Breakers believed (research/decisions/escalation-background.md).
 - Short chapters from the Breakers' side show the betrayal in progress (dramatic irony).
 
 ## Stakes
@@ -120,7 +122,7 @@ Each sentence carries a rung of the answer; each kinetic beat answers a discover
    re-frames it as the alien story (false ending), and he pushes it the last step by refusing the deal for his
    daughter, with her consent; the "click" lands as the whole real record falls into place, and the world learns it
    shares the Earth with a species far more advanced than itself (rung 5: the whole answer).
-   Guardrail: the Seyari tell him and consent; they do not act for him. Disclosure is his choice and his act (no deus
+   Guardrail: the Seyari tell him and, once he persuades them, consent; they do not act for him. Disclosure is his choice and his act (no deus
    ex machina). The war stays a threat the disclosure prevents, never a set piece.
 
 ## Opening five chapters (plan for the higher bar)

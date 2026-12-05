@@ -33,6 +33,7 @@ Only the author sets PASSED.
 <!-- date · what changed · which artifacts were updated -->
 2026-12-05 · Mercer is on leave with Leah on Molokai before Christmas when the strike hits; Kai is on Oahu; his commander calls him in to lead attribution (Moshik) · premise.md, Q-016
 2026-12-05 · Leah and Kai no longer live in Aiea; they live on another island (Molokai or Maui) and survive the Hawaii strike, hurt by it (Moshik) · promise.md, research/questions.md Q-009
+2026-12-05 · The species is named the Seyari again (Moshik). The hero's job is AARO field operations, but the book follows one credible sighting he won't drop; scrutiny and danger rise with each discovery; the last rungs of the answer come from the Seyari themselves (Moshik) · premise.md
 
 ## Waivers
 <!-- date · stage · what was skipped · author's reason -->

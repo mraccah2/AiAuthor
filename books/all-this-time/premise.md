@@ -5,6 +5,10 @@ special forces that was brought in to 'research' UAP phenomena not realizing tha
 truth. The special forces background is important as the conflict gets kinetic when he's getting too close."
 Moshik, 2026-12-05: "He's working for the government just like Lou Elizondo was but doesn't realize he's basically
 helping cover up the truth by supposedly investigating."
+Moshik, 2026-12-05: "he shouldn't be working on anything boring. he should be pulling at strings of a very credible
+sighting - gradually bringing more attention and scrutiny to himself - but showing grit and persistence, gradually
+learning more and more and the more he learns, the more his life becomes at risk - the last parts of the story he
+learns from the Seyari themselves." The species keeps the name Seyari.
 Gate 1 in review. Superseded earlier premise: `research/decisions/premise-2026-12-05-superseded.md`.
 
 The hero is a fictional character. Real people (Elizondo included) appear only through the public record, never
@@ -47,6 +51,10 @@ The truth reaches the public when the man chosen to be the cover's honest face r
   its "nothing found" believable.
 - Why they chose him (stated in Act I, in a speech in praise of the opponent): the public trusts a decorated soldier,
   and a soldier who has followed orders for twenty years will follow these. They miscalculate the second half.
+- His job on the page: head of field operations at AARO (the real office's Operations division), but the book never
+  shows routine work. From chapter 2 he pulls one string, a very credible multi-sensor sighting (his daughter's), and
+  never lets go. Each pull draws more attention and scrutiny to him, each answer costs him something, and the more
+  he learns the more his life is at risk. His defining traits are grit and persistence.
 - His gift is reading evidence the way he once read ground: what is missing, what was moved, who benefits. That gift
   decides the face-off. His special-forces training keeps him alive long enough to use it once the conflict turns
   kinetic. His flaw: he trusts the chain of command he served all his life.
@@ -90,14 +98,16 @@ Each sentence carries a rung of the answer; each kinetic beat answers a discover
    from Neanderthals, and he learns what the compartment will do on release day; the first attempt on his life
    follows the next morning and fails because of his training (about 50%) (rung 3: who they are).
 4. All is lost: his geneticist is killed, the sample seized, his daughter offered a deal if he goes silent, and the
-   cover machine makes him a laughingstock; in the wreckage he understands why they watch our bombs and how far ahead
-   they are (about 75%) (rung 4: what they want and what they can do).
-5. Climax and resolution: he reads the sea-floor record his daughter's sub captured, finds the entrance, gets proof
-   no one can deny, and on release day forces full disclosure by an act that puts the raw proof beyond any one
-   government's reach (Q-030); the compartment re-frames it as the alien story (false ending), and he pushes it the
-   last step by refusing the deal for his daughter, with her consent; the "click" lands as the whole real record falls
-   into place, and the world learns it shares the Earth with a species far more advanced than itself (rung 5: where
-   they live and the whole answer).
+   cover machine makes him a laughingstock; alone and hunted, he follows the sea-floor record his daughter's
+   submarine captured to the one place left to look, and the Seyari, who have watched him pull the string, make
+   contact on their terms (about 75%) (rung 4: they are real, and they choose him).
+5. Climax and resolution: the last parts of the answer come from the Seyari themselves, where they came from, why
+   they watch our bombs and how far ahead they are; he gets proof no one can deny, and on release day he forces full
+   disclosure by his own act, putting the raw proof beyond any one government's reach (Q-030); the compartment
+   re-frames it as the alien story (false ending), and he pushes it the last step by refusing the deal for his
+   daughter, with her consent; the "click" lands as the whole real record falls into place, and the world learns it
+   shares the Earth with a species far more advanced than itself (rung 5: the whole answer).
+   Guardrail: the Seyari tell him; they do not act for him. Disclosure is his choice and his act (no deus ex machina).
 
 ## Opening five chapters (plan for the higher bar)
 1. The encounter, from his daughter's station in the sonar room, live and dangerous (the boat is shadowed).

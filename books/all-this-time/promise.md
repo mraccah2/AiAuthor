@@ -118,4 +118,4 @@ Hardness promised: **plausible, not hand-waved**.
 - Believability is the test for everything. Every clue fits the real world.
 
 Superseded by the reset (now optional, not canon): the Taiwan war, the Hawaii strike and its two candidate launchers,
-Mercer, Leah and Kai, Rusk, the Seyari, CINDER, the 1954 Accord, the Molokai opening.
+Mercer, Leah and Kai, Rusk, CINDER, the 1954 Accord, the Molokai opening. (The name "Seyari" returned for the species, Moshik 2026-12-05.)

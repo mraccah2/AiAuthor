@@ -3,6 +3,8 @@
 Status: Moshik chose **P1, The Residue** (2026-12-05) and reshaped the hero: "someone like a Lou Elizondo - ex
 special forces that was brought in to 'research' UAP phenomena not realizing that the government already knows the
 truth. The special forces background is important as the conflict gets kinetic when he's getting too close."
+Moshik, 2026-12-05: "He's working for the government just like Lou Elizondo was but doesn't realize he's basically
+helping cover up the truth by supposedly investigating."
 Gate 1 in review. Superseded earlier premise: `research/decisions/premise-2026-12-05-superseded.md`.
 
 The hero is a fictional character. Real people (Elizondo included) appear only through the public record, never
@@ -16,8 +18,8 @@ Fixed by the promise:
 - About 90,000 words in about 60 short chapters.
 
 ## Logline (under 40 words: specific hero, want, opponent, stakes)
-A former Green Beret hired to run the Pentagon's UFO research cell learns he's the face of a search built to fail,
-and must expose the truth before the final file release buries it, while a secret program hunts him.
+A former Green Beret leading the Pentagon's UFO research learns he's the face of the cover-up. To free his charged
+daughter, he must expose the truth before the final file release, while the program that hired him hunts him.
 <!-- 39 words -->
 
 ## What if
@@ -37,23 +39,30 @@ The truth reaches the public when the man chosen to be the cover's honest face r
   war it cannot win. Secrecy has kept the peace for eighty years.
 
 ## The hero (working sketch; stage 3 builds him)
-- Ex-Army Special Forces, later a military intelligence officer. Hired in 2026 to lead a new Pentagon cell that
-  researches the unresolved UAP cases behind the presidential file release.
-- Believes he is the first serious investigator with real access. In fact the cell exists to be seen searching.
-  A legacy compartment has known the answer since the late 1940s and picked him because the public would believe him.
-- His gift, his special-forces training (reading ground, operating alone, surviving people who are trained to kill),
-  matters once the conflict turns kinetic. His flaw: he trusts the chain of command he served all his life.
+- Ex-Army Special Forces (Green Beret), then a Defense Intelligence Agency case officer. In 2026 he is hired to lead
+  the Pentagon's research into the unresolved UAP cases behind the presidential file release. He works for the
+  government, as Elizondo did, but his career path is his own: he is a fictional character, not a portrait.
+- He believes he is the first serious investigator with real access. In fact his work is part of the cover. A legacy
+  compartment has known the answer since the late 1940s, and his honest search, done in public view, is what makes
+  its "nothing found" believable.
+- Why they chose him (stated in Act I, in a speech in praise of the opponent): the public trusts a decorated soldier,
+  and a soldier who has followed orders for twenty years will follow these. They miscalculate the second half.
+- His gift is reading evidence the way he once read ground: what is missing, what was moved, who benefits. That gift
+  decides the face-off. His special-forces training keeps him alive long enough to use it once the conflict turns
+  kinetic. His flaw: he trusts the chain of command he served all his life.
 
 ## The opponent (working sketch)
 The director of the legacy compartment. Sincere: she believes disclosure means a war humanity loses. Her tools rise
-in steps: classification, discrediting, legal pressure on his family, and, when he gets too close, deniable
-contractors (former special operators like him). The species keeps its own alien mask too, so the hero is pushing
-against two concealments.
+in steps, each one a reaction to something he has discovered: classification, surveillance, discrediting, legal
+pressure on his daughter, and, when he gets too close, deniable contractors (former special operators like him).
+She routes the sea case to his cell on purpose, because his daughter recorded it, which makes him controllable.
+The species keeps its own alien mask too, so he is pushing against two concealments. Short chapters from her side
+show the burial in progress (dramatic irony).
 
 ## Stakes
 | Layer | What can be lost | Who the reader sees lose it |
 |---|---|---|
-| Personal | His daughter's freedom, and his own life | His daughter, a Navy sonar technician charged for the recording he is investigating |
+| Personal | His daughter's freedom, and his own life | His daughter, a Navy sonar technician charged over the recording he is investigating |
 | Professional | His name as the trusted investigator; his clearance; his old unit's trust | The hero, recast in public as a conspiracy crank |
 | Public | The world's one chance to learn the truth on its own terms, instead of a planted alien story, or a confrontation forced on both species | The public, through the release coverage and the people around him |
 
@@ -69,20 +78,49 @@ The 2026 file releases, the new UAP Governance Board and a decade of sworn testi
 official. Readers have watched the government promise disclosure and hand them videos. This book gives them the answer.
 
 ## One-paragraph story (Snowflake step 2: five sentences)
-1. Setup and catalyst: a former Green Beret, newly hired to lead the Pentagon's UFO research cell, goes to sea to
-   investigate a multi-sensor track of an object entering the ocean off a submarine base, and within days the raw
-   data vanishes and the sailor who recorded it, his daughter, is charged (about 10%).
-2. First disaster, into Act II: he finds that a compartment he was never told about pulled the data, and when he
-   reads the real record against it, from 1947 to 2026, he sees that the debunking was designed and that he was
-   hired to be its face (about 25%).
+Each sentence carries a rung of the answer; each kinetic beat answers a discovery.
+1. Setup and catalyst: his daughter's submarine tracks an object entering the sea off its base; the Pentagon UFO
+   cell he was just hired to lead is handed the case, the raw data vanishes and she is charged (about 10%); he copies
+   what is left before surrendering it, his first defiance, and that week his house is searched by people with no
+   warrant (rung 1: something real goes into the water, and someone already knows).
+2. First disaster, into Act II: reading the real record from 1947 to 2026 against the copied data, he sees the
+   debunking was designed and that his own cell is part of it (about 25%) (rung 2: the record makes sense only if a
+   cover has hidden one Earth-bound phenomenon all along).
 3. Midpoint turn: a tissue sample traced from an old case sequences as no alien but a living Earth species descended
-   from Neanderthals; at the same time he learns the compartment's goal for release day, and the first attempt on
-   his life fails because of his training (about 50%).
-4. All is lost: his source is killed, the evidence seized, his daughter offered a deal if he goes silent, and the
-   cover machine turns him into a laughingstock (about 75%).
-5. Climax and resolution: he goes off the grid to the one place the truth can be proved, a sea-floor entrance, gets
-   proof no one can deny, and on release day he forces full disclosure, refusing the deal for his daughter (with her
-   consent); the world learns it shares the Earth with a species far more advanced than itself.
+   from Neanderthals, and he learns what the compartment will do on release day; the first attempt on his life
+   follows the next morning and fails because of his training (about 50%) (rung 3: who they are).
+4. All is lost: his geneticist is killed, the sample seized, his daughter offered a deal if he goes silent, and the
+   cover machine makes him a laughingstock; in the wreckage he understands why they watch our bombs and how far ahead
+   they are (about 75%) (rung 4: what they want and what they can do).
+5. Climax and resolution: he reads the sea-floor record his daughter's sub captured, finds the entrance, gets proof
+   no one can deny, and on release day forces full disclosure by an act that puts the raw proof beyond any one
+   government's reach (Q-030); the compartment re-frames it as the alien story (false ending), and he pushes it the
+   last step by refusing the deal for his daughter, with her consent; the "click" lands as the whole real record falls
+   into place, and the world learns it shares the Earth with a species far more advanced than itself (rung 5: where
+   they live and the whole answer).
+
+## Opening five chapters (plan for the higher bar)
+1. The encounter, from his daughter's station in the sonar room, live and dangerous (the boat is shadowed).
+2. The hero, newly installed, briefing the press on how seriously the Pentagon now takes UAP; then handed her case.
+3. The data disappears; he copies what is left; a short chapter from the compartment's side shows it being buried.
+4. His daughter is charged; he learns the case was routed to him; the house search.
+5. The release date and his cell's deadline are announced (the clock, about 8%); the speech in praise of the opponent.
+
+## Load-bearing extrapolations and authenticity risks
+| Risk | Research question |
+|---|---|
+| Career path, from Green Beret to case officer to Pentagon UAP lead | Q-023 |
+| How AARO, the 2026 release and the Governance Board work; a "final tranche" | Q-024 |
+| A legacy compartment hidden for eighty years | Q-025 (extrapolation, log in extrapolations.md) |
+| The multi-sensor ocean track and the base | Q-026 |
+| Charging a sonar technician; the deal | Q-027 |
+| Deniable contractors at home, kept believable | Q-028 |
+| A living-lineage genome from an old sample | Q-029 |
+| One man forcing disclosure on release day | Q-030 |
+| Reaching and documenting a sea-floor entrance (depth, vehicle, survival) | Q-031 |
+| A planted "final disclosure": could it be built and sold? | Q-032 |
+| Conflict of interest: a case involving his own daughter | Q-033 |
+| The species' technology and its limits (SF overlay) | Q-020, Q-034 |
 
 ## Options considered
 

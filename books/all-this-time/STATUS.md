@@ -16,9 +16,11 @@ Only the author sets PASSED.
 
 ## Gate log
 <!-- date · stage · result · one line -->
+2026-12-05 · 0 · Claude scored (separate critic): no FAIL; WEAK on comps, reader promise, obligatory-scene plans. Promise and scene plans revised; comps still WEAK. See review/gate-0-promise.md. Awaiting Moshik's sign-off.
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->
+2026-12-05 · Leah and Kai no longer live in Aiea; they live on another island (Molokai or Maui) and survive the Hawaii strike, hurt by it (Moshik) · promise.md, research/questions.md Q-009
 
 ## Waivers
 <!-- date · stage · what was skipped · author's reason -->

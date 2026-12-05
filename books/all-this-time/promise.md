@@ -10,8 +10,11 @@ pov_plan: close third, past tense. Mercer carries ~65%; Shaw ~20%; short Rusk ch
 tense: past
 
 ## Reader promise
-A skeptical intelligence officer has days to expose a secret the US has kept since 1954, before the people it hid
-are destroyed by the government that promised to protect them, while a war over Taiwan races toward nuclear use.
+An intelligence officer has days to expose a 70-year secret, a hidden human people living beneath us, before a hawk
+destroys them as the Taiwan war goes nuclear.
+<!-- Earlier wording (gate critic: too long, hides the hook): "A skeptical intelligence officer has days to expose a
+secret the US has kept since 1954, before the people it hid are destroyed by the government that promised to protect
+them, while a war over Taiwan races toward nuclear use." -->
 
 ## Comparable titles (proposed; Moshik to confirm or swap)
 | Title | Author | Year | What we share | How we differ |
@@ -33,16 +36,17 @@ Shelved with political and techno-thrillers (front table next to Brown, Flynn, A
 wonder of first contact, and a page-turner pace.
 
 ## Obligatory scenes and conventions (from genres/thriller.md, tailored)
-- [ ] Inciting crime pointing to a master villain (~10%) — a public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
+- [ ] Inciting crime pointing to a master villain (~10%) — depends on research/decisions/hawaii-attribution.md (recommended: an unordered Chinese launch provoked by the anti-submarine campaign Rusk champions, so the crime points back to him). A public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
 - [ ] MacGuffin — what Rusk wants (control of, or a strike on, the hidden people); Mercer learns it near the midpoint.
 - [ ] Red herrings — foreign-technology explanations, black-program rivalry, crash lore.
+- [ ] Stakes become personal (~20-25%) — Mercer learns that Leah or Kai was on Oahu that day, or can't rule it out, and still can't reach them.
 - [ ] Making it personal — Leah and Kai (moved off Oahu, most likely Maui or Molokai) survive the strike but are hurt by it, and Mercer's terror for them is real before he knows they are alive; Mercer's own signed report that buried evidence.
 - [ ] Clock — visible from Act II and tightening (crisis clock, then the CINDER release window).
 - [ ] Power imbalance — one officer against a compartmented system and a hawk with presidential cover.
 - [ ] Dramatic irony — Rusk POV lets the reader see the threat before Mercer does.
-- [ ] Speech in praise of the villain — how capable and how sincere Rusk is.
+- [ ] Speech in praise of the villain (Act I, before the strike) — someone who served with Rusk, likely Hale, tells Mercer how capable and how sincere Rusk is.
 - [ ] Hero becomes the victim — Mercer loses clearance, is hunted or detained before the climax.
-- [ ] Hero at the mercy of the villain — Mercer and Rusk face to face, Mercer's specific gift decides it (not the President alone).
+- [ ] Hero at the mercy of the villain — Mercer and Rusk face to face, Mercer's specific gift decides it (not the President alone). The gift is set at stage 3 (characters); working idea: he reads what a document leaves out, the skill he once failed to use.
 - [ ] False ending — the stand-down appears to hold, then the threat returns.
 - [ ] Justice prevails or fails — Rusk's fate and the public record.
 - [ ] SF overlay: Seyari biology and abilities obey stated rules (Sanderson's First Law); reveal ladder; hardness kept.

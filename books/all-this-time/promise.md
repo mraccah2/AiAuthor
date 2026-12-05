@@ -23,7 +23,8 @@ tense: past
 - **What the answer must account for:** every row of `research/evidence-map.md` (E-01 to E-20). It must explain each
   famous feature or say plainly that it is mundane, misperceived, hoaxed or government deception. It uses one
   explanation with few causes.
-- **How it is delivered:**
+- **How it is delivered (Moshik, 2026-12-05):** the protagonist's discoveries are gradual, and the climax is the
+  protagonist driving full disclosure.
   - A reveal ladder that is the book's spine. Each act turn gives a piece of the answer that reframes earlier evidence.
   - The full "click" lands late, when the whole real record suddenly makes sense.
   - The climax turns on the answer itself.
@@ -62,14 +63,14 @@ Thriller (genres/thriller.md), tailored. Each line is the plan; premise and spin
 - [ ] Speech in praise of the villain: someone who knows the opposing force explains why it is good at this and why it believes it is right (Act I).
 - [ ] Hero becomes the victim: the cover-story machine turns on the investigator (discredited, ridiculed, stripped of access).
 - [ ] Hero at the mercy of the villain: a face-off decided by the investigator's gift, and that gift is understanding the evidence.
-- [ ] False ending: the truth seems out or safe, then the cover story re-forms around it.
-- [ ] Justice prevails or fails: what the public record finally says.
+- [ ] False ending: the disclosure seems done or safe, then the cover story re-forms around it, and the protagonist must push it the last step.
+- [ ] Justice prevails or fails: what the public record finally says after the disclosure the protagonist forced.
 
 Explanation overlay:
 - [ ] Evidence map covered.
 - [ ] Reveal ladder is the spine; at least half the scenes advance the mystery.
 - [ ] The "click" lands late.
-- [ ] The climax turns on the answer.
+- [ ] The climax turns on the answer: the protagonist drives full public disclosure, against the people burying it.
 - [ ] Real cases are used accurately.
 
 Science fiction overlay:

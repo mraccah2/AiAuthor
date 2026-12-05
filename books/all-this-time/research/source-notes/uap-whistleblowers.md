@@ -61,7 +61,7 @@ Researched 2026-12-05. Source IDs are in `research/sources.csv` (SRC-024 to SRC-
 
 ### Jay Stratton: the program's founder
 - Defense intelligence official who helped start AATIP, briefed senior lawmakers and the White House, and led the
-  UAP Task Force. In *The Age of Disclosure* (Nov 2025, Prime Video): "I have seen with my own eyes non-human craft
+  UAP Task Force (from memory; verify). In *The Age of Disclosure* (Nov 2025, Prime Video): "I have seen with my own eyes non-human craft
   and non-human beings." (SRC-030)
 - **For the composite:** the senior believer who stays inside and speaks only after leaving.
 
@@ -83,7 +83,7 @@ Researched 2026-12-05. Source IDs are in `research/sources.csv` (SRC-024 to SRC-
   deck that implies the investigator himself was a subject.
 
 ### Tim Gallaudet: the admiral
-- Retired rear admiral; former Oceanographer of the Navy and acting NOAA administrator. Testified 13 Nov 2024 that
+- Retired rear admiral; former Oceanographer of the Navy and acting NOAA administrator (from memory; verify). Testified 13 Nov 2024 that
   after a January 2015 East Coast exercise (tied to "Go Fast"), an email with the video vanished from his and other
   commanders' accounts the next day. (SRC-026)
 - **For the composite:** evidence that disappears from inboxes; the ocean as the main stage.

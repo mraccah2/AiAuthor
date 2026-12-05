@@ -25,6 +25,9 @@ Only the author sets PASSED.
 2026-12-05 · 1 · Moshik chose P1. Two critic passes (1 FAIL then 0 FAIL); fixes applied; see review/gate-1-premise.md. Awaiting sign-off.
 2026-12-05 · 0 · Moshik added: they are ahead because they were smarter from the start, their environment pushed them harder, and they never reset; 1,000+ year technology lead.
 2026-12-05 · 0 · PASSED (reworked promise) — Moshik: "The premise is correct." Stage 1 opened.
+2026-12-05 · 1 · Moshik chose P1 The Residue, hero reshaped: ex-special forces working for the government like Elizondo, unknowingly part of the cover; kinetic when he gets too close.
+2026-12-05 · 1 · Claude scored (separate critic): no FAIL; WEAK logline and risks list; concerns on hero's gift vs promise, rungs per sentence, opening, coincidence. All fixed in premise.md. Awaiting Moshik's sign-off.
+2026-12-05 · R · Research note on UAP whistleblowers 2017-2026 (research/source-notes/uap-whistleblowers.md) for the hero composite.
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->

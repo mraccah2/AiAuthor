@@ -1,0 +1,75 @@
+# Promise — All This Time (rewrite)
+
+Status: DRAFT proposal by Claude, 2026-12-05. Every choice below is a proposal for Moshik to accept or change.
+
+genre: thriller                                genre_file: genres/thriller.md
+subgenre: political conspiracy / techno-thriller (national-security insider uncovers a secret the state has kept since 1954)
+secondary_genre: science fiction (near-future, first contact with a hidden Earth-born hominid people) — overlay applies
+target_length_words: 90000                     target_chapters: 55-65 short chapters (1,300-1,900 words)
+pov_plan: close third, past tense. Mercer carries ~65%; Shaw ~20%; short Rusk chapters ~10% (villain POV for dramatic irony, new versus the 2026 draft); civilian/Seyari glimpses ~5%
+tense: past
+
+## Reader promise
+A skeptical intelligence officer has days to expose a secret the US has kept since 1954, before the people it hid
+are destroyed by the government that promised to protect them, while a war over Taiwan races toward nuclear use.
+
+## Comparable titles (proposed; Moshik to confirm or swap)
+| Title | Author | Year | What we share | How we differ |
+|---|---|---|---|---|
+| [2034: A Novel of the Next World War](https://en.wikipedia.org/wiki/2034:_A_Novel_of_the_Next_World_War) | Elliot Ackerman and Adm. James Stavridis | 2021 (Penguin Press) | A US-China war that slides toward nuclear use; insider-level realism about command decisions | No speculative element; ours turns on a hidden people and a 70-year secret |
+| [The Secret of Secrets](https://en.wikipedia.org/wiki/The_Secret_of_Secrets_(novel)) | Dan Brown | 2025 (NYT list 17 weeks by Jan 2026) | A secret government facility suppressing a scientific truth; a scientist and an outsider against an ex-intelligence operator | Puzzle-chase across a city; ours is a national-security insider and a real-time crisis |
+| [Project Hail Mary](https://global.penguinrandomhouse.com/announcements/andy-weirs-project-hail-mary-premieres-on-the-big-screen-starring-ryan-gosling/) | Andy Weir | 2021 (film March 2026) | Hard-science credibility; a sympathetic non-human intelligence the reader comes to love | Space survival, one POV, comic voice; ours is Earth-bound conspiracy |
+| [The Mountain in the Sea](https://locusmag.com/2022/11/gary-k-wolfe-reviews-the-mountain-in-the-sea-by-ray-nayler) | Ray Nayler | 2022 (MCD) | A non-human intelligence that evolved on Earth; a scientist decoding it while powerful interests close in ("a genuinely intellectual thriller", Locus) | Literary pace, octopuses; ours is faster, political, hominid |
+| [Shroud](https://en.wikipedia.org/wiki/Shroud_(Tchaikovsky_novel)) | Adrian Tchaikovsky | 2025 (Tor) | First contact as mutual misreading; institutions driven by self-interest | Off-world survival; ours is on Earth and in Washington |
+
+Why now: UAP disclosure is mainstream. *The Age of Disclosure* (documentary, 2025, Amazon Prime Video) featured a sitting
+Secretary of State and a former DNI ([Wikipedia](https://en.wikipedia.org/wiki/The_Age_of_Disclosure)); Garrett M. Graff's
+*UFO* (2023, Simon & Schuster) covers the government's own search ([Goodreads](https://www.goodreads.com/en/book/show/101162186-ufo)).
+Readers know the vocabulary (AARO, Grusch, Nimitz) and are ready for a grounded answer that is not "little green men".
+
+## Shelf test
+Shelved with political and techno-thrillers (front table next to Brown, Flynn, Ackerman), with crossover to
+"thinking person's" science fiction readers of Weir and Crouch. The reader wants the plausibility of *2034* with the
+wonder of first contact, and a page-turner pace.
+
+## Obligatory scenes and conventions (from genres/thriller.md, tailored)
+- [ ] Inciting crime pointing to a master villain (~10%) — a public, irreversible event early (the 2026 draft placed the Hawaii detonation at 28%; the rewrite moves danger into chapter 1 and the inciting crime near 10%).
+- [ ] MacGuffin — what Rusk wants (control of, or a strike on, the hidden people); Mercer learns it near the midpoint.
+- [ ] Red herrings — foreign-technology explanations, black-program rivalry, crash lore.
+- [ ] Making it personal — Leah and Kai in Aiea; Mercer's own signed report that buried evidence.
+- [ ] Clock — visible from Act II and tightening (crisis clock, then the CINDER release window).
+- [ ] Power imbalance — one officer against a compartmented system and a hawk with presidential cover.
+- [ ] Dramatic irony — Rusk POV lets the reader see the threat before Mercer does.
+- [ ] Speech in praise of the villain — how capable and how sincere Rusk is.
+- [ ] Hero becomes the victim — Mercer loses clearance, is hunted or detained before the climax.
+- [ ] Hero at the mercy of the villain — Mercer and Rusk face to face, Mercer's specific gift decides it (not the President alone).
+- [ ] False ending — the stand-down appears to hold, then the threat returns.
+- [ ] Justice prevails or fails — Rusk's fate and the public record.
+- [ ] SF overlay: Seyari biology and abilities obey stated rules (Sanderson's First Law); reveal ladder; hardness kept.
+
+## Core topics (aim: 1-2 topics carry ~30% of the book)
+1. How the national-security state makes life-and-death decisions in secret (chain of command, compartments, briefings, nuclear authority).
+2. The hidden people: who they are, how they live underground, and what contact costs both sides.
+
+## Authenticity domains this book depends on
+All eleven apply. Highest risk, in order: institutions (nuclear command authority, intelligence compartments),
+procedure (crisis decision-making, UAP reporting, covert operations), science (hominid evolution, cave adaptation,
+underground habitats), period (1947-1954 record), geography (Oahu, Washington, refuge sites), technology (sensors,
+missiles, interceptions), jargon (analyst and military speech), logistics (crisis timing, travel), gear, medicine, culture.
+
+Hardness promised: **plausible, not hand-waved**. Hominid ancestry, cave adaptation and habitat limits are built on
+real science with each leap logged in `research/extrapolations.md`. Seyari craft and interception technology are the
+book's largest invention: its rules are stated and planted, and it may resolve conflict only as far as the reader
+understands it.
+
+## What this book will not do
+- No resolution by a deus ex machina: the Seyari do not save the humans from their own climax.
+- No named real installations as nuclear targets; real people appear only through the public record.
+- No "it was aliens from space": the answer is terrestrial and grounded.
+- No gore for its own sake; no cartoon villains (Rusk believes he is protecting the country).
+
+## Open questions for Moshik (decide before the premise stage)
+1. Keep the Taiwan war and Hawaii nuclear crisis as the public spine, or find a different public catastrophe?
+2. Keep the Hawaii launch permanently unattributed? The harness flags this as a risk to the thriller promise (an Inquiry thread that never closes).
+3. Add short Rusk POV chapters for dramatic irony? (Recommended.)
+4. Confirm 90,000 words and short chapters.

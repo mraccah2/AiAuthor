@@ -2,7 +2,7 @@
 
 | # | Stage | State | Signed off | Notes |
 |---|-------|-------|-----------|-------|
-| 0 | Promise | open | | |
+| 0 | Promise | in review | | Draft promise.md proposed 2026-12-05; awaiting Moshik |
 | 1 | Premise | not started | | |
 | 2 | Story bible | not started | | |
 | 3 | Characters | not started | | |

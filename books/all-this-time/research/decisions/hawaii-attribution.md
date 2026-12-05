@@ -5,6 +5,12 @@ plausibility map. Every clue in the book must fit at least two of the credible o
 an implausible one (D as fact, E). Rusk's guilt comes from what he does after the strike (how he uses it, what evidence
 he buries or misreads), not from who fired.
 
+**Update, Moshik 2026-12-05: North Korea is the most plausible launcher.** Reading: the reader still never gets proof,
+but North Korea is the author's truth and the evidence leans its way while Washington blames China. The 2026 objection
+(no North Korean boat can reach Hawaii) is answered by the nuclear-powered submarine North Korea showed in Dec 2025
+(F-013), placed at sea by the book's year. A land-based ICBM is ruled out: satellites would name the sender at once
+(F-014, F-007). See X-001 in `extrapolations.md` for the leap, the expert objection and the answer.
+
 Moshik's test: believability is key. The answer must survive a reader who knows nuclear forces. The public
 record in the book may keep saying "we don't know", but the reader learns the truth.
 
@@ -35,7 +41,8 @@ Scores are 1 (weak) to 5 (strong).
 | A | China, ordered by Beijing | 5 | 2 | 2 | 2 | A deliberate first use against Hawaii breaks no-first-use and invites a US response Beijing can't win. Experts will ask why Hawaii and why then. It also makes the President's retaliation right. |
 | **B** | **China, one boat, not ordered by Beijing** | 5 | 4 | 4 | 5 | Recommended. See below. |
 | C | Russia, deliberate catalytic strike | 4 | 2 | 2 | 3 | Moscow bets its own survival on never being found out, against IUSS data and later forensics. Experts call it reckless. |
-| D | North Korea | 1 | 3 | 1 | 2 | No platform reaches Hawaii. Keep it as the first wrong rumor. |
+| D | North Korea (2026 view: diesel boat) | 1 | 3 | 1 | 2 | No diesel boat reaches Hawaii. Superseded by D2. |
+| **D2** | **North Korea, nuclear submarine (Moshik's choice)** | 3 | 4 | 3 | 4 | Needs the Dec 2025 nuclear submarine at sea by the book's year (X-001). Opportunistic strike during the US-China war; a sea launch hides the sender, and Washington blames China. |
 | E | A US or Rusk false flag | 2 | 1 | 1 | 2 | Permissive action links, two-person control and the scale of the conspiracy make it cartoonish. It also breaks "Rusk is sincere". |
 
 ## Earlier recommendation (not chosen): B, a Chinese submarine that fired without Beijing's order

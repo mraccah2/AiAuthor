@@ -17,13 +17,15 @@ secret the US has kept since 1954, before the people it hid are destroyed by the
 them, while a war over Taiwan races toward nuclear use." -->
 
 ## Comparable titles (proposed; Moshik to confirm or swap)
+Revised after the gate critique: off-shelf SF comps (The Mountain in the Sea, Shroud) replaced with an insider
+nuclear-escalation thriller and a recent nuclear-scenario bestseller.
 | Title | Author | Year | What we share | How we differ |
 |---|---|---|---|---|
 | [2034: A Novel of the Next World War](https://en.wikipedia.org/wiki/2034:_A_Novel_of_the_Next_World_War) | Elliot Ackerman and Adm. James Stavridis | 2021 (Penguin Press) | A US-China war that slides toward nuclear use; insider-level realism about command decisions | No speculative element; ours turns on a hidden people and a 70-year secret |
 | [The Secret of Secrets](https://en.wikipedia.org/wiki/The_Secret_of_Secrets_(novel)) | Dan Brown | 2025 (NYT list 17 weeks by Jan 2026) | A secret government facility suppressing a scientific truth; a scientist and an outsider against an ex-intelligence operator | Puzzle-chase across a city; ours is a national-security insider and a real-time crisis |
 | [Project Hail Mary](https://global.penguinrandomhouse.com/announcements/andy-weirs-project-hail-mary-premieres-on-the-big-screen-starring-ryan-gosling/) | Andy Weir | 2021 (film March 2026) | Hard-science credibility; a sympathetic non-human intelligence the reader comes to love | Space survival, one POV, comic voice; ours is Earth-bound conspiracy |
-| [The Mountain in the Sea](https://locusmag.com/2022/11/gary-k-wolfe-reviews-the-mountain-in-the-sea-by-ray-nayler) | Ray Nayler | 2022 (MCD) | A non-human intelligence that evolved on Earth; a scientist decoding it while powerful interests close in ("a genuinely intellectual thriller", Locus) | Literary pace, octopuses; ours is faster, political, hominid |
-| [Shroud](https://en.wikipedia.org/wiki/Shroud_(Tchaikovsky_novel)) | Adrian Tchaikovsky | 2025 (Tor) | First contact as mutual misreading; institutions driven by self-interest | Off-world survival; ours is on Earth and in Washington |
+| [Never](https://www.kirkusreviews.com/book-reviews/ken-follett/never-follett/) | Ken Follett | 2021 (Viking) | A North Korean crisis and a US-China confrontation escalate step by sincere step toward nuclear war, seen from the president's office and intelligence officers in the field | No speculative element; ours adds a hidden people and keeps the launcher unknown |
+| [Nuclear War: A Scenario](https://www.penguinrandomhouse.com/books/748264/nuclear-war-by-annie-jacobsen/) | Annie Jacobsen | 2024 (Dutton; bestseller) | Minute-by-minute nuclear decision-making that general readers devoured; proves the appetite for authentic launch-to-impact detail | Nonfiction; a readership comp, not a shelf comp |
 
 Why now: UAP disclosure is mainstream. *The Age of Disclosure* (documentary, 2025, Amazon Prime Video) featured a sitting
 Secretary of State and a former DNI ([Wikipedia](https://en.wikipedia.org/wiki/The_Age_of_Disclosure)); Garrett M. Graff's

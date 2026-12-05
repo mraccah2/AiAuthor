@@ -19,4 +19,4 @@ Scored by a separate pass that read only `promise.md`, `rubrics/0-promise.md` an
 - Speech in praise: Hale, Act I. Gift: deferred to stage 3 with a working idea.
 
 ## Still open
-- Comps: swap one or two off-shelf SF comps for a 2022-2026 insider political or conspiracy thriller. Needs research and Moshik's taste.
+- Comps: swapped The Mountain in the Sea and Shroud for Follett's *Never* (2021) and Jacobsen's *Nuclear War: A Scenario* (2024). Recency is still thin (two of five from 2024+); Moshik to confirm.

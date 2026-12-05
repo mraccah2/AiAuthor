@@ -90,6 +90,10 @@ The rule from real black programs (timelines note):
   prove those.
 
 ## 3. The weapon, with real numbers
+
+> Superseded in part by `race-motive.md` (2026-12-05): the Breakers' plan is now to sever China's command and
+> strike only the units that can still fire (under 100 first-wave aimpoints). The full counterforce counts below
+> describe the option they abandoned as impossible; keep them for the Chairman's argument.
 The plan is no longer "eight craft kill everything in minutes". Real numbers make that impossible:
 - There are 600-850 aimpoints.
 - China's alert reaches its command in about 3-4 minutes.

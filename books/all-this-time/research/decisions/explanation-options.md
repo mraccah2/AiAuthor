@@ -1,6 +1,9 @@
 # Decision: what is the answer to the UFO mystery?
 
-Status: **DECIDED by Moshik, 2026-12-05: X5.** This is the book's central decision. Premise, characters and plot come after it.
+Status: **DECIDED by Moshik, 2026-12-05: X5, as defined by Moshik's own Subterrestrial Hypothesis (STH).**
+This is the book's central decision. Premise, characters and plot come after it. Moshik corrected the first
+wording the same day: they are "not exactly 'hidden people'". See "The chosen answer" below; it overrides the
+shorthand in the candidate list and the scoring table.
 
 Test: `research/evidence-map.md` (E-01 to E-20). Scores per feature:
 - A means it accounts for the feature naturally.
@@ -14,8 +17,8 @@ Test: `research/evidence-map.md` (E-01 to E-20). Scores per feature:
 - **X2. Extraterrestrial visitors or probes.** The familiar answer.
 - **X3. Future humans (time travelers).** Masters' "extratempestrial" idea (Lomas et al. CTH3).
 - **X4. Nothing anomalous: secret programs, deception and misperception.** AARO's view, dramatized.
-- **X5. Hidden human relatives, buried under a human cover story (X1 + X4).** The real core is a hidden Earth-born
-  people. Most of the record is mundane, or is deliberate deception by governments that learned the truth and used the
+- **X5. An Earth-native nonhuman species, buried under a human cover story (X1 + X4).** The real core is a
+  subterrestrial civilization (Moshik's STH, below). Most of the record is mundane, or is deliberate deception by governments that learned the truth and used the
   alien myth (and their own secret aircraft) to hide it.
 - **X6. A non-human Earth lineage** (for example, theropod descendants; Lomas et al. CTH2 variant).
 - **X7. Extraterrestrials, buried under a human cover story (X2 + X4).** The obvious rival to X5: real visitors, most of
@@ -52,72 +55,103 @@ contest is X5 vs X7. X5 wins on E-07 (why humanoid), E-04 and E-05 (why water an
 (why no contact), E-20 (freshness). X7 wins on E-03, E-16 and E-17 (technology and hiding come free from elsewhere).
 The book chooses which problems it would rather solve. E-21 to E-29 were added after the scoring; both must answer them.
 
-## Recommendation: X5
+## The chosen answer: Moshik's Subterrestrial Hypothesis (STH)
+
+Source: Moshik's own research, imported to `legacy/research-docs/` (main text `subterrestrial-hypothesis.md`;
+quantified version `cth-evidence-dossier-v2.7.md`). Those are tier 5 until each claim is traced (rule 11). This
+section states the book's canon answer in one page. Numbers are scenario parameters, not established facts.
+
+**Who they are.** Not hidden humans and not "our cousins in caves". A distinct, nonhuman, Earth-native species
+(working label *Homo superior*), descended from one connected Neanderthal population in the Franco-Cantabrian karst
+of southwestern Europe. The Neanderthal and sapiens lines split hundreds of thousands of years earlier. Their
+withdrawal underground began about 50,000 years ago, amid the climate swings of MIS 3 and the arrival of *Homo
+sapiens*. Founder bands of 50-100 each; today 100,000 to 1,000,000 individuals.
+
+**Where they live.** Engineered deep-crustal and subsea enclaves, reached through karst and ocean-floor entrances.
+Caves were only the gateway. Depth, sparse survey coverage and geothermal and hydrothermal heat hide them. Total
+power on the order of 0.2-20 GW, closed-loop air, water and food.
+
+**What they look like, and why (the Grey).** Persistent dim artificial light, first cultivated bioluminescence and
+later electric light, not total darkness. That selects for large low-light eyes (tarsier-like). The "black eyes" are
+lenses, visors or a nictitating membrane. Hyper-neoteny, a large cranium (medicine removed the birth-canal limit),
+a small gracile body and pale skin. After they could edit their own biology, form also follows function.
+
+**Why they are ahead (the Hardware Plateau).** No reset, ever: tens of thousands of years of unbroken continuity.
+Metallurgy about 30,000 BP, cultivation about 20,000 BP, electricity about 15,000 BP, then a long plateau. Computing
+about 2000 BC, AGI about 500 BC, then fusion, and gravitics and transmedium flight about AD 1000. Their advantage is
+continuity first and a modest intelligence edge second (author convention: mean 115 on a human-normed scale; never
+stated in dialogue).
+
+**Their genes.** No interbreeding. One-way sampling of human genetic material, folded in by controlled editing to
+keep their small population healthy. Nothing flows back to us. (The old story's "blood banks since 1954" route is
+optional, not canon.)
+
+**What they want, and why they watch our bombs.** Territorial self-defense and risk management, not benevolence.
+A surface nuclear war threatens their crust, aquifers and the shared biosphere. They manage the risk; they do not
+run human affairs. Concealment and calibrated non-escalation are their default.
+
+**What UFOs are.** Some of the true anomalous residue is their vehicles, probes, decoys and sensors. "Transmedium"
+is commuting to sea-floor entrances. They avoid leaving recoverable hardware, which fits AARO's finding of no
+extraterrestrial evidence.
+
+**The alien mask.** They hide behind the space-alien story (Mac Tonnies' cryptoterrestrials), and governments that
+hold fragments of the truth keep the same story because it serves them too. Two masks, one on top of the other.
+
+**What it is not.** Folklore (Hopi Ant People, the aos si) is at most a weak echo. Lore such as the Greada treaty and
+Dulce is scaffolding for characters, never evidence the narrative asserts.
+
+**Disclosure.** Gradual, contested and fragmented in real life. In the book, the protagonist drives it to full
+disclosure at the climax. The end state is a humanity that knows it shares the Earth with a more intelligent and
+more advanced species (Moshik, 2026-12-05). How people come to terms with that is sequel territory, so the book ends
+on the knowledge, not on its long aftermath.
+
+## Why X5 was recommended
 
 **Why it believes.**
 - It accepts what the official record says: most sightings are ordinary, insider claims are often circular, and secret
   aircraft explain a lot (E-01, E-10, E-11).
 - That makes the remaining core more credible, not less.
-- Every famous feature is covered by three causes: a hidden Earth-born people, human misperception, and a government
-  cover story.
+- Every famous feature is covered by three causes: an Earth-native species, human misperception, and a cover story
+  (theirs and the governments').
 - The cover story explains the contradictions: officials who sincerely believe in alien bodies, and others who
   sincerely deny them.
 
 **Why it is coherent.**
-- Pale skin, small bodies and big heads come from one cause: generations in low light with scarce energy. The eyes
-  need care. Animals in total darkness lose their eyes; big eyes belong to dim-light life (nocturnal and deep-sea
-  animals). So the refuges must be dimly lit, not dark, or the famous "black eyes" are protective lenses over
-  light-sensitive eyes, or both (Q-018).
-- Water and entry points, nuclear interest (a war on the surface poisons their water and shakes their refuges) and
-  the 1947 start (radar, jets and the bomb arrive together) all come from the same cause.
-- They were always here. In 1947 we finally became able to see them, and dangerous enough to watch.
+- The Grey look comes from one cause: tens of thousands of years under dim artificial light, then self-design.
+- Water and entry points, nuclear interest (a war on the surface poisons their water and shakes their crust) and the
+  1947 start (radar, jets and the bomb arrive together) all come from the same cause.
+- They were always here. In 1947 we became able to see them, and dangerous enough to watch.
 
 **Why it is fresh.** Readers know the alien answer and the debunker answer. A sourced, testable answer that is
-neither will be new to most of them. It also has a real academic anchor (Lomas et al. 2024) and a real "why now"
-(the 2026 file releases).
+neither will be new to most of them. It has a real academic anchor (Lomas et al. 2024; STH is a quantified subtype of their second family)
+and a real "why now" (the 2026 file releases).
 
-**What must be researched before the premise locks (the two P rows that matter).**
-- E-17, hidden from science. There is a real anchor: Denisovans were discovered in 2010 almost entirely from DNA,
-  a whole human population science missed. *Homo floresiensis* and *Homo luzonensis* show small-bodied hominins
-  surviving in isolation until roughly 50,000 years ago (to verify). Questions:
-  - How long a divergence makes the morphology believable?
-  - What population size can sustain a culture?
-  - Where can a refuge be deep enough to escape seismic, satellite and geological survey?
-  - Would any interbreeding show in human DNA?
-- E-16, where the technology came from. A small population needs a long, stable history, deep energy (geothermal) and
-  a material base. The rules of their craft must be stated and limited (the five observables, E-03). This is the
-  book's largest extrapolation.
+**What must be researched before the premise locks.**
+- E-17, hidden from science: Denisovans found almost entirely from DNA (2010); *H. floresiensis* and *H. luzonensis*
+  as isolated small-bodied survivors (verify dates). Heat, waste, seismic, eDNA and genome signatures, worked with
+  the numbers in Moshik's dossier (Q-018, Q-019).
+- E-16, where the technology came from: the Hardware Plateau timeline and the rules and limits of their craft
+  (Q-020). This is the book's largest extrapolation.
 
-**The strongest objection.** "A whole civilization can't hide underground." The book answers it with numbers: how
-few they are, how deep they are, what they live on, and why our instruments have not looked there. The answer is
-dramatized, as the investigator's own disbelief is broken down by evidence.
+**The strongest objection.** "A civilization can't hide under our feet." The book answers it with numbers: how few
+they are, how deep, what they run on, and why our instruments never looked there. It is dramatized as the
+investigator's own disbelief, broken down by evidence.
 
 ## The five strongest objections to X5 (critic, 2026-12-05) and the planned answer
 
-1. **Technology gap.** A small hidden people outflies the Navy. Planned answer: Q-020 sets limits.
+1. **Technology gap.** A small population outflies the Navy. Planned answer (Q-020):
    - Most "five observables" sightings are sensor artifacts (the book says which).
-   - The real craft are few, slow by comparison, and good at one thing: moving between water and air quietly.
-   - Their history is long and continuous (tens of thousands of years without collapse), and their energy is deep
-     geothermal.
-   - Still the book's largest extrapolation, and it must be stated before it matters.
-2. **Hiding from science.** Heat, waste, seismic noise, mining, environmental DNA, genomes. Planned answer: Q-018 and
-   Q-019.
-   - A small population.
-   - Deep refuges under ocean margins or volcanic islands, where geothermal heat masks their own.
-   - Waste returned to geology.
-   - eDNA sampling is recent and sparse.
-   - Old interbreeding would read as an "archaic ghost lineage", which geneticists already find in human genomes
-     (verify: ghost introgression papers).
-3. **Why so visible?** Planned answer: E-28. They became visible when we did:
-   - After 1945, radar, jets and nuclear tests forced them to watch the surface.
-   - Since the 2000s, infrared sensors and everyone's phone see far more than before.
-   - Most of what is seen is them watching our weapons, the one risk they can't ignore.
-4. **A secret across rival nations.** Planned answer: E-29.
-   - Very few people ever knew the core.
-   - Each government holds only its own fragment.
-   - Leaks happen constantly, but they are absorbed by the alien myth and the debunkers alike.
-   - The cover story works because it never had to be airtight.
-5. **Grey biology and occupant variety.** Planned answer: Q-018 and E-26.
-   - Dim light, not darkness, plus eye protection.
-   - Only one people is real. The other occupant types are culture, misperception and hoax, and the book shows how one
-     sighting becomes many stories.
+   - Continuity explains the lead: no collapse in 50,000 years, AGI since about 500 BC, fusion, then gravitics.
+   - The craft's rules and limits are stated before they matter. Still the largest extrapolation.
+2. **Hiding from science.** Heat, waste, seismic noise, mining, eDNA, genomes. Planned answer (Q-018, Q-019):
+   - A small population, 0.2-20 GW, under ocean margins and geothermal regions where natural heat masks theirs.
+   - Waste returned to geology; eDNA sampling is recent and sparse.
+   - No interbreeding, so no trace in human genomes; their own genome would nest inside *Homo* with a Neanderthal
+     origin, which is the test the book can stage.
+3. **Why so visible?** (E-28). They became visible when we did: radar, jets and the bomb after 1945; infrared and
+   phones since the 2000s. Most of what is seen is them watching our weapons.
+4. **A secret across rival nations.** (E-29). Few ever knew the core; each government holds a fragment; leaks are
+   absorbed by the alien myth and the debunkers alike. The cover never had to be airtight, and the species itself
+   keeps the alien mask on.
+5. **Grey biology and occupant variety.** Dim light, not darkness, plus lenses or visors and self-design (Q-018).
+   Only one species is real; other occupant types are culture, misperception and hoax (E-26).

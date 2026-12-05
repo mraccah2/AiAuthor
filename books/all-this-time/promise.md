@@ -28,9 +28,15 @@ tense: past
   - A reveal ladder that is the book's spine. Each act turn gives a piece of the answer that reframes earlier evidence.
   - The full "click" lands late, when the whole real record suddenly makes sense.
   - The climax turns on the answer itself.
-- **The answer (Moshik, 2026-12-05): X5.** A hidden Earth-born people, descended from an offshoot of the human
-  lineage, buried under a government cover story that uses the alien myth. Most of the record is mundane or deliberate
-  deception. See `research/decisions/explanation-options.md` for the scoring and the five objections the book must answer.
+- **The answer (Moshik, 2026-12-05): X5, in Moshik's Subterrestrial Hypothesis.** Not hidden humans: a distinct,
+  nonhuman, Earth-native species descended from a Neanderthal population that went underground about 50,000 years
+  ago, now a small, far more advanced civilization in deep-crustal and subsea enclaves. They hide behind the alien
+  myth, and governments that hold fragments of the truth keep the same mask. Most of the record is mundane or
+  deliberate deception. See `research/decisions/explanation-options.md` ("The chosen answer") and the objections the
+  book must answer.
+- **Where it ends (Moshik, 2026-12-05):** humanity learns it shares the Earth with a more intelligent and more
+  advanced species. The book ends on that knowledge. How humanity comes to terms with it is left for a possible
+  sequel, which is unlikely; this book must stand alone.
 
 ## Reader promise
 The first believable answer to the UFO mystery, one that fits the real record from 1947 to the 2026 file releases,
@@ -65,7 +71,7 @@ Thriller (genres/thriller.md), tailored. Each line is the plan; premise and spin
 - [ ] Hero becomes the victim: the cover-story machine turns on the investigator (discredited, ridiculed, stripped of access).
 - [ ] Hero at the mercy of the villain: a face-off decided by the investigator's gift, and that gift is understanding the evidence.
 - [ ] False ending: the disclosure seems done or safe, then the cover story re-forms around it, and the protagonist must push it the last step.
-- [ ] Justice prevails or fails: what the public record finally says after the disclosure the protagonist forced.
+- [ ] Justice prevails or fails: what the public record finally says after the disclosure the protagonist forced. The world now knows it shares the Earth with a more advanced species.
 
 Explanation overlay:
 - [ ] Evidence map covered.

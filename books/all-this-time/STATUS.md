@@ -3,7 +3,7 @@
 | # | Stage | State | Signed off | Notes |
 |---|-------|-------|-----------|-------|
 | 0 | Promise | PASSED | Moshik, 2026-12-05 | promise.md; signed off in thread ("Yes.") |
-| 1 | Premise | open | | Started 2026-12-05 |
+| 1 | Premise | in review | | Moshik chose P1 Seventy-two hours (2026-12-05) |
 | 2 | Story bible | not started | | |
 | 3 | Characters | not started | | |
 | 4 | Spine | not started | | |

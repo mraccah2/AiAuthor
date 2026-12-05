@@ -27,3 +27,10 @@ One entry per speculative leap. The line between real and invented must always b
 - Rules this creates: the book's year must be late enough for the boat to be at sea (decide at the premise stage). The evidence on the page must fit a cut-off Chinese submarine equally well.
 - Where the reader learns it: never confirmed (promise decision 2). The reader sees the US lose the North Korean boat early; experts in the story raise it; the public record says "we don't know".
 - Hardness: plausible.
+
+## X-002 — Seyari interception of missiles (to be developed with Q-014 before the spine gate)
+
+- Real basis: to research (Q-014).
+- Where the book departs: Seyari craft can intercept some ballistic missiles in flight.
+- Limits already decided: partial success only; they lose craft; they cannot save the climax; rules planted before the midpoint.
+- Hardness: target plausible, currently hand-waved.

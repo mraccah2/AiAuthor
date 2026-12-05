@@ -65,8 +65,9 @@ Full shape: `research/decisions/disclosure-motive.md`.
   fictional prime contractor and its retrieval side in CIA's science directorate. Since 2021, AI on national-lab
   compute has cracked field propulsion from Seyari hardware; 8-12 autonomous transmedium hunter craft now exist. They
   urge the President toward a disarming strike on China (missiles, bombers and submarines) before 2030, framed with
-  the real dispute over China's silos. The same hunters can find Seyari enclaves. Their director is sincere: a
-  species a thousand years ahead cannot be trusted, and America needs leverage before a rival gets it. Her tools
+  the real dispute over China's silos. The same hunters can find Seyari enclaves. Their director is sincere: it is a new
+  Manhattan Project, AI-assisted, far faster and far smaller, and China is racing for the same weapon; whoever gets
+  it first can cut the other's command in minutes, so America must strike first (`research/decisions/race-motive.md`). Her tools
   rise with each thing Mercer discovers: classification, surveillance, discrediting, pressure on his daughter, then
   deniable contractors. Full design: `research/decisions/breakers-design.md`.
 - **The Keepers:** the diplomacy and science side that has been in contact with the Seyari for years: a State

@@ -1,6 +1,9 @@
 # The Breakers, their weapon, and the people who stop them
 
 Status: PROPOSAL for Moshik (2026-12-05), revised after a separate expert-reviewer pass (fixes listed at the end).
+**Superseded in part by `weapon-and-timeline.md`:** the development dates, craft counts, the strike plan and the
+2027 setting (Moshik: the book reads as "current day", set in 2027; the President is fictional). Where they differ,
+that file wins.
 Built from his brief and two research notes: `research/source-notes/breakers-home.md` and
 `research/source-notes/first-strike-china.md`.
 

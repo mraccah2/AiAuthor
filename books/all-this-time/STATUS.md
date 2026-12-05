@@ -36,6 +36,7 @@ Only the author sets PASSED.
 2026-12-05 · The species is named the Seyari again (Moshik). The hero's job is AARO field operations, but the book follows one credible sighting he won't drop; scrutiny and danger rise with each discovery; the last rungs of the answer come from the Seyari themselves (Moshik) · premise.md
 2026-12-05 · Disclosure motive D2 (Moshik): one department (the Breakers, a legacy compartment) secretly broke the arrangement with the Seyari; another (the Keepers, NSC-tied) holds it; the hero (AARO) discloses with the Seyari's blessing to stop a secret war · premise.md, research/decisions/disclosure-motive.md
 2026-12-05 · Protagonist named Mercer. Breakers = Air Force waived SAP + contractor + CIA retrieval side, AI-cracked field propulsion, hunter craft for a disarming strike on China; Seyari can't stop it quietly (and the hunters can find enclaves); Keepers = diplomat (State/INR, NSC channel) + physicist + the Seyari (Moshik brief; design proposal reviewed) · premise.md, research/decisions/breakers-design.md, extrapolations X-003
+2026-12-05 · The President is fictional; the book reads as current day, set in 2027 unstated; breakthrough = frontier-AI control law, late 2025 to early 2026; 8 craft in 2027, 3-4 declared ready; the plan is damage limitation and does not close (Moshik direction; researched; expert-reviewed) · research/decisions/weapon-and-timeline.md (supersedes timeline in breakers-design.md)
 
 ## Waivers
 <!-- date · stage · what was skipped · author's reason -->

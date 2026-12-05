@@ -42,3 +42,6 @@ One entry per speculative leap. The line between real and invented must always b
   the Alcubierre metric needs negative energy; Podkletnov never replicated). See research/source-notes/breakers-home.md.
 - Rules the book must state before it matters: Seyari rules and limits first; the human copy is cruder, unsafe and
   breaks some of them. Status: invention.
+- Addendum (2026-12-05): X-003 also covers the field-accelerated kinetic launcher and round guidance to 2-3 m at about
+  5 km/s, both derived from the drive. Breakthrough path: an RL-found control law (precedent: DeepMind TCV tokamak
+  control, 2022; verify). See research/decisions/weapon-and-timeline.md.

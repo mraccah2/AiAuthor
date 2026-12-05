@@ -1,6 +1,6 @@
 # Promise — All This Time (rewrite)
 
-Status: DRAFT proposal by Claude, 2026-12-05. Every choice below is a proposal for Moshik to accept or change.
+Status: PASSED, signed off by Moshik 2026-12-05.
 
 genre: thriller                                genre_file: genres/thriller.md
 subgenre: political conspiracy / techno-thriller (national-security insider uncovers a secret the state has kept since 1954)

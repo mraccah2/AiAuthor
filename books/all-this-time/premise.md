@@ -22,9 +22,10 @@ Fixed by the promise:
 - About 90,000 words in about 60 short chapters.
 
 ## Logline (under 40 words: specific hero, want, opponent, stakes)
-A former Green Beret leading the Pentagon's UFO research learns he's the face of the cover-up. To free his charged
-daughter, he must expose the truth before the final file release, while the program that hired him hunts him.
-<!-- 39 words -->
+A former Green Beret investigating UFOs for the Pentagon learns he's the cover-up's honest face. To free the witness
+charged with leaking, he must expose the truth before the final release, while his own program hunts him.
+<!-- 38 words. Hero made 37 and unattached; the witness is a stranger in his case (Moshik, 2026-12-06;
+research/decisions/hero-resume.md) -->
 
 ## What if
 What if the man the government hired to find the truth about UFOs was hired because it already knew, and needed
@@ -43,16 +44,17 @@ The truth reaches the public when the man chosen to be the cover's honest face r
   war it cannot win. Secrecy has kept the peace for eighty years.
 
 ## The hero (working sketch; stage 3 builds him)
-- Ex-Army Special Forces (Green Beret), then a Defense Intelligence Agency case officer. In 2026 he is hired to lead
-  the Pentagon's research into the unresolved UAP cases behind the presidential file release. He works for the
+- 37, single, no children. Ex-Army Special Forces (Green Beret, 1st Group, Indo-Pacific; 18F intelligence sergeant),
+  then a DIA case officer working Chinese military technology. Resume: `research/decisions/hero-resume.md`. In 2026 he
+  is hired to lead the Pentagon's field investigations into the unresolved UAP cases behind the presidential file release. He works for the
   government, as Elizondo did, but his career path is his own: he is a fictional character, not a portrait.
 - He believes he is the first serious investigator with real access. In fact his work is part of the cover. A legacy
   compartment has known the answer since the late 1940s, and his honest search, done in public view, is what makes
   its "nothing found" believable.
 - Why they chose him (stated in Act I, in a speech in praise of the opponent): the public trusts a decorated soldier,
-  and a soldier who has followed orders for twenty years will follow these. They miscalculate the second half.
-- His job on the page: head of field operations at AARO (the real office's Operations division), but the book never
-  shows routine work. From chapter 2 he pulls one string, a very credible multi-sensor sighting (his daughter's), and
+  and a soldier who has followed orders since he was eighteen will follow these. They miscalculate the second half.
+- His job on the page: lead of AARO field investigations (a team inside the real office's Operations division), but the book never
+  shows routine work. From chapter 2 he pulls one string, a very credible multi-sensor sighting (a Navy fighter pilot's: seen by eye, on radar and on the targeting pod, going into the sea), and
   never lets go. Each pull draws more attention and scrutiny to him, each answer costs him something, and the more
   he learns the more his life is at risk. His defining traits are grit and persistence.
 - His gift is reading evidence the way he once read ground: what is missing, what was moved, who benefits. That gift
@@ -68,7 +70,7 @@ Full shape: `research/decisions/disclosure-motive.md`.
   the real dispute over China's silos. The same hunters can find Seyari enclaves. Their director is sincere: it is a new
   Manhattan Project, AI-assisted, far faster and far smaller, and China is racing for the same weapon; whoever gets
   it first can cut the other's command in minutes, so America must strike first (`research/decisions/race-motive.md`). Her tools
-  rise with each thing Mercer discovers: classification, surveillance, discrediting, pressure on his daughter, then
+  rise with each thing Mercer discovers: classification, surveillance, discrediting, pressure on his witness, then
   deniable contractors. Full design: `research/decisions/breakers-design.md`.
 - **The Keepers:** the diplomacy and science side that has been in contact with the Seyari for years: a State
   Department intelligence officer who runs the NSC contact channel, and a retired national-lab physicist. They want
@@ -85,7 +87,7 @@ Full shape: `research/decisions/disclosure-motive.md`.
 ## Stakes
 | Layer | What can be lost | Who the reader sees lose it |
 |---|---|---|
-| Personal | His daughter's freedom, and his own life | His daughter, a Navy sonar technician charged over the recording he is investigating |
+| Personal | His name, his clearance, the witness who trusted him, and his own life | The Navy pilot he talked into reporting, grounded and charged over the video he is investigating |
 | Professional | His name as the trusted investigator; his clearance; his old unit's trust | The hero, recast in public as a conspiracy crank |
 | Public | The world's one chance to learn the truth on its own terms, instead of a planted alien story, or a confrontation forced on both species | The public, through the release coverage and the people around him |
 
@@ -102,8 +104,8 @@ official. Readers have watched the government promise disclosure and hand them v
 
 ## One-paragraph story (Snowflake step 2: five sentences)
 Each sentence carries a rung of the answer; each kinetic beat answers a discovery.
-1. Setup and catalyst: his daughter's submarine tracks an object entering the sea off its base; the Pentagon UFO
-   cell he was just hired to lead is handed the case, the raw data vanishes and she is charged (about 10%); he copies
+1. Setup and catalyst: a Navy fighter pilot sees and records an object that goes into the sea; the Pentagon UFO
+   cell he was just hired to lead is handed the case, the raw data vanishes and the pilot he talked into reporting is charged (about 10%); he copies
    what is left before surrendering it, his first defiance, and that week his house is searched by people with no
    warrant (rung 1: something real goes into the water, and someone already knows).
 2. First disaster, into Act II: reading the real record from 1947 to 2026 against the copied data, he sees the
@@ -112,24 +114,24 @@ Each sentence carries a rung of the answer; each kinetic beat answers a discover
 3. Midpoint turn: a tissue sample traced from an old case sequences as no alien but a living Earth species descended
    from Neanderthals, and he learns what the compartment will do on release day; the first attempt on his life
    follows the next morning and fails because of his training (about 50%) (rung 3: who they are).
-4. All is lost: his geneticist is killed, the sample seized, his daughter offered a deal if he goes silent, and the
-   cover machine makes him a laughingstock; alone and hunted, he follows the sea-floor record his daughter's
-   submarine captured to the one place left to look, and the Seyari, who have watched him pull the string, make
+4. All is lost: his geneticist is killed, the sample seized, he is offered a deal (his record back, the pilot's charges dropped) if he goes silent, and the
+   cover machine makes him a laughingstock; alone and hunted, he follows an undersea sensor's buried contact report
+   from the night of the sighting to the one place left to look, and the Seyari, who have watched him pull the string, make
    contact on their terms (about 75%) (rung 4: they are real, and they choose him).
 5. Climax and resolution: the last parts of the answer come from the Seyari themselves, where they came from, why
    they watch our bombs and how far ahead they are; he gets proof no one can deny, and on release day he forces full
    disclosure by his own act, putting the raw proof beyond any one government's reach (Q-030); the compartment
-   re-frames it as the alien story (false ending), and he pushes it the last step by refusing the deal for his
-   daughter, with her consent; the "click" lands as the whole real record falls into place, and the world learns it
+   re-frames it as the alien story (false ending), and he pushes it the last step by refusing the deal, with the
+   pilot's blessing; the "click" lands as the whole real record falls into place, and the world learns it
    shares the Earth with a species far more advanced than itself (rung 5: the whole answer).
    Guardrail: the Seyari tell him and, once he persuades them, consent; they do not act for him. Disclosure is his choice and his act (no deus
    ex machina). The war stays a threat the disclosure prevents, never a set piece.
 
 ## Opening five chapters (plan for the higher bar)
-1. The encounter, from his daughter's station in the sonar room, live and dangerous (the boat is shadowed).
+1. The encounter, from the cockpit: vectored onto an unknown, eyes on it, then it goes into the sea. Live and dangerous.
 2. The hero, newly installed, briefing the press on how seriously the Pentagon now takes UAP; then handed her case.
 3. The data disappears; he copies what is left; a short chapter from the compartment's side shows it being buried.
-4. His daughter is charged; he learns the case was routed to him; the house search.
+4. The pilot he promised to protect is grounded and charged; he learns the case was routed to him; the house search.
 5. The release date and his cell's deadline are announced (the clock, about 8%); the speech in praise of the opponent.
 
 ## Load-bearing extrapolations and authenticity risks
@@ -139,13 +141,13 @@ Each sentence carries a rung of the answer; each kinetic beat answers a discover
 | How AARO, the 2026 release and the Governance Board work; a "final tranche" | Q-024 |
 | A legacy compartment hidden for eighty years | Q-025 (extrapolation, log in extrapolations.md) |
 | The multi-sensor ocean track and the base | Q-026 |
-| Charging a sonar technician; the deal | Q-027 |
+| Charging a Navy pilot over the pod video; grounding; the deal | Q-027 |
 | Deniable contractors at home, kept believable | Q-028 |
 | A living-lineage genome from an old sample | Q-029 |
 | One man forcing disclosure on release day | Q-030 |
 | Reaching and documenting a sea-floor entrance (depth, vehicle, survival) | Q-031 |
 | A planted "final disclosure": could it be built and sold? | Q-032 |
-| Conflict of interest: a case involving his own daughter | Q-033 |
+| (Conflict of interest with a daughter: moot after the 2026-12-06 change) | Q-033 closed |
 | The species' technology and its limits (SF overlay) | Q-020, Q-034 |
 
 ## Options considered
@@ -167,7 +169,7 @@ and the same ending.
   cannot win.
 - **Inciting event (~8-10%):** the raw data for his case (P-8 sonobuoys, an F/A-18's radar, a submarine's sonar)
   is pulled from his system by an office he didn't know existed, and the sailor who recorded it is charged.
-- **Personal stake:** that sailor is his daughter, a sonar technician. Her career and freedom depend on him.
+- **Personal stake:** that sailor reported because he promised protection. (Superseded option text, kept as history.)
 - **Clock:** the date of the final tranche of the presidential file release. The compartment plans to use it to
   close the residue for good, with a planted "final disclosure" that tells the alien story.
 - **Reveal ladder:** the sea entry, then the real record re-read (1947, Robertson, Malmstrom), then a genome, then a

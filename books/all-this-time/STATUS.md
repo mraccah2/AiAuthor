@@ -43,6 +43,8 @@ Only the author sets PASSED.
 2026-12-06 · Mercer is 37, single, no children; ex-Green Beret (1st SFG, 18F) then DIA case officer on Chinese military tech; leads AARO field investigations. The daughter is cut: the witness is a Navy sonar technician who is a stranger in his case, charged after he promised protection (Moshik) · research/decisions/hero-resume.md, premise.md, plot-summary.md, Q-033 closed, Q-042
 2026-12-06 · The witness is a Navy fighter pilot (not a sonar tech): sees the object by eye, radar and pod, watches it enter the sea; grounded and charged; the case itself is the engine (Moshik) · research/decisions/hero-resume.md, premise.md, plot-summary.md
 2026-12-06 · Draft discovery ladder (one reveal per chapter, 60 chapters) written ahead of stage 4 at Moshik's request in words; not a spine lock, premise gate still open · research/decisions/discovery-ladder.md
+2026-12-06 · Temporary names (Claude, at Moshik's request): the Neighbors (species), Lodestone (the black program, formerly "Breakers"), the Channel (formerly "Keepers"); older files keep old names as history · research/decisions/names.md
+2026-12-06 · Spine draft 1 evaluated ahead of stage 4 at Moshik's request in words: 3 FAIL (beat timing, obligatory face-off, research gate), 6 WEAK, 1 PASS · outline/*.md, review/spine-2026-12-06.md
 2026-12-05 · Moshik: find a different name for the species ("Seyari" doesn't stick). Name pending · all artifacts use "Seyari" until chosen
 
 ## Waivers

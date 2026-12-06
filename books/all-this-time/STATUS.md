@@ -28,6 +28,7 @@ Only the author sets PASSED.
 2026-12-05 · 1 · Moshik chose P1 The Residue, hero reshaped: ex-special forces working for the government like Elizondo, unknowingly part of the cover; kinetic when he gets too close.
 2026-12-05 · 1 · Claude scored (separate critic): no FAIL; WEAK logline and risks list; concerns on hero's gift vs promise, rungs per sentence, opening, coincidence. All fixed in premise.md. Awaiting Moshik's sign-off.
 2026-12-05 · R · Research note on UAP whistleblowers 2017-2026 (research/source-notes/uap-whistleblowers.md) for the hero composite.
+2026-12-06 · R · Research gate scored by separate critic: FAIL (items 1 and 6). Fallbacks, stub sheets and register fixes applied; ladder draft 9 and reveals carry the research corrections. Remaining WEAK: open questions Q-044/Q-049/Q-050, stub place sheets, logistics. See review/gate-R-research-2026-12-06.md. Awaiting Moshik's sign-off.
 
 ## Canon changes
 <!-- date · what changed · which artifacts were updated -->

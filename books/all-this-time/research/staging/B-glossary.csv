@@ -1,0 +1,41 @@
+term,expansion,domain,meaning,who_uses_it,how_it_is_said,period,source_ids,notes
+SOCAL,Southern California (Range Complex / OPAREA),jargon,The Navy's offshore training and testing complex off Southern California,"Aircrew, ship's company, range staff","""SO-cal""; ""out in SOCAL""",current,SRC-200,
+W-291,Warning Area 291,jargon,The huge warning area off Southern California where most SOCAL flying happens,"Aircrew, controllers","""Whiskey two-ninety-one"" or ""two-ninety-one""",current,SRC-200,Spoken form from phonetic convention; unverified in a source.
+Warning area,,jargon,"Special use airspace from 3 nm off the coast, hazardous to non-participants","Pilots, FAA",plain,current,SRC-221,
+SUA,Special use airspace,jargon,"Airspace with defined dimensions and times for military or hazardous use (warning, restricted, MOA)","Pilots, FAA, schedulers","""S-U-A""",current,SRC-221;SRC-220,
+Hot,,jargon,An SUA block that is active (status H in the FAA schedule),"Pilots, controllers, range schedulers","""the area's hot""; ""cold"" when inactive",current,SRC-220,
+NOTAM,Notice to Air Missions,jargon,Published notice of hazards or airspace activation,Pilots,"""NO-tam""",current (renamed from Notice to Airmen in 2021),SRC-221,Rename date from memory; check.
+SCI,San Clemente Island,geography,Navy-owned island with land ranges,"Navy, Marines","""S-C-I"" or ""Clemente""",current,SRC-200,
+SOAR,Southern California Anti-Submarine Warfare Range,jargon,Instrumented underwater tracking range west of SCI,"Range staff, ASW crews","""soar""",current,SRC-200,
+SCORE,Southern California Offshore Range,jargon,"The larger offshore range containing SOAR; its operations centre is at NAS North Island","Range staff, fleet","""score""",current,SRC-200;SRC-201,
+SWTR,Shallow Water Training Range,jargon,Planned shallow-water extension of SOAR with seafloor nodes,Range planners,"""swatter"" (unverified)",2008 plan onward,SRC-200,Pronunciation unverified.
+M3R,Marine Mammal Monitoring on Navy Ranges,jargon,System that listens for whales through range hydrophones,"Range biologists, acousticians","""M-three-R""",current,SRC-201,
+HARP,High-frequency Acoustic Recording Package,jargon,Scripps seafloor acoustic recorder,"Scripps acousticians","""harp""",current,SRC-202,
+IUSS,Integrated Undersea Surveillance System,institutions,The Navy's fixed and mobile undersea listening enterprise,"Undersea surveillance community","""I-U-S-S""",current,SRC-203,
+SOSUS,Sound Surveillance System,institutions,Cold War seafloor hydrophone arrays; IUSS's ancestor,"Old hands, historians","""SO-sus""",1954 onward,SRC-203,
+SURTASS,Surveillance Towed Array Sensor System,gear,Ships towing long passive arrays for IUSS,Undersea surveillance,"""SUR-tass""",current,SRC-203,
+FDS / ADS,Fixed Distributed System / Advanced Deployable System,gear,Later IUSS seabed sensor systems,Undersea surveillance,"""F-D-S""",1990s onward,SRC-204,
+TUSC PAC,Theater Undersea Surveillance Command Pacific,institutions,Former NOPF Whidbey Island; IUSS processing and reporting command,Undersea surveillance,"""tusk pack"" (unverified)",current,SRC-205,Pronunciation unverified.
+Acoustic intelligence,ACINT,jargon,Intelligence from underwater sound,"Analysts, sonar techs","""ACK-int""",current,SRC-205,Abbreviation ACINT from memory.
+Transient,,jargon,"A short, non-continuous underwater sound (a clank, a launch, a burst)","Sonar operators, analysts","""we had a transient bearing two-seven-zero""",current,,Common sonar usage; no source opened. Unverified.
+E-2 / Hummer,E-2D Advanced Hawkeye,gear,Carrier airborne early warning and control aircraft,Carrier aircrew,"""the E-2"", ""Hawkeye"", nickname ""Hummer""",current,SRC-216,"Nickname ""Hummer"" from memory; unverified."
+Controller,,jargon,The E-2 or ship's air intercept controller who vectors fighters,Aircrew,"""Contact your controller""; ""check in with [callsign]""",current,SRC-216;SRC-217,
+BRAA,"Bearing, range, altitude, aspect",jargon,Format for a controller's call locating a target relative to the fighter,"Controllers, aircrew","""brah""; e.g. ""BRAA two-three-zero, twenty, twenty thousand, hot""",current,SRC-217,Call format from memory; tier 4 source mentions BRAA only.
+Vector,,jargon,A heading given by a controller to steer an aircraft,"Controllers, aircrew","""vector two-four-zero""",current,SRC-217,
+Bogey,,jargon,"Radar or visual contact whose identity is unknown","Aircrew, controllers","""bogey""",current,,"Multi-service brevity word (ATP 1-02.1); not opened. Unverified."
+Bandit,,jargon,Contact identified as enemy,Aircrew,"""bandit"" (would NOT be used for a UAP in peacetime)",current,,Brevity; not opened.
+Tally / No joy,,jargon,Have / do not have visual on the target,Aircrew,"""tally one"", ""no joy""",current,,Brevity; not opened.
+Picture,,jargon,The controller's air situation summary,"Aircrew, controllers","""Request picture""",current,,Brevity; not opened.
+WSO,Weapon systems officer,jargon,Back-seater in the F/A-18F who runs sensors and the pod,Aircrew,"""WIZ-oh""",current,,"Common usage; track-c note uses WSO."
+Pod / FLIR,Targeting pod / forward-looking infrared,gear,"The ATFLIR (or newer) pod; ""FLIR"" also means its IR picture","Aircrew, intel","""get it in the pod""; ""on the FLIR""",current,SRC-215;SRC-217,
+ATFLIR,Advanced Targeting FLIR (AN/ASQ-228),gear,Raytheon targeting pod on Super Hornets,"Aircrew, maintainers","""AT-fleer""",2003 onward,SRC-215,Pronunciation unverified.
+DAS,Distributed Aperture System (AN/AAQ-37),gear,F-35's six-camera spherical IR system,F-35 pilots,"""das"" (rhymes with gas)",current,SRC-218,Pronunciation unverified.
+EOTS,Electro-Optical Targeting System,gear,F-35's internal targeting sensor,F-35 pilots,"""EE-ots""",current,SRC-219,Pronunciation unverified.
+HDVR,High-definition video recorder,gear,F/A-18 recorder for mission and incident video,"Aircrew, maintainers, intel","""the recorder"", ""the tape"" (old habit)",2023 onward,SRC-211;SRC-212,"""Tape"" as legacy slang suggested by SRC-217's use of tapes in 2004; unverified for today."
+RMU,Removable memory unit,gear,The cartridge pulled from the jet after landing,"Maintainers, intel, aircrew","""pull the RMU""; ""the card"" (unverified)",current,SRC-211;SRC-212;SRC-213,
+DTU,Data transfer unit,gear,Loads mission data and records avionics data,Maintainers,"""D-T-U""",current,SRC-213,
+CVIC,Carrier Intelligence Center,jargon,Where aircrew debrief and intel collects recordings,"Aircrew, intel","""SEE-vick""",current,SRC-217,Pronunciation from memory.
+MISREP,Mission report,jargon,Post-flight report sent up the intelligence chain,"Aircrew, intel","""MIZ-rep""",current,SRC-217,
+CIC,Combat Information Center,jargon,Ship's tactical centre where radar operators and controllers sit,Ship's company,"""C-I-C""",current,SRC-217,
+SPY-1 / SPY-6,AN/SPY-1 (Aegis) / AN/SPY-6 radar,gear,Ship phased-array radars on cruisers and destroyers,Ship's company,"""Spy-one"", ""Spy-six""",current,SRC-217,"SPY-6 fielding on SOCAL ships in 2027: unverified."
+Range Ops,SCORE Range Operations Center,institutions,Controls and logs range events at NAS North Island,Range staff,"""Range""; ""ROC""",current,SRC-200,

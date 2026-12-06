@@ -71,9 +71,9 @@ Joint Operations Command Center, the alert brigades and trailed submarines), not
   have agreed to stop (Al Jazeera's analysis: 2026's decapitation aim "erased all diplomatic off-ramps"). The Islamic Republic itself survived.
 
 **And the procedures say the same:**
-- No automated system is not the same as no delegation. China reportedly built skip-echelon links from the CMC Joint
-  Operations Command Center straight to launch crews, and officer liaison teams that hand-carry written orders when
-  links fail [CONTESTED: tier 4 only; needs a tier-2 source, Q-039]. Those are machines for getting an order through a broken chain.
+- No automated system is not the same as no delegation. Orders can skip echelons from Rocket Force headquarters
+  straight to launch brigades, and officer liaison units hand-carry orders when links fail; Cunningham (2019) found
+  no evidence of pre-delegation to land-based forces [tier 2, research gate, Q-039]. Those are machines for getting an order through a broken chain.
 - China is moving toward launch on warning ("early warning counterstrike"), and an NDU item (21 Nov 2025) praised a Rocket
   Force research official for "eliminating security measures that slowed down command and control processes" [REAL,
   via Jamestown]. A posture built for minutes cannot depend on one man
@@ -101,8 +101,8 @@ Joint Operations Command Center, the alert brigades and trailed submarines), not
   first test in 1964, as they watch everyone's. Paper orders can't be watched, but drills can: through 2026 they
   watched brigades fire dummy rounds after a simulated CMC silence of a set number of hours. From that they judge that
   sealed orders likely exist; they say so as a judgement, not a fact (Moshik).
-- **The mechanism, consistent with warhead custody:** warheads are held by the central storage base (Base 67, formerly
-  Base 22; verify, Q-041) and issued on CMC order. So the 2026 change has two parts: (a) brigades on the new early
+- **The mechanism, consistent with warhead custody:** warheads are held by the central storage base (Base 67 at Baoji;
+  "formerly Base 22" rests on one tier-3 source, so older characters may say "the old Base 22") and issued on CMC order. So the 2026 change has two parts: (a) brigades on the new early
   warning alert keep a few missiles with warheads mated, with storage-base detachments co-located [how many are mated
   is CONTESTED in public reporting]; (b) the sealed order needs the brigade commander and his political commissar
   together, and opens only when the CMC is silent and attack warning is confirmed. The Party's dual command, the thing

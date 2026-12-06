@@ -1,0 +1,7 @@
+term,expansion,domain,meaning,who_uses_it,how_it_is_said,period,source_ids,notes
+aDNA,ancient DNA,jargon,DNA from old remains; also the specialist clean-room labs that handle it,geneticists,"""ay-DNA""; ""the aDNA lab""",current,SRC-412;SRC-413,A 1980 sample is not aDNA but goes to an aDNA lab for its clean rooms
+blank,extraction blank / negative control,jargon,A tube processed with no sample to catch contamination,lab staff,"""the blanks came back clean""",current,SRC-413,
+damage pattern,deamination signal,jargon,Excess C-to-T changes at DNA fragment ends that mark old DNA,geneticists,"""no damage pattern, so it isn't old""",current,SRC-412,
+FFPE,formalin-fixed paraffin-embedded,jargon,Standard way pathology tissue is stored in wax blocks,pathologists; geneticists,"""eff-eff-pee-ee block""; ""a block""",1950s-now,SRC-414,Likely form of the 1980 autopsy tissue
+nests within,phylogenetic nesting,jargon,A genome sits inside a group's branch on the tree rather than beside it,geneticists,"""it nests inside the Neanderthals""",current,SRC-403,The ch-29 line
+Ne,effective population size,jargon,The breeding population size that explains a genome's diversity,population geneticists,"""N-sub-e""; ""tiny Ne""",current,SRC-403,

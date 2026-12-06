@@ -36,8 +36,8 @@ Rules:
   - Launch is decided by Xi as Chairman of the Central Military Commission (the "CMC Chairman responsibility
     system"). A strike takes at least three orders: the CMC order, the Rocket Force order and the launch order.
   - Warheads are mostly stored apart from missiles in peacetime; some units are at heightened readiness.
-  - Redundancy: hardened fiber, satellite and radio; a "skip-echelon" link from the CMC Joint Operations Command Center
-    straight to launch crews; and officer liaison teams that hand-carry written orders if communications fail.
+  - Redundancy: hardened fiber, satellite and radio; "skip-echelon" orders from Rocket Force headquarters straight to launch
+    brigades (Cunningham 2019, research gate); and officer liaison teams that hand-carry written orders if communications fail.
   - Facilities: the Western Hills underground command center; "Beijing Military City" (below); the CMC Joint
     Operations Command Center.
   - Beijing Military City: the FT reported in January 2025 a 1,500-acre construction site about 30 km southwest of
@@ -122,7 +122,7 @@ Rules:
   impossible.
 - **The flaws (the Chairman's lines in the one principals scene):**
   - "Then who signs the ceasefire, and who commands the warheads still in the Qinling store?" China's central warhead
-    custody (Base 22) means it can re-arm in days. The war game shows a reconstituted Chinese retaliation on day 3
+    custody (Base 67, "the old Base 22") means it can re-arm in days. The war game shows a reconstituted Chinese retaliation on day 3
     to 10.
   - China built skip-echelon links and liaison teams so that orders survive. Its "early warning counterstrike"
     posture may be pre-delegated. Nobody can know.
@@ -177,7 +177,7 @@ Rules:
 ## Reviewer fixes applied (2026-12-05)
 - The 1949 CIA estimate, the Alsos date, Beijing Military City and the missile gap corrected and sourced.
 - The 2026 CMC purges added.
-- Decapitation replaced by severing, with reconstitution (Base 22) shown in the war game.
+- Decapitation replaced by severing, with reconstitution (Base 67) shown in the war game.
 - "The Window" recast as a Team B against a dissenting, buried NIE.
 - How the US knows about China's hardware, and chip export controls as the reason China stalled.
 - The President approves readiness and pre-authorization, not a strike; the trigger is a UFO sighting read as

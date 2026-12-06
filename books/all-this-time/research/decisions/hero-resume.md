@@ -25,11 +25,11 @@ Tags: each step has a real basis in `research/source-notes/careers/track-c-opera
 | 2011 | 21 | SFAS at Camp Mackall, selected | track C 2.1 |
 | 2011-13 | 21-23 | Q Course: language (Indo-Pacific, e.g. Tagalog or Indonesian), SERE C, 18B weapons sergeant, Robin Sage | track C 2.1; 2011-13 sequence to verify |
 | 2013-17 | 23-27 | 1st Special Forces Group (JBLM; Indo-Pacific). ODA rotations: Afghanistan, then Philippines, Thailand and Korea exercises | track C 2.2 (1st SFG region); deployments [BK] |
-| 2017 | 27 | SFC; moves to 18F, intelligence sergeant. Advise-and-assist during the Marawi siege (Philippines), running site exploitation on captured weapons, phones and drone debris | 18F (track C 2.3); Marawi 2017 and US SOF advisers [BK, verify]; site exploitation doctrine ATP 3-90.15 |
+| 2017 | 27 | SFC; moves to 18F, intelligence sergeant. During the Marawi siege (Philippines) US SOF advised and assisted but did not join operations (DoD IG): he helps Philippine intelligence exploit phones, documents and drone wreckage their troops carried out, never on the objective | 18F (track C 2.3); Marawi 2017 and US SOF advisers [BK, verify]; site exploitation doctrine ATP 3-90.15 |
 | 2018-21 | 28-31 | Detailed to a captured-materiel and technical intelligence billet: foreign drones and weapons recovered in the Pacific and Middle East | track C Door D; specific billet [INV] |
 | 2022 | 32 | Leaves the Army after 14 years, no pension | [INV]; reason at stage 3 (a fight with the chain of command over a buried report fits his flaw and gift) |
 | 2022-25 | 32-35 | DIA civilian, Defense Clandestine Service case officer, Indo-Pacific: recruits sources on Chinese military technology programs | DCS real, formed 2012 (track C Door B); his targets [INV] |
-| 2026 | 36 | Hired by AARO as a GS-15 to lead its field investigations, the team that goes to the sensor data and the witnesses behind the file releases | AARO Operations division real (track B); GS-14/15 typical; title [INV] |
+| 2026 | 36 | Hired by AARO as a GG-15 (DoD intelligence civilians are on the GG scale; research gate F-511) to lead its field investigations, the team that goes to the sensor data and the witnesses behind the file releases | AARO Operations division real (track B); GS-14/15 typical; title [INV] |
 
 **Why this resume works for the book:**
 - **Credibility:** combat soldier, Green Beret, intelligence officer. He looks good on camera, which is why the cover
@@ -43,8 +43,8 @@ Tags: each step has a real basis in `research/source-notes/careers/track-c-opera
 - **His flaw:** he still trusts the chain of command, even after it buried his report in 2022. He thinks AARO is his
   second chance to do it right.
 
-**Age check:** 36 at GS-15 in charge of a small field team is young but plausible with 18 years of federal service and
-a DIA record [verify typical GS-15 age; Q-042]. "Head of AARO field operations" becomes "lead of AARO field
+**Age check:** 36 at GG-15 (after a GG-14 step in 2024) in charge of a small field team is young but plausible with 18 years of federal service and
+a DIA record [no age data found; defensible]. "Head of AARO field operations" becomes "lead of AARO field
 investigations" (a team inside Operations), which suits his age better.
 
 ## The witness: just his case, a pilot (Moshik: "a pilot is better. Someone who saw something. He looks closely at

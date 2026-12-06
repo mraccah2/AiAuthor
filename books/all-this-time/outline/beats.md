@@ -1,8 +1,8 @@
-# Beat sheet (DRAFT 3, 2026-12-06)
+# Beat sheet (DRAFT 8, 2026-12-06)
 
 target_length_words: 90000
 
-Built from `research/decisions/discovery-ladder.md` (draft 3): 60 chapters of about 1,500 words; chapter N starts at
+Built from `research/decisions/discovery-ladder.md` (draft 8): 60 chapters of about 1,500 words; chapter N starts at
 (N-1)/60 of the book. Written ahead of stage 4 at Moshik's request (premise gate open; characters and bible not built).
 Working names: the Neighbors, Lodestone (villain: its director), the Channel.
 
@@ -21,7 +21,7 @@ Working names: the Neighbors, Lodestone (villain: its director), the Channel.
 | All Is Lost | 75 | 72 | ch 44 | Lodestone | Framed for treason; the director demands the copy face to face; he refuses |
 | Dark Night of the Soul | 75-80 | 73-77 | ch 45-47 | Mercer | Storm-boat knock; contact; refusal; a hunter sweeps the site |
 | Break into 3 | 80 | 80 | ch 49 | Mercer | He passes their test (destroys his best evidence) and convinces them; they set the terms |
-| Finale | 80-99 | 82-95 | ch 50-57 | Mercer | Why they're ahead; proof; pilot taken; the release built under pursuit; Raven Rock; face-off; false ending; the click |
+| Finale | 80-99 | 82-95 | ch 50-57 | Mercer | Proof; pilot taken; release built under pursuit; Raven Rock; face-off; release blocked (false ending); he goes on camera himself (the click) |
 | Final Image | 99-100 | 98 | ch 60 | world | Humanity learns it shares the Earth |
 
 ## Genre obligatory scenes placed
@@ -32,8 +32,8 @@ Working names: the Neighbors, Lodestone (villain: its director), the Channel.
 | Hero learns what the villain wants | Midpoint | ch 30 | The Window: hunters, strike, planted disclosure |
 | Speech in praise of the villain | Act I | ch 10 | His old DIA mentor: eighty years unbroken, always right |
 | Hero becomes the victim | All Is Lost | ch 43-44 | Friend killed, proof seized, framed for treason |
-| Hero at the mercy of the villain; uses his gift | Finale | ch 55 | Captured by the director; the pod copy's second heat signature matches the Raven Rock craft: not Chinese |
-| False ending | Finale | ch 56-57 | The planted alien disclosure lands first (56); his release overturns it (57) |
+| Hero at the mercy of the villain; uses his gift | Finale | ch 55 | Captured by the director; against her scrubbed logs, his chain-of-custody pod copy matches the Raven Rock craft: not Chinese; the DoD official stands the strike down |
+| False ending | Finale | ch 56-57 | Strike stopped, but his release is blocked and the planted alien story lands (56); he goes on camera himself at the cost of his freedom (57) |
 | Justice prevails | Resolution | ch 58-60 | Strike stands down; Congress briefed; the pilot flies |
 
 ## Truby seven steps
@@ -50,8 +50,8 @@ Working names: the Neighbors, Lodestone (villain: its director), the Channel.
 |---|---|---|---|
 | Opening | Fighter cockpit over the sea (ch 1) | Intercept, near collision, object enters the water | Fuel; closing contact |
 | Setup | His house at night (ch 4) | Walks in on the search team; fight | Seconds |
-| Midpoint | Rural meeting site, morning (ch 30) | Ambush after The Window | Minutes |
+| Midpoint | Rural meeting site, the morning after The Window (ch 31) | Ambush | Minutes |
 | Bad guys close in | 2024 crash site (ch 33); Channel safe house (ch 37) | Site exploitation under a drone; contractors' raid | Before the team arrives; minutes |
 | All is lost | Geneticist's lab (ch 43) | Arrives too late; fight with the team inside | Police on the way |
 | Break into 3 | Small boat over the deep site in a storm (ch 45) | Signal, pursuit, contact | Storm and pursuit |
-| Climax | Lodestone operations center, release morning (ch 54-55) | Forced entry; face-off | Minutes to a strike decision |
+| Climax | Lodestone operations center, release morning (ch 54-55) | Entry as the NSC observer's aide; recognized; taken at gunpoint; face-off | Minutes to a strike decision |

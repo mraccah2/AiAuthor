@@ -46,6 +46,7 @@ Only the author sets PASSED.
 2026-12-06 · Temporary names (Claude, at Moshik's request): the Neighbors (species), Lodestone (the black program, formerly "Breakers"), the Channel (formerly "Keepers"); older files keep old names as history · research/decisions/names.md
 2026-12-06 · Spine draft 1 evaluated ahead of stage 4 at Moshik's request in words: 3 FAIL (beat timing, obligatory face-off, research gate), 6 WEAK, 1 PASS · outline/*.md, review/spine-2026-12-06.md
 2026-12-06 · Spine draft 2 (Moshik approved applying the fixes): 5 PASS, 4 WEAK, 1 FAIL (research gate) · research/decisions/discovery-ladder.md, outline/*.md, review/spine-2026-12-06-draft2.md
+2026-12-06 · Spine iterated to draft 8 (Moshik: "keep on iterating"): drafts 5-7 score 9 PASS, 0 WEAK, 1 FAIL (research gate not run); draft 7 critic: ready for drafting after two fixes, applied in draft 8. Spine stays unlocked until characters, bible and research gate pass · research/decisions/discovery-ladder.md, outline/*.md, review/spine-2026-12-06-draft7.md, Q-043
 2026-12-05 · Moshik: find a different name for the species ("Seyari" doesn't stick). Name pending · all artifacts use "Seyari" until chosen
 
 ## Waivers

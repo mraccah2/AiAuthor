@@ -1,98 +1,100 @@
-# Discovery ladder: one reveal per chapter
+# Discovery ladder: one reveal per chapter (draft 2)
 
-Status: DRAFT for Moshik (2026-12-06), written ahead of the spine stage at his request ("build the discovery step by
-step. Every chapter should be another slow reveal."). It becomes the backbone of `outline/reveals.md` at stage 4.
-Built on `premise.md`, `plot-summary.md`, `research/evidence-map.md` (E-codes) and the decisions in this folder.
-"The species" stands in for the new name.
+Status: DRAFT 2 for Moshik (2026-12-06), rewritten with the eight fixes from `review/spine-2026-12-06.md` (Moshik:
+"yes"). Draft 1 is in git history. Written ahead of stage 4 at Moshik's request. Working names: the Neighbors
+(species), Lodestone (the black program; its director is the villain), the Channel (the diplomats and scientists).
 
 **Rules for every chapter**
-- Each chapter answers the question the last one left and opens a sharper one. Nothing is told; Mercer earns each
-  piece through evidence, a person or a place.
-- Each reveal costs him something, and danger rises with knowledge.
+- Each chapter answers the last question and opens a sharper one. Mercer earns each piece through evidence, a person
+  or a place; he works sources the way he was trained to.
+- Each reveal costs him something; danger rises with knowledge.
 - Mundane explanations die one at a time, in the order a skeptical reader would raise them (E-01, E-15).
-- B chapters (short, from the Breakers' side) give the reader dramatic irony; Mercer does not learn what they show.
-- Politics appears only through news beats and only when it changes what Mercer believes about the craft.
-- The five rungs from the premise land at about 10%, 25%, 50%, 75% and the climax.
+- Mercer deduces most of the answer himself before contact. The Neighbors confirm, correct and test; they never act
+  for him.
+- B chapters (short, Lodestone's side) give dramatic irony at regular intervals.
+- From ch 31, each chapter carries the release-day countdown.
+- Politics appears only through news beats that change what Mercer believes about the craft.
+- Rungs: ~10% (something real, someone knows), ~22% (the cover), ~48% (an Earth species; Lodestone's plan), ~75%
+  (contact), climax (the whole answer).
 
-## Act I: something real, and someone already knows (ch 1-15)
-| Ch | Reveal (what Mercer or the reader learns) | The new question | Cost or danger |
+## Act I: something real, and someone already knows (ch 1-13)
+| Ch | Reveal | New question | Cost or danger |
 |---|---|---|---|
-| 1 | Cockpit: the pilot is vectored onto an unknown, sees it by eye, holds it on radar and the targeting pod, watches it go into the sea (E-03, E-04) | What goes into the ocean at that speed? | The pilot nearly collides with it |
-| 2 | Mercer, new lead of AARO field investigations, gets the case: three sensors agree. He believes the pilot | Why did it ignore a fighter? | He promises the pilot protection if they report |
-| 3 | The ship's radar had it descending from very high altitude before the pilot was sent: it was coming down, not loitering | Down from where? | A Navy officer tells him to stop asking for raw data |
-| 4 | The data is gone from AARO's system by morning, pulled under a material-disposition order by an office he can't identify. He had copied the pod video first | Who moves that fast, and on what authority? | He has broken a rule; it can be used against him |
-| 5 | B: a test director logs "trail run complete; anomaly: second contact" | (Reader) Whose test, and what was the second contact? | |
-| 6 | The pilot is grounded and charged over a copy of the video. The charge cites a classification guide dated after the sighting | Who wrote a guide for this one event? | His promise is broken; his director orders him off |
-| 7 | His house is searched without a warrant; nothing taken, his notebooks moved | They want what he copied | First personal danger |
-| 8 | The clock: the final release date is set, and his team's report will close the case. Frame by frame: no plume, and the water churns before the object goes in | Was something under the water rising to meet it? | His report is due on release day |
-| 9 | A missing hour in the ship's log; a quartermaster's notebook shows a scrubbed sonar entry: a fast underwater transient | The ship heard something below | He has to work around his own chain of command |
-| 10 | A retired analyst tells him the office's "nothing found" findings are drafted before cases are worked | Who drafts them? | He is now seen meeting people |
-| 11 | He rereads the real record (Robertson Panel 1953, Blue Book): the debunking was designed, not lazy (E-10) | Designed to hide what? | |
-| 12 | The strongest water cases of 2004-2024 all had data pulled under the same routing code (E-04, E-13) | One hidden owner across twenty years | The routing code trips an alarm |
-| 13 | His own hiring memo: "credible public face." He was hired to front the cover | What does the cover protect? | His name is leaked to the press as "the alien hunter" |
-| 14 | B: the Breakers' director orders Mercer "managed": classification, then discredit | (Reader) How far will she go? | |
-| 15 | **Rung 2 (~25%):** a legacy compartment has hidden one Earth-bound phenomenon since 1947, and his office is its front | What is the phenomenon? | His team is reassigned and his access cut; he goes on alone |
+| 1 | Cockpit: the pilot sees an unknown by eye, holds it on radar and pod, and watches it go into the sea (E-03, E-04) | What goes into the ocean at that speed? | Near collision |
+| 2 | Mercer, new AARO field lead, takes the case: three sensors agree; the ship's radar had it descending from very high altitude | Down from where? | He promises the pilot protection if they report |
+| 3 | By morning the data is gone, pulled under a disposition order by an office he can't identify. He had copied the pod video | Who moves that fast? | He broke a rule to keep the copy |
+| 4 | That night his house is searched; he walks in on the team's last man and a short, ugly fight ends with the man gone | They know he has a copy | First personal danger |
+| 5 | The clock: the final file-release date is announced, and his team's report will close the case that day | What will the report be made to say? | |
+| 6 | B: Lodestone's director reads the test log ("trail run complete; anomaly: second contact") and decides how to handle Mercer | (Reader) Whose test, and what second contact? | |
+| 7 | **Catalyst:** the pilot is grounded and charged under a classification guide dated after the sighting | Who wrote a guide for one event? | His promise is broken; he is ordered off |
+| 8 | Frame by frame: no plume, and the water churns before the object goes in | Did something rise to meet it? | |
+| 9 | He works a young sonar sailor ashore past an NCIS agent: a scrubbed log entry, a fast underwater transient | The ship heard something below | NCIS now watches him |
+| 10 | His old DIA mentor, over drinks, explains the Robertson Panel playbook and that the office's findings are pre-drafted, then delivers the **speech in praise of the villain**: eighty years unbroken, always right, always win | Who are "they"? | The mentor warns him to stop |
+| 11 | He pulls twenty years of water cases under cover of an audit: all the strongest had data pulled under one routing code (E-04, E-10, E-13) | One owner since 2004 | The routing code trips an alarm |
+| 12 | His own hiring memo: "credible public face." He was hired to front the cover | What does it protect? | His name is leaked to the press as the "alien hunter" |
+| 13 | B: the director orders Mercer "managed": classification, then discredit | (Reader) How far will she go? | |
 
-## Act II, first half: it isn't from space (ch 16-30)
-| Ch | Reveal | The new question | Cost or danger |
+## Act II, first half: it isn't from space (ch 14-30)
+| Ch | Reveal | New question | Cost or danger |
 |---|---|---|---|
-| 16 | Space-based infrared shows the object rose from the sea hours earlier, climbed, and came back down (E-04, E-14) | It lives here? | He used a favor he can't repay |
-| 17 | The missile shutdown records (Malmstrom 1967, Minot 1968) cluster at moments of peak nuclear risk (E-05, E-06) | Someone watches our bombs. Why? | |
-| 18 | Professional surveillance on him; he slips it with old tradecraft | They are serious | He is now officially a problem |
-| 19 | The pilot, met in secret: "There were two. The second was under the water." | Two of what? | The pilot risks prison by talking |
-| 20 | A Navy undersea sensor logged the transient heading toward deep water at an impossible speed | Where did it go? | His contact is questioned |
-| 21 | The real Yankee Blue story (WSJ 2025): commanders were briefed on fake saucer programs (E-11) | The alien story itself can be the cover | |
-| 22 | From his DIA years: a source once spoke of a craft China recovered at sea in the 1990s | China has a piece too | Old secrets of his own surface |
-| 23 | B: the six-person math team gets a stable control law on the air-gapped model | (Reader) They are weeks from finished | |
-| 24 | Discredited in public: leaked records, edited clips; he is the crank | The cover is a machine | Friends stop calling |
-| 25 | A retired lab tech kept tissue from an "autopsy" the government called a hoax (E-09) | Is it real? | He has put her at risk |
-| 26 | A diplomat warns him off, then drops a hint: "Ask why they only watch the bombs." | Someone inside wants him to understand | |
-| 27 | First genetic results: not alien chemistry; ordinary DNA; hominin (E-16, E-20) | Human? | The lab is being watched |
-| 28 | News beat (truce lapse, arms sale). Old DIA sources: China's craft program is years behind and unstable | Then why the panic? | |
-| 29 | His director offers him a promotion to stop; she knows everything | How high does it go? | He refuses; there is no way back |
-| 30 | **Rung 3 (~50%):** the sample is a living Earth species descended from Neanderthals. That night an insider gives him "The Window": a hunter craft program, a strike plan, a planted "alien" disclosure for release day. The pilot's two objects were a human prototype and one of theirs, shadowing it | Who built the prototype, and what do the others want? | Next morning, the first attempt on his life fails |
+| 14 | **Break into 2 (rung 2):** a compartment has hidden one Earth-bound phenomenon since 1947; his office is its front. Cut off and reassigned, he chooses to go on alone | What is the phenomenon? | Team gone, access cut |
+| 15 | Space-based infrared: the object rose from the sea hours before it came down (K-3) | It lives here? | A favor he can't repay |
+| 16 | The missile shutdowns (Malmstrom 1967, Minot 1968) came at moments of peak nuclear risk; they disabled, never attacked (E-05, E-19) | Alien interest, or something defending itself? | |
+| 17 | He finds a tracker on his car and uses it to send his watchers the wrong way | They are professionals | He is now a declared problem |
+| 18 | The pilot, met in secret: "There were two. The second was under the water," and a shape that "your eye couldn't hold" (E-24) | Two of what? | The pilot risks prison |
+| 19 | A Navy undersea-sensor analyst he cultivates shows the transient running for deep water at an impossible speed (K-10) | Where did it go? | The analyst is taking a career risk |
+| 20 | Yankee Blue (WSJ 2025): commanders briefed on fake saucer programs. He reasons the Grey image could be a mask (E-07, E-11, K-5) | If the alien story is cover, what is under it? | |
+| 21 | From his DIA years: China recovered a craft at sea in the 1990s. Two rival governments keeping one secret means the craft are neither's (E-29, K-6) | Whose, then? | Old secrets of his own surface |
+| 22 | B: the math team gets a stable control law; hunters are weeks from finished | (Reader) The weapon is close | |
+| 23 | The director meets him herself, under an OSD title, warm and frank: stop, for the country | Who is she really? | He now knows the face of the opponent |
+| 24 | A retired lab tech kept tissue from a 1980s "hoax" autopsy, and the burned witness file that came with it (E-09, E-23) | Real? | He has put her at risk |
+| 25 | He works the Channel's diplomat as a source; she gives one line: "Ask why they only watch the bombs." (K-7) | Who is she protecting? | |
+| 26 | Discredit campaign: leaked records, edited clips; he becomes the crank | The cover is a machine | Friends stop calling |
+| 27 | First genetic results: ordinary DNA, hominin (K-8) | Contamination, a hoax, or human? | The lab is watched |
+| 28 | His old China sources: Beijing's craft program is years behind and unstable (K-6 payoff) | Then why the panic? | A source burns |
+| 29 | The director's bribe: promotion and the pilot's charges dropped. He refuses | How high does it go? | No way back |
+| 30 | **Midpoint (rung 3):** he works the genome himself with the geneticist: archaic markers, Neanderthal-derived, still living, adapted to dark and pressure. He then forces "The Window" out of a Lodestone officer he identified from the test schedule: hunters, a strike plan, a planted "alien" disclosure for release day. The pilot's two objects were a human prototype and one of theirs, shadowing it | What do they want, and can the plan be stopped? | Next morning, an ambush at the meeting site fails because of his training |
 
-## Act II, second half: the race and the war nobody sees (ch 31-45)
-| Ch | Reveal | The new question | Cost or danger |
+## Act II, second half: the race, and the clues that point down (ch 31-45)
+| Ch | Reveal | New question | Cost or danger |
 |---|---|---|---|
-| 31 | The Window, read in hiding: the 2020s sightings were hunter test flights with shadows. Key line: "Leadership loss produces command paralysis." | Is that true? | He is off the grid |
-| 32 | The program is an Air Force waived SAP: only a handful in Congress were ever told, and maybe not even them | Who signed the waiver? | |
-| 33 | He finds the 2024 crash site of the lost prototype. Site exploitation turns up human-made parts around non-human material | Humans copied their craft | A drone spots him |
-| 34 | B: the Breakers learn he was at the site and hire deniable contractors | (Reader) The hunt turns lethal | |
-| 35 | The Keepers reveal themselves: an arrangement since the 1950s, and seventy years of contact | The government already talks to them | |
-| 36 | The physicist: why they are a thousand years ahead (smarter founders, harsher world, no reset), and why the copy is unsafe | What do they want from us? | |
-| 37 | Contractors hit the Keepers' safe house; Mercer gets them out | | First kill; he can't go back to his old life |
-| 38 | The buried intelligence estimate: dissenters say a Chinese nuclear counterstrike is likely. Iran fired back within hours, twice | The strike plan means nuclear war | |
-| 39 | News beat: an island quarantine off Taiwan. The President has pre-authorized autonomous rules for the hunters | Something could fire it in minutes | |
-| 40 | The geneticist is killed and the sample seized | | His proof and a friend are gone |
-| 41 | He reaches an old China source: the Chinese program was never close | The Breakers are racing a ghost | The contact is burned |
-| 42 | The Breakers frame him for passing secrets to China. He is offered his record back and the pilot's charges dropped if he goes quiet | | Fugitive; he says no |
-| 43 | The Keepers split: the diplomat will keep her promise of secrecy | Will anyone go public? | He is alone again |
-| 44 | The undersea transient's path ends at a specific deep site off the coast | Is that where they live? | He takes a boat in bad weather |
-| 45 | **Rung 4 (~75%):** they make contact on their terms | What will they tell him? | Hunted, injured, out of options |
+| 31 | The Window, read in hiding: the 2020s sightings were hunter test flights, each with a shadow. Key line: "Leadership loss produces command paralysis" (K-9) | Is it true? | Off the grid; 21 days to release |
+| 32 | The program is an Air Force waived SAP; and in every test the shadow watched, never interfered (E-19) | Who signed the waiver? Why only watch? | |
+| 33 | The 2024 crash site: human-made parts wrapped round non-human material, and a tool with a grip too broad for a human hand | Humans copied their craft; the hand fits the genome | A drone spots him |
+| 34 | B: the director hires deniable contractors | (Reader) It turns lethal | |
+| 35 | He confronts the diplomat with the tool and the genome; the Channel reveals itself: an arrangement since the 1950s, seventy years of contact, and seismic and seabed data quietly classified (E-17) | They talk to them? | |
+| 36 | The physicist: the rules and limits of field propulsion, and why Lodestone's copy is unsafe (planting the rules for the climax) | What can't the craft do? | |
+| 37 | Contractors raid the Channel's safe house; Mercer gets them out. The director calls him afterward and names her terms | | First kill |
+| 38 | The buried estimate dissents: China's counterstrike is likely; Iran fired back within hours, twice. A news beat (island quarantine). The hunters' pre-authorized rules engage any fast unknown over continuity sites (plants Raven Rock) | The strike means nuclear war, and one sighting could fire it | |
+| 39 | B: the director pushes pre-authorization and orders the geneticist taken | (Reader) He is too late already | |
+| 40 | The pilot's hearing: the flight log shows a datalink gap during the encounter, the pilot's "missing time" (E-08) | Their craft blank our electronics | The pilot's lawyer wants Mercer to back off |
+| 41 | The Channel splits: the diplomat will keep her promise and pulls protection | Alone again | |
+| 42 | He maps sightings and old "high strangeness" claims onto deep geology: they cluster over subsea features off the coast (E-14, E-22) | Is that where they live? | |
+| 43 | He reaches the geneticist too late: dead, the sample seized; a fight with the team still inside | | Proof and a friend lost |
+| 44 | **All Is Lost:** framed for passing secrets to China, a fugitive; the director meets him face to face and offers the deal one last time. He refuses | | Everything gone |
+| 45 | He takes a small boat over the deep site in bad weather and plays back the shadow craft's own acoustic signature from the undersea report: knocking on their door. **Rung 4:** they answer | What will they say? | Storm, pursuit, hurt |
 
-## Act III: the rest of the answer, and the choice (ch 46-60)
-| Ch | Reveal | The new question | Cost or danger |
+## Act III: confirm, test, convince, disclose (ch 46-60)
+| Ch | Reveal | New question | Cost or danger |
 |---|---|---|---|
-| 46 | The first meeting: what they are, in their own words | Why him? | |
-| 47 | Where they came from: a Neanderthal population that went underground about 50,000 years ago (E-16, E-17) | How did they hide that long? | |
-| 48 | Why they watch our bombs: territorial self-defense. Malmstrom was them (E-05, E-19, E-28) | Why not stop the hunters the same way? | |
-| 49 | The alien mask: they let the "Grey" image grow, and the 1950s arrangement from their side (E-07, E-12, E-26) | | |
-| 50 | They watched Chinese brigades drill firing after their command went silent: sealed orders are likely | | The stakes become tens of millions of lives |
-| 51 | What they cannot do: stop the hunters, or stop a retaliation ("We could stop some. Not enough") | | They plan to defend themselves, which would expose them violently |
-| 52 | Mercer argues for disclosure. They refuse: their safety has always been our ignorance | | |
-| 53 | B: the trigger is set (a sighting over Raven Rock, read as Chinese) and the planted disclosure is ready | (Reader) The fuse is lit | |
-| 54 | He convinces them: secrecy is what let humans build a hunter in the dark; only witnesses protect them now. They set the terms | | They trust him with their survival |
-| 55 | The proof assembled: the buried contact report, the waiver, the crash debris, and what they allow | | |
-| 56 | The Raven Rock event begins; the Breakers' last attempt on him | | Final kinetic run |
-| 57 | Release day: his act of disclosure puts the proof beyond any one government's reach (E-18) | | |
-| 58 | False ending: the Breakers recast it as aliens; he pushes the last step and the whole real record clicks | | He gives up the deal for good |
-| 59 | The strike stands down; Congress is briefed; China agrees to a detection network both sides can check | | |
-| 60 | Humanity learns it shares the Earth with a more advanced species | | |
+| 46 | Contact. They confirm what he worked out (Neanderthal line, the mask, defense, not attack) and correct what he got wrong. Why him: he was the only one who looked down. He asks for disclosure; they refuse | Can he change their minds? | They hold his life |
+| 47 | A hunter sweeps the site while he is there. They judge that China's sealed orders likely exist, and admit they could stop some missiles, "not enough"; they will defend themselves, which would expose them by force | | Hiding with them from his own country's weapon |
+| 48 | B: the Raven Rock trigger is set; the planted disclosure is ready | (Reader) The fuse is lit | |
+| 49 | **Break into 3:** he convinces them: secrecy is what let humans build a hunter in the dark, the next program will be better, only witnesses protect them now. Why they are a thousand years ahead comes as part of their answer. They set the terms | | They trust him with their survival |
+| 50 | Ashore, he assembles proof: the buried contact report, the waiver, the crash debris, the genome, and what they allow. The diplomat rejoins | Will it be enough against the planted story? | 9 days |
+| 51 | Lodestone takes the pilot into custody as leverage. The pilot gets a message out: go | | The pilot's freedom |
+| 52 | He builds the release so no one government can stop it (Q-030) | | |
+| 53 | B: release-day eve; a Neighbor craft is drawn to Raven Rock | (Reader) The trigger will fire | |
+| 54 | Raven Rock: the hunters engage an "unknown fast craft"; strike readiness spikes; he races to stop it | | |
+| 55 | **Face-off:** the director has him. He wins with his gift: the Raven Rock craft carries the same signature as every test shadow, proving it is not Chinese; her own data breaks her case in front of the people who can stop the strike | | At her mercy |
+| 56 | Release hour: his act of disclosure | | |
+| 57 | **False ending:** Lodestone recasts it as the alien story; he pushes the last step with what the Neighbors allowed, and the whole real record clicks | | He gives up the deal for good |
+| 58 | Fallout: the strike stands down, Congress is briefed, Lodestone exposed, a verification offer to Beijing (one line) | | |
+| 59 | The pilot flies again | | |
+| 60 | Humanity learns it shares the Earth | | |
 
 ## Notes
-- The evidence map items not yet carried by a chapter (E-08 abductions, E-22 high strangeness, E-23 physical harm,
-  E-24 shapes, E-29 the secret across nations) need a home at the spine stage. Most fit as short lines in ch 11, 21,
-  36 and 49.
-- Ch 33 and 55 rest on Mercer's site-exploitation background (hero-resume.md); ch 22, 28 and 41 on his DIA China years.
-- The pilot drops out after ch 19 and returns at ch 58 (the deal refused).
+- Evidence-map homes: E-07 (ch 20), E-08 (40), E-09 (24), E-14 and E-22 (42), E-17 (35), E-19 (16, 32), E-23 (24),
+  E-24 (18), E-29 (21).
+- Ch 4, 9, 17, 30, 33, 37, 43, 45, 55 use his SF and case-officer background (hero-resume.md).
+- The pilot appears in ch 1, 2, 7, 18, 40, 51, 59.

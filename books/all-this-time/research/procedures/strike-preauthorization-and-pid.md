@@ -79,3 +79,7 @@ the designee and the NSC observer seat are invented. Research agent C, 2026-12-0
    witness into the order. It is a believable political choice, not a procedure. Make a character say so.
 4. **Time-on-target autonomy.** Real US policy keeps "appropriate levels of human judgment" and a waiver path
    (SRC-300); the book's hunters fire without a human once confirmed. That is the policy breach the plot needs.
+
+
+## Author decision (2026-12-06)
+Moshik chose the two-condition order: PID AND no presidential hold within fifteen minutes of NMCC notification. This answers the "President reachable" objection above: the President is reachable, and the order gives him a window to stop it; Lodestone's trick is timing the run for when the answer is slowest. Fifteen minutes is an invention (no public source for such a window).

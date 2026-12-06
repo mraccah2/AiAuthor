@@ -21,7 +21,8 @@ The director is on the page with Mercer at ch 22, 28, 37 (phone), 44 and 55.
 ## The strike mechanism
 - Pre-authorization signed during the Taiwan crisis, effective 0600 release day (timed by Lodestone): positive
   identification of a PRC transmedium platform over a continuity-of-government site lets the hunters carry out the
-  severing strike on China without a further order.
+  severing strike on China if the President, notified through the NMCC, has not answered with a hold within
+  fifteen minutes (Moshik, 2026-12-06: two conditions). Lodestone times the run for when the President is in motion.
 - Confirmation: a Deputy Secretary of Defense designee in Lodestone's operations center (fictional contractor site,
   northern Virginia); an NSC observer seat is required (the diplomat holds it).
 - The trap: a staged hunter run near Raven Rock at dawn; a Neighbor craft always shadows the runs and does not know

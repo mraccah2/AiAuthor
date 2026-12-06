@@ -10,6 +10,15 @@ tense: <past / present>
 ## Reader promise
 <!-- One sentence: the experience a reader is buying. "A race against a 72-hour clock to stop..." -->
 
+## The central mystery and the answer the book owes
+<!-- For books whose big promise is an explanation (a real-world mystery, a hidden history, a scientific puzzle).
+     State the question readers already care about, and what "a believable, coherent answer" must account for.
+     Everything else in the book serves the delivery of this answer. Leave as "n/a" if the book has none. -->
+- The question:
+- Why readers care (evidence of the audience):
+- What the answer must account for (link to the book's evidence map):
+- How the answer is delivered (reveal ladder, the "click" moment):
+
 ## Comparable titles (published in the last 5 years where possible)
 | Title | Author | Year | What we share | How we differ |
 |---|---|---|---|---|

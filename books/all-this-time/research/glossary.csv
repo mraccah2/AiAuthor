@@ -1,1 +1,180 @@
 term,expansion,domain,meaning,who_uses_it,how_it_is_said,period,source_ids,notes
+AARO,All-domain Anomaly Resolution Office,institutions,The Pentagon office (joint with ODNI) that investigates UAP; director reports to DepSecDef and PDDNI,Everyone in the book,"""AH-roh""",2022-,SRC-112;SRC-111,E-glossary also lists it
+Ops,AARO Operations division,institutions,"AARO's Operations office; in the book, home of field investigations",AARO staff,"""Ops""; ""Ops has it""",2025-,SRC-111,Duties of the real division are not public
+Rapid response,Rapid field response,procedure,"The statutory duty to get investigators, kit and transport to a UAP event fast","AARO staff, Mercer","""rapid response""; ""we roll on it""",2022-,SRC-112;SRC-111,
+GENADMIN,General administrative message,jargon,Joint Staff message format; the 2023 one sets UAP reporting and material disposition,"Officers, intel staff","""GEN-admin""; ""per the May 2023 GENADMIN""",2023-,SRC-111,DTG 191452ZMAY23
+DTG,Date-time group,jargon,"Message timestamp like 191452ZMAY23 (day, time Zulu, month, year)",Military,"""one-nine-one-four-five-two Zulu May twenty-three""",current,SRC-111,Spoken form by convention; unverified in a source
+PURSUE,Presidential Unsealing and Reporting System for UAP Encounters,institutions,"DoW-led, ODNI-supported program that reviews and releases UAP files in tranches","Press, officials, characters","""PURSUE""",2026-,SRC-115,
+Tranche,Release tranche,jargon,One batch of PURSUE file releases,"Press, officials","""Release oh-eight""; ""the next tranche""",2026-,SRC-115,
+Governance Board,UAP Governance Board,institutions,"ODNI-led interagency board (FBI, DoD) coordinating UAP response and declassification",Officials,"""the Board""",2026-,SRC-114,
+War,Department of War,institutions,2025-26 styling of the Department of Defense,"Officials, press","""War""; ""the Department""",2025-,SRC-113;SRC-115,
+OCA,Original classification authority,procedure,An official delegated in writing to classify information originally,"Security staff, lawyers","""O-C-A""",current,SRC-108,
+SCG,Security classification guide,procedure,"A written guide, approved personally by an OCA-level official, telling derivative classifiers what is classified","Security staff, program staff","""the guide""; ""S-C-G""",current,SRC-108,Key prop in ch-07
+Derivative classification,,procedure,Marking new material as classified by following a guide or source document,Everyone cleared,"""derivatively classified""",current,SRC-108,
+NDI,National defense information,procedure,The Espionage Act term for information covered by 18 USC 793,"Lawyers, NCIS","""N-D-I""",current,SRC-105;SRC-113,
+Ninety-two,UCMJ Article 92,procedure,Failure to obey a lawful general order or regulation,"JAGs, officers","""a ninety-two""; ""violation of a lawful general order""",current,SRC-106;SRC-107,
+One-thirty-four,UCMJ Article 134 (general article),procedure,"Used, under clause 3, to charge federal crimes such as 18 USC 1924 or 793 at court-martial",JAGs,"""one-thirty-four, clause three""",current,SRC-106;SRC-107,
+Nineteen twenty-four,18 U.S.C. 1924,procedure,Unauthorized removal and retention of classified material; up to 5 years,"JAGs, NCIS","""a nineteen-twenty-four""",current,SRC-104,Heading wording to be checked
+Seven-ninety-three,18 U.S.C. 793,procedure,"Espionage Act section on gathering, retaining or losing defense information","JAGs, NCIS, press","""seven-ninety-three e""",current,SRC-105,
+SECNAVINST 5510.36,Department of the Navy Information Security Program instruction,procedure,The Navy's rulebook for handling classified material; violations charged under Art. 92,"Navy security managers, JAGs","""fifty-five ten""",current,SRC-106,Letter suffix in 2027 unverified
+FNAEB,Field Naval Aviator Evaluation Board,procedure,Board that reviews whether a naval aviator should keep flying,Navy aviators,"""FEE-nab""",current,SRC-110;SRC-109,Pronunciation is aviator slang; unverified in a source
+DoD CAS,DoD Consolidated Adjudication Services,institutions,Office that adjudicates clearances and receives derogatory information,Security managers,"""CAS""",current,SRC-102,
+SAP,Special access program,procedure,Program with security beyond normal classified handling,"Program staff, Hill staff","""sap"" (one word)",current,SRC-101,
+Waived SAP,,procedure,Unacknowledged SAP whose reporting to Congress SecDef has waived; told only to defense-committee leaders,"Program insiders, Hill","""a waived program""",current,SRC-103;SRC-100,E-glossary also lists it
+Unacknowledged,Unacknowledged SAP,procedure,A SAP whose existence is not confirmed to anyone not authorized,Program insiders,"""unacknowledged""; ""we do not acknowledge""",current,SRC-103,
+Big Eight,,jargon,Slang for the chair and ranking member of the four defense committees told of a waived SAP,"Hill staff, program insiders","""the Big Eight""",current,SRC-100,Slang; not in the regulations read. Not the Gang of Eight (covert action)
+SAPCO,SAP Central (or Coordination) Office,institutions,Office that oversees SAPs: DoD SAPCO (single congressional liaison) and each cognizant authority's SAPCO,"Program staff, Hill","""SAP-co""",current,SRC-101;SRC-102,Expansion varies by document
+CA,Cognizant authority,procedure,The component with security responsibility for a SAP,Program staff,"""the CA""",current,SRC-101;SRC-102,
+SAPOC,SAP Oversight Committee,institutions,Senior DoD SAP body chaired by the Deputy Secretary,Senior officials,"""SAP-ock""",current,SRC-101,Pronunciation unverified
+GAM,Government activity manager,procedure,Government official managing assigned SAPs and their overall security (2025 term),Program staff,"""the GAM""",2025-,SRC-102,Older hands say GPM (government program manager)
+PSO,Program security officer,procedure,Full-time security lead for a SAP; decides on violations,Program staff,"""P-S-O""",current,SRC-102,E-glossary also lists it
+CSSO,Contractor SAP security officer,procedure,Contractor's security officer at each contractor SAP facility,Contractor staff,"""C-S-S-O""",2025-,SRC-102,Older term CPSO
+PAR,Program access request,procedure,"Request, filed by someone already accessed, to read a nominee onto a SAP",Program staff,"""put in a PAR""",current,SRC-103,
+SAPIA,SAP indoctrination agreement,procedure,The nondisclosure agreement signed at read-on,Program staff,"""the SAPIA""; ""SAP-ee-ah""",current,SRC-102;SRC-113,Pronunciation unverified
+Umbrella / compartment,,procedure,Tier 1 and tier 2 of the DoD SAP architecture (sub-compartments below),Program staff,"""under the umbrella""",2024-,SRC-101,
+Urgent concern,,procedure,"Statutory complaint by an IC employee to the ICIG, forwarded via the DNI to the intelligence committees","Whistleblowers, lawyers","""file an urgent concern""",current,SRC-123,
+ICIG,Inspector General of the Intelligence Community,institutions,IC-wide inspector general who judges urgent concerns,"Whistleblowers, lawyers","""I-C-I-G""",current,SRC-123,
+Protected communication,,procedure,A service member's lawful communication to Congress or an IG; reprisal barred,"Lawyers, IGs","""protected comm""",current,SRC-119,
+Speech or Debate,Speech or Debate Clause,procedure,"Constitutional immunity for legislative acts, such as reading documents into a committee record","Hill staff, lawyers","""speech or debate""",current,SRC-120,
+Yankee Blue,,culture,Reported fake saucer program used to haze new commanders of Air Force secret programs,"Insiders, press","""Yankee Blue""",2025-,SRC-116;SRC-117,Contested (memo records not found)
+Robertson playbook,,culture,Character slang for the 1953 panel's debunk-and-watch approach,"The mentor (ch-10), Mercer","""the Robertson playbook""",in-world,SRC-118,Invented phrase; the panel is real
+SOCAL,Southern California (Range Complex / OPAREA),jargon,The Navy's offshore training and testing complex off Southern California,"Aircrew, ship's company, range staff","""SO-cal""; ""out in SOCAL""",current,SRC-200,
+W-291,Warning Area 291,jargon,The huge warning area off Southern California where most SOCAL flying happens,"Aircrew, controllers","""Whiskey two-ninety-one"" or ""two-ninety-one""",current,SRC-200,Spoken form from phonetic convention; unverified in a source.
+Warning area,,jargon,"Special use airspace from 3 nm off the coast, hazardous to non-participants","Pilots, FAA",plain,current,SRC-221,
+SUA,Special use airspace,jargon,"Airspace with defined dimensions and times for military or hazardous use (warning, restricted, MOA)","Pilots, FAA, schedulers","""S-U-A""",current,SRC-221;SRC-220,
+Hot,,jargon,An SUA block that is active (status H in the FAA schedule),"Pilots, controllers, range schedulers","""the area's hot""; ""cold"" when inactive",current,SRC-220,
+NOTAM,Notice to Air Missions,jargon,Published notice of hazards or airspace activation,Pilots,"""NO-tam""",current (renamed from Notice to Airmen in 2021),SRC-221,Rename date from memory; check.
+SCI,San Clemente Island,geography,Navy-owned island with land ranges,"Navy, Marines","""S-C-I"" or ""Clemente""",current,SRC-200,
+SOAR,Southern California Anti-Submarine Warfare Range,jargon,Instrumented underwater tracking range west of SCI,"Range staff, ASW crews","""soar""",current,SRC-200,
+SCORE,Southern California Offshore Range,jargon,The larger offshore range containing SOAR; its operations centre is at NAS North Island,"Range staff, fleet","""score""",current,SRC-200;SRC-201,
+SWTR,Shallow Water Training Range,jargon,Planned shallow-water extension of SOAR with seafloor nodes,Range planners,"""swatter"" (unverified)",2008 plan onward,SRC-200,Pronunciation unverified.
+M3R,Marine Mammal Monitoring on Navy Ranges,jargon,System that listens for whales through range hydrophones,"Range biologists, acousticians","""M-three-R""",current,SRC-201,
+HARP,High-frequency Acoustic Recording Package,jargon,Scripps seafloor acoustic recorder,Scripps acousticians,"""harp""",current,SRC-202,
+IUSS,Integrated Undersea Surveillance System,institutions,The Navy's fixed and mobile undersea listening enterprise,Undersea surveillance community,"""I-U-S-S""",current,SRC-203,
+SOSUS,Sound Surveillance System,institutions,Cold War seafloor hydrophone arrays; IUSS's ancestor,"Old hands, historians","""SO-sus""",1954 onward,SRC-203,
+SURTASS,Surveillance Towed Array Sensor System,gear,Ships towing long passive arrays for IUSS,Undersea surveillance,"""SUR-tass""",current,SRC-203,
+FDS / ADS,Fixed Distributed System / Advanced Deployable System,gear,Later IUSS seabed sensor systems,Undersea surveillance,"""F-D-S""",1990s onward,SRC-204,
+TUSC PAC,Theater Undersea Surveillance Command Pacific,institutions,Former NOPF Whidbey Island; IUSS processing and reporting command,Undersea surveillance,"""tusk pack"" (unverified)",current,SRC-205,Pronunciation unverified.
+Acoustic intelligence,ACINT,jargon,Intelligence from underwater sound,"Analysts, sonar techs","""ACK-int""",current,SRC-205,Abbreviation ACINT from memory.
+Transient,,jargon,"A short, non-continuous underwater sound (a clank, a launch, a burst)","Sonar operators, analysts","""we had a transient bearing two-seven-zero""",current,,Common sonar usage; no source opened. Unverified.
+E-2 / Hummer,E-2D Advanced Hawkeye,gear,Carrier airborne early warning and control aircraft,Carrier aircrew,"""the E-2"", ""Hawkeye"", nickname ""Hummer""",current,SRC-216,"Nickname ""Hummer"" from memory; unverified."
+Controller,,jargon,The E-2 or ship's air intercept controller who vectors fighters,Aircrew,"""Contact your controller""; ""check in with [callsign]""",current,SRC-216;SRC-217,
+BRAA,"Bearing, range, altitude, aspect",jargon,Format for a controller's call locating a target relative to the fighter,"Controllers, aircrew","""brah""; e.g. ""BRAA two-three-zero, twenty, twenty thousand, hot""",current,SRC-217,Call format from memory; tier 4 source mentions BRAA only.
+Vector,,jargon,A heading given by a controller to steer an aircraft,"Controllers, aircrew","""vector two-four-zero""",current,SRC-217,
+Bogey,,jargon,Radar or visual contact whose identity is unknown,"Aircrew, controllers","""bogey""",current,,Multi-service brevity word (ATP 1-02.1); not opened. Unverified.
+Bandit,,jargon,Contact identified as enemy,Aircrew,"""bandit"" (would NOT be used for a UAP in peacetime)",current,,Brevity; not opened.
+Tally / No joy,,jargon,Have / do not have visual on the target,Aircrew,"""tally one"", ""no joy""",current,,Brevity; not opened.
+Picture,,jargon,The controller's air situation summary,"Aircrew, controllers","""Request picture""",current,,Brevity; not opened.
+WSO,Weapon systems officer,jargon,Back-seater in the F/A-18F who runs sensors and the pod,Aircrew,"""WIZ-oh""",current,,Common usage; track-c note uses WSO.
+Pod / FLIR,Targeting pod / forward-looking infrared,gear,"The ATFLIR (or newer) pod; ""FLIR"" also means its IR picture","Aircrew, intel","""get it in the pod""; ""on the FLIR""",current,SRC-215;SRC-217,
+ATFLIR,Advanced Targeting FLIR (AN/ASQ-228),gear,Raytheon targeting pod on Super Hornets,"Aircrew, maintainers","""AT-fleer""",2003 onward,SRC-215,Pronunciation unverified.
+DAS,Distributed Aperture System (AN/AAQ-37),gear,F-35's six-camera spherical IR system,F-35 pilots,"""das"" (rhymes with gas)",current,SRC-218,Pronunciation unverified.
+EOTS,Electro-Optical Targeting System,gear,F-35's internal targeting sensor,F-35 pilots,"""EE-ots""",current,SRC-219,Pronunciation unverified.
+HDVR,High-definition video recorder,gear,F/A-18 recorder for mission and incident video,"Aircrew, maintainers, intel","""the recorder"", ""the tape"" (old habit)",2023 onward,SRC-211;SRC-212,"""Tape"" as legacy slang suggested by SRC-217's use of tapes in 2004; unverified for today."
+RMU,Removable memory unit,gear,The cartridge pulled from the jet after landing,"Maintainers, intel, aircrew","""pull the RMU""; ""the card"" (unverified)",current,SRC-211;SRC-212;SRC-213,
+DTU,Data transfer unit,gear,Loads mission data and records avionics data,Maintainers,"""D-T-U""",current,SRC-213,
+CVIC,Carrier Intelligence Center,jargon,Where aircrew debrief and intel collects recordings,"Aircrew, intel","""SEE-vick""",current,SRC-217,Pronunciation from memory.
+MISREP,Mission report,jargon,Post-flight report sent up the intelligence chain,"Aircrew, intel","""MIZ-rep""",current,SRC-217,
+CIC,Combat Information Center,jargon,Ship's tactical centre where radar operators and controllers sit,Ship's company,"""C-I-C""",current,SRC-217,
+SPY-1 / SPY-6,AN/SPY-1 (Aegis) / AN/SPY-6 radar,gear,Ship phased-array radars on cruisers and destroyers,Ship's company,"""Spy-one"", ""Spy-six""",current,SRC-217,SPY-6 fielding on SOCAL ships in 2027: unverified.
+Range Ops,SCORE Range Operations Center,institutions,Controls and logs range events at NAS North Island,Range staff,"""Range""; ""ROC""",current,SRC-200,
+PID,positive identification,jargon,Reasonable certainty that a proposed target is a legitimate military target; required for offensive fires but not for self-defense,"Targeteers, aircrew, ops-center officers","""pee-eye-dee""; ""Do we have PID?"" ""Negative PID""",current,SRC-309,The designee's withhold turns on it
+ROE,rules of engagement,jargon,Directives that set when and how forces may use force,All services,"""are-oh-ee"" or ""the ROE""",current,SRC-308,
+SROE,standing rules of engagement,procedure,"The baseline ROE in CJCSI 3121.01B (2005), with supplemental measures added per mission","Staff officers, JAGs","""ess-roe"" or ""the standing rules""",current,SRC-308,
+hostile act,,jargon,An attack or other use of force against the US or US forces or designated persons or property,"Ops officers, JAGs","""a hostile act""",current,SRC-308;SRC-309,
+hostile intent,,jargon,The threat of imminent use of force against the US or US forces,"Ops officers, JAGs","""demonstrated hostile intent""",current,SRC-308;SRC-309,
+unit self-defense,,procedure,The inherent right and obligation of a unit commander to defend the unit; always retained,Commanders,"""inherent right of self-defense""",current,SRC-308,
+predelegation,,procedure,Advance grant of authority to use weapons when the President cannot decide in time,"Historians, nuclear planners","""pre-delegation""; ""predelegated authority""",1956-1960s (known); later classified,SRC-302,
+NMCC,National Military Command Center,institutions,The Joint Staff's command center in the Pentagon that monitors operations and relays national execution orders,"Joint Staff, NSC, combatant commands","""en-em-see-see"" or ""the NMCC""",current,SRC-322,SRC-322 names it as a separate DoD center; detailed role from background knowledge
+ANMCC,Alternate National Military Command Center,institutions,The alternate to the NMCC; associated with Raven Rock since 1962,"Joint Staff, historians","""the alternate""",1962 onward,SRC-312,Tier 3
+AJCC,Alternate Joint Communications Center,institutions,The communications complex at Site R,"DISA, Army signal","""A-J-C-C"" (rare in speech)",1950s onward,SRC-313,
+Site R,Raven Rock Mountain Complex,geography,The Pentagon's underground alternate command and communications site in Pennsylvania,"DoD staff, press","""Site R"" or ""Raven Rock"" or ""the Rock""",1953 onward,SRC-313;SRC-312,"""the Rock"" is a plausible nickname, unverified"
+COG,continuity of government,institutions,Plans and sites to keep the constitutional government working after an attack,"Planners, press","""see-oh-gee""",Cold War onward,SRC-312,
+SCIF,sensitive compartmented information facility,gear,An accredited room or building for handling SCI with controlled entry and alarms,Anyone cleared,"""skiff""",current,SRC-318,
+PED,portable electronic device,gear,"Phones, watches, fitness bands and other carry-in electronics; controlled at SCIFs",Security officers,"""peds""; ""PED locker""",current,SRC-318,PED chapter not read; usage common
+SAP,special access program,institutions,A program with access controls beyond the normal classification system,"Program staff, security","""sap"" or ""the program""; ""read on"" / ""read in""",current,,See main register for SAP sources
+read on / read in,,jargon,Formally granted access to a compartment or program after a briefing and signed nondisclosure,Cleared staff,"""Is he read on?""",current,,Unverified this session; used in weapon-and-timeline.md
+VAL,visit authorization letter,procedure,"Employer letter certifying a visitor's clearance, purpose and dates for a classified visit",Facility security officers,"""a VAL""; ""send over a visit request""",current,SRC-317,
+FSO,facility security officer,institutions,The contractor employee responsible for security at a cleared facility,Contractors,"""the FSO""",current,SRC-317,Term from NISPOM; title per 32 CFR 117
+PCL,personnel security clearance,procedure,A person's eligibility for access to classified information at a given level,Security staff,"""clearance""; ""PCL"" in writing only",current,SRC-317,People say clearance; PCL is paperwork language
+DepSecDef,Deputy Secretary of Defense,institutions,The Department's number two; holds powers the Secretary prescribes,Pentagon staff,"""the Deputy""; ""DepSec""",current,SRC-307,In 2027 the department also uses the secondary name Department of War (SRC-304)
+VCJCS,Vice Chairman of the Joint Chiefs of Staff,institutions,Second-ranking officer; one of three senior approvers for autonomous weapons,Pentagon staff,"""the Vice"" or ""V-C""",current,SRC-300,
+senior review,,procedure,The DoDD 3000.09 approvals before development and before fielding of autonomous weapons,Policy and acquisition staff,"""it never went through senior review""",2012 onward (2023 version),SRC-300;SRC-301,
+urgent military need,,procedure,Ground on which the Deputy Secretary may waive 3000.09 senior review,Policy staff,"""an urgent-military-need waiver""",2023 version,SRC-300,
+human judgment,appropriate levels of human judgment over the use of force,procedure,The 3000.09 standard; not the same as a human in the loop,"Policy staff, ethicists","""appropriate levels of human judgment""",2012 onward,SRC-300;SRC-301,
+chain of command,,institutions,"President to SecDef to combatant commander, by statute",All,"""that's not in the chain""",current,SRC-306,
+chain of communication,,institutions,Advisers who inform the President's decision without authority to order,"Senior officers, CRS","""I'm in the chain of communication, not the chain of command""",current,SRC-303,Milley's phrase
+War Powers report,,institutions,The President's notice to Congress within 48 hours of introducing forces into hostilities,"Lawyers, Hill staff","""the 48-hour letter""",1973 onward,SRC-305,"""48-hour letter"" is informal; unverified usage"
+Sit Room,White House Situation Room,institutions,The White House watch and crisis center supporting the NSC staff and President,White House and NSC staff,"""the Sit Room""",1961 onward,SRC-322,
+skip-echelon,越级指挥 (yueji zhihui),jargon,Chinese command that bypasses intermediate levels to reach launch brigades directly,PLA and analysts,"""skip-echelon command""",current,SRC-320,Chinese term from background knowledge; verify
+Base 67,PLA Rocket Force 67th Base,institutions,China's central nuclear warhead storage and handling base at Baoji,"Analysts, intelligence","""Base 67""; older hands: ""Base 22""",2017 onward,SRC-316;SRC-321,
+aDNA,ancient DNA,jargon,DNA from old remains; also the specialist clean-room labs that handle it,geneticists,"""ay-DNA""; ""the aDNA lab""",current,SRC-412;SRC-413,A 1980 sample is not aDNA but goes to an aDNA lab for its clean rooms
+blank,extraction blank / negative control,jargon,A tube processed with no sample to catch contamination,lab staff,"""the blanks came back clean""",current,SRC-413,
+damage pattern,deamination signal,jargon,Excess C-to-T changes at DNA fragment ends that mark old DNA,geneticists,"""no damage pattern, so it isn't old""",current,SRC-412,
+FFPE,formalin-fixed paraffin-embedded,jargon,Standard way pathology tissue is stored in wax blocks,pathologists; geneticists,"""eff-eff-pee-ee block""; ""a block""",1950s-now,SRC-414,Likely form of the 1980 autopsy tissue
+nests within,phylogenetic nesting,jargon,A genome sits inside a group's branch on the tree rather than beside it,geneticists,"""it nests inside the Neanderthals""",current,SRC-403,The ch-29 line
+Ne,effective population size,jargon,The breeding population size that explains a genome's diversity,population geneticists,"""N-sub-e""; ""tiny Ne""",current,SRC-403,
+ODA,Operational Detachment-Alpha,jargon,The 12-man Special Forces A-team,"Mercer, ex-SF peers","""the team""; ""my team""; never ""my squad""",2013-present,,track C S35 (not re-opened by E); unverified
+Team sergeant,18Z operations sergeant,jargon,Senior NCO who runs the ODA,"Mercer, SF peers","""team daddy"" in private, ""team sergeant"" in public",2013-present,,track C [BK]; unverified
+Eighteen-F,18F assistant operations and intelligence sergeant,jargon,The ODA's intelligence NCO,"Mercer, SF peers","said ""eighteen-fox"" or ""eighteen-F""",2017-2021 (Mercer),,"track C S35; ""fox"" pronunciation unverified"
+Eighteen-Bravo,18B weapons sergeant,jargon,ODA weapons specialist (Mercer's first SF job),SF,"""Bravo"" or ""weapons guy""",2013-17,,track C S35 (not re-opened)
+Q Course,Special Forces Qualification Course,jargon,The SF qualification pipeline,"Mercer, SF","""the Q""; ""when I was in the Q""",2011-13,SRC-509;SRC-510,
+SFAS,Special Forces Assessment and Selection,jargon,24-day selection at Camp Mackall,SF,"said ""ess-fass"" [unverified]; ""selection""",2011,SRC-509;SRC-510,
+Robin Sage,Q Course unconventional-warfare exercise,jargon,Four-week culminating exercise in fictional Pineland,SF,"""Robin Sage""; ""out in Pineland""",2013,SRC-509;SRC-510,
+Group,Special Forces Group,jargon,SF brigade-size unit,"Mercer, SF","""First Group""; ""I was in First Group""",2013-17,SRC-504;SRC-505,
+Benning,Fort Benning,period,Infantry OSUT post; named Fort Moore 2023-25,"Mercer, soldiers","Always ""Benning""; may joke about ""Moore""",2008; 2025-,SRC-500,
+Sky Soldiers,173rd Airborne Brigade nickname,jargon,The airborne brigade of his first combat tour,Mercer,"""I was with the Sky Soldiers"" sparingly; more often ""the 173rd"" (""one-seven-three"")",2009-10,SRC-507,"Pronunciation ""one-seventy-third"" vs ""one-seven-three"" unverified"
+SSE,Sensitive site exploitation,jargon,Search and collection of material on an objective,"Mercer, SOF, TECHINT people","""SSE""; ""we did SSE on the compound""",2013-21,,Doctrine name ATP 3-90.15 (contents unread); see procedures/site-exploitation.md
+TECHINT,Technical intelligence,jargon,Exploitation of foreign materiel,"Mercer, analysts","""tech-int""",2018-21,,track C S47 (found only)
+Chain of custody,Evidence custody record,procedure,Unbroken record of who held an item when,"Mercer, lawyers, the physicist","""who's touched it since""; ""I've got custody on it""",all,,Generic; unverified wording
+SDR,Surveillance detection route,jargon,Planned route to reveal followers,Mercer (case officer),"""run an SDR""; ""I'm black"" = no surveillance seen [unverified slang]",2022-27,,[BK]; see procedures/surveillance-and-countersurveillance.md
+Case officer,Clandestine HUMINT officer,jargon,Officer who recruits and runs sources,"Mercer, DIA/CIA","""case officer""; never ""agent"" for himself (agents are the sources)",2022-25,SRC-511;SRC-513,The agent/officer distinction is widely described; unverified this session
+Asset / source,Recruited human source,jargon,The person run by a case officer,Mercer,"""my source""; ""asset"" sounds like TV to him",2022-27,,[BK]
+DCS,Defense Clandestine Service,institutions,DIA's clandestine HUMINT arm,"Mercer, DIA","""DCS""; ""I was DCS""",2022-25,SRC-511;SRC-513;SRC-514,
+DCIPS / GG,Defense Civilian Intelligence Personnel System / General Grade,institutions,Pay system for DIA and OUSD(I&S) civilians including AARO,"Mercer, HR","""a fifteen""; ""GG-fifteen"" on paper",2022-27,SRC-511;SRC-512,Replace GS-15 with GG-15
+AARO,All-domain Anomaly Resolution Office,institutions,DoD's UAP office in OUSD(I&S),everyone,"""AARO"" spoken ""AIR-oh"" [unverified]",2022-27,SRC-512,
+I&S,OUSD(I&S),institutions,Under Secretary of Defense for Intelligence and Security,Pentagon staff,"""I and S""",2019-27,SRC-512,
+UAP,Unidentified anomalous phenomena,jargon,Official term,"insiders, Mercer","""you-ay-pee""; insiders avoid ""UFO"" and ""aliens""",2023-27,SRC-516,track D pattern 7
+NHI,Non-human intelligence,jargon,Origin-neutral insider term,insiders; Mercer avoids it until he knows,"""N-H-I""",2023-27,,track D (Nell S7 tier 4)
+Open session / closed session,,jargon,Public vs classified hearing,"witnesses, members","""I cannot discuss that in an open session."" (Grusch, verbatim)",2023-27,SRC-516,Verified verbatim; model only; do not lift
+Above top secret,,jargon,Popular misconception,insiders correcting outsiders,"""It is a misnomer that there is anything actually above top secret."" (Grusch, verbatim)",any,SRC-516,Verified verbatim
+SCIF,Sensitive Compartmented Information Facility,jargon,Accredited secure room,everyone cleared,"""skiff""; ""take it to the SCIF""",any,SRC-517,"Verified: Borland ""... (SCIF) probably"" (2025); ""skiff"" pronunciation [BK]"
+SAPF,SAP facility,jargon,Secure room accredited for SAP work,program people,"""sap-eff"" [unverified]",any,,track D *
+Read in / read on,,jargon,Granted access to a program,cleared staff,"""Are you read on?""; ""they read me in Tuesday""",any,,track D (Gallaudet 2024 transcript; not re-opened)
+Read out / debrief,,jargon,Formal end of access,cleared staff,"""They read me out the day I left""",any,,track D model
+Bigot list,,jargon,Access roster of a compartment,old hands,"""Is he on the bigot list?""",any,,track D * (verify against DoDM 5205.07)
+PSO,Program Security Officer,jargon,Keeps the access list for a SAP,program staff,"""Call the PSO""",any,,track C S48 (found only)
+Need-to-know,,jargon,Second test for access beyond clearance,everyone cleared,"""Your clearance is fine; you lack need-to-know.""",any,,model line
+Waived SAP,,institutions,USAP reported orally to a few members of Congress,insiders,"""It's waived.""",any,,track D * (verify DoDD 5205.07); load-bearing in ch-32
+Firsthand / secondhand,,jargon,Sorting of witness knowledge,"Mercer, Grusch-type witnesses","""the people with the firsthand knowledge"" (Grusch, verbatim)",2023-27,SRC-516,Verified verbatim
+Administrative terrorism,,jargon,Coinage for career-ending paperwork reprisal,a whistleblower character,"""I call it administrative terrorism."" (Grusch, verbatim)",2023-27,SRC-516,Verified; signature line of a real person: do not lift
+Reprisal,,jargon,Retaliation for protected disclosure,"whistleblowers, lawyers","""That's reprisal and you know it.""",any,,model
+Protected disclosure,,jargon,Lawful whistleblower report,lawyers,"""Make it a protected disclosure to the IG.""",any,,track D (Grusch) model
+Stigma,,jargon,Career cost of reporting UAP,pilots,"""The stigma attached to UAP is real and powerful"" (Graves, verbatim)",2023-27,SRC-516,Verified verbatim
+Safety report / HAZREP,Hazard report,jargon,Navy aviation hazard report,the pilot,"""Our squadron submitted a safety report"" (Graves, verbatim)",any,SRC-516,Verified verbatim
+Classified secret or above,,jargon,Status of UAP videos since 2021,pilots,"""Since 2021 all UAP videos are classified as secret or above."" (Graves, verbatim)",2021-27,SRC-516,Verified; why the pilot's copy is a crime
+Not a UFO fanatic,,culture,Witness self-distancing,the pilot,"""I am not like a UFO fanatic."" (Fravor, verbatim)",any,SRC-516,Verified; real signature line: paraphrase only
+Nobody debriefed us,,culture,Witness grievance,the pilot,"""None of my crew were ever questioned."" (Fravor, verbatim)",any,SRC-516,Verified; paraphrase
+Lane / beyond my lane,,jargon,Area of responsibility,"senior NCOs, staff","""I'm not here to go beyond my lane.""",any,SRC-517,"Verified: Wiggins ""I am not here to make claims beyond my lane"""
+BLUF,Bottom line up front,jargon,Briefing opener,Pentagon staff,"""BLUF: we don't know.""",any,,track D model
+Equities,,jargon,An organisation's stake,Pentagon staff,"""Navy has equities here.""",any,,track D model
+Tasker / suspense,,jargon,Assignment / deadline,Pentagon staff,"""Suspense is Friday.""",any,,track D model
+Murder board,,jargon,Rehearsal grilling before testimony,"staff, witnesses","""Murder board at oh-seven-hundred.""",any,,track D model
+Front office,,jargon,Senior official's staff,Pentagon staff,"""The front office wants it softer.""",any,,track D model
+Glomar,Neither confirm nor deny,jargon,Official non-answer,"press officers, the director","""We'd give you a Glomar.""",any,,track D (Glomar Explorer 1975)
+Track / contact / return,,jargon,Radar or sonar detection,"pilot, CIC, sonar","""Track seven-zero-one-two, no IFF.""",any,,track D model
+Five observables,,jargon,AATIP heuristic of anomalous performance,"Mercer, insiders","""It hit four of the five observables.""",2017-27,,track D: wording unverified
+Circular reporting,,jargon,Same claim returning via several mouths,"skeptics, the director","""That's circular reporting.""",2023-27,,track D (Kirkpatrick SciAm; tier 3/4); not re-opened
+Over-classification,,jargon,Classifying more than rules require,"members of Congress, pilot","""over-classified documents"" (Luna, per transcript)",2023-27,SRC-516,"Fravor ""over classified"" line not found in the part read"
+Signatures,,jargon,"Heat, boom, exhaust, wake",pilot and sensor operators,"""no exhaust plume, no boom""",any,SRC-517,"Verified: Wiggins ""no exhaust plume"""
+Transmedium,,jargon,Moves between air and water without loss,"Mercer, AARO","""It went in at four hundred knots and didn't splash.""",2023-27,,track D model
+Hotwash,,jargon,Quick debrief after an event,"Mercer, staff","""Hotwash in ten.""",any,,track D model
+Disclaimer opener,,culture,Official opening that names whose views these are,serving or former officials; Mercer when testifying,"""The views I share are my own"" (Wiggins); ""I speak for myself and no former agency or company"" (Borland), both verbatim",2023-27,SRC-517,"Verified; model the pattern, do not lift"
+No guidance down,,culture,Complaint that reports go up and nothing comes back,"witnesses, the pilot","""We sent information up, but we got no guidance down"" (Nuccetelli, verbatim)",any,SRC-517,Verified; paraphrase
+Nongermane,,jargon,Ruled outside an amendment scope; how UAP amendments die,"Hill staffers, members","""it was named nongermane"" (Burlison, verbatim)",2023-27,SRC-517,Verified
+Article 32,Article 32 preliminary hearing,procedure,UCMJ hearing that reviews probable cause before a case goes to general court-martial,JAGs; the pilot; Mercer,"""the thirty-two""",current,SRC-104,Verify current R.C.M. 405 wording (Q-049)
+preferral,preferral of charges,procedure,"Formal swearing of charges against a service member, the first step of a court-martial",JAGs; command,"""charges were preferred Tuesday""",current,SRC-104,
+PKI,public key infrastructure,technology,"The chain of certificates that lets a signature be traced to a trusted authority (here, DoD PKI)",Mercer; examiner,"""P-K-I""",current,,See X-008
+signed capture block,,technology,"In-book: the signature the pod writes into each recording at capture (invention, X-008)",Mercer; pilot,"""the capture block""",book,,Invention; not a real Navy term
+C2PA,Coalition for Content Provenance and Authenticity,technology,Open standard for signed provenance on media files,Mercer; data scientist,"""C-two-P-A""",current,,F-220
+TFR,temporary flight restriction,procedure,"FAA airspace closure for a period, published as a NOTAM",pilot; Mercer,"""a TFR went up""",current,,Q-049

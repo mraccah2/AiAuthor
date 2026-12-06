@@ -1,0 +1,59 @@
+term,expansion,domain,meaning,who_uses_it,how_it_is_said,period,source_ids,notes
+ODA,Operational Detachment-Alpha,jargon,The 12-man Special Forces A-team,"Mercer, ex-SF peers","""the team""; ""my team""; never ""my squad""",2013-present,,track C S35 (not re-opened by E); unverified
+Team sergeant,18Z operations sergeant,jargon,Senior NCO who runs the ODA,"Mercer, SF peers","""team daddy"" in private, ""team sergeant"" in public",2013-present,,track C [BK]; unverified
+Eighteen-F,18F assistant operations and intelligence sergeant,jargon,The ODA's intelligence NCO,"Mercer, SF peers","said ""eighteen-fox"" or ""eighteen-F""",2017-2021 (Mercer),,"track C S35; ""fox"" pronunciation unverified"
+Eighteen-Bravo,18B weapons sergeant,jargon,ODA weapons specialist (Mercer's first SF job),SF,"""Bravo"" or ""weapons guy""",2013-17,,track C S35 (not re-opened)
+Q Course,Special Forces Qualification Course,jargon,The SF qualification pipeline,"Mercer, SF","""the Q""; ""when I was in the Q""",2011-13,SRC-509;SRC-510,
+SFAS,Special Forces Assessment and Selection,jargon,24-day selection at Camp Mackall,SF,"said ""ess-fass"" [unverified]; ""selection""",2011,SRC-509;SRC-510,
+Robin Sage,Q Course unconventional-warfare exercise,jargon,Four-week culminating exercise in fictional Pineland,SF,"""Robin Sage""; ""out in Pineland""",2013,SRC-509;SRC-510,
+Group,Special Forces Group,jargon,SF brigade-size unit,"Mercer, SF","""First Group""; ""I was in First Group""",2013-17,SRC-504;SRC-505,
+Benning,Fort Benning,period,Infantry OSUT post; named Fort Moore 2023-25,"Mercer, soldiers","Always ""Benning""; may joke about ""Moore""",2008; 2025-,SRC-500,
+Sky Soldiers,173rd Airborne Brigade nickname,jargon,The airborne brigade of his first combat tour,Mercer,"""I was with the Sky Soldiers"" sparingly; more often ""the 173rd"" (""one-seven-three"")",2009-10,SRC-507,"Pronunciation ""one-seventy-third"" vs ""one-seven-three"" unverified"
+SSE,Sensitive site exploitation,jargon,Search and collection of material on an objective,"Mercer, SOF, TECHINT people","""SSE""; ""we did SSE on the compound""",2013-21,,Doctrine name ATP 3-90.15 (contents unread); see procedures/site-exploitation.md
+TECHINT,Technical intelligence,jargon,Exploitation of foreign materiel,"Mercer, analysts","""tech-int""",2018-21,,track C S47 (found only)
+Chain of custody,Evidence custody record,procedure,Unbroken record of who held an item when,"Mercer, lawyers, the physicist","""who's touched it since""; ""I've got custody on it""",all,,Generic; unverified wording
+SDR,Surveillance detection route,jargon,Planned route to reveal followers,Mercer (case officer),"""run an SDR""; ""I'm black"" = no surveillance seen [unverified slang]",2022-27,,[BK]; see procedures/surveillance-and-countersurveillance.md
+Case officer,Clandestine HUMINT officer,jargon,Officer who recruits and runs sources,"Mercer, DIA/CIA","""case officer""; never ""agent"" for himself (agents are the sources)",2022-25,SRC-511;SRC-513,The agent/officer distinction is widely described; unverified this session
+Asset / source,Recruited human source,jargon,The person run by a case officer,Mercer,"""my source""; ""asset"" sounds like TV to him",2022-27,,[BK]
+DCS,Defense Clandestine Service,institutions,DIA's clandestine HUMINT arm,"Mercer, DIA","""DCS""; ""I was DCS""",2022-25,SRC-511;SRC-513;SRC-514,
+DCIPS / GG,Defense Civilian Intelligence Personnel System / General Grade,institutions,Pay system for DIA and OUSD(I&S) civilians including AARO,"Mercer, HR","""a fifteen""; ""GG-fifteen"" on paper",2022-27,SRC-511;SRC-512,Replace GS-15 with GG-15
+AARO,All-domain Anomaly Resolution Office,institutions,DoD's UAP office in OUSD(I&S),everyone,"""AARO"" spoken ""AIR-oh"" [unverified]",2022-27,SRC-512,
+I&S,OUSD(I&S),institutions,Under Secretary of Defense for Intelligence and Security,Pentagon staff,"""I and S""",2019-27,SRC-512,
+UAP,Unidentified anomalous phenomena,jargon,Official term,"insiders, Mercer","""you-ay-pee""; insiders avoid ""UFO"" and ""aliens""",2023-27,SRC-516,track D pattern 7
+NHI,Non-human intelligence,jargon,Origin-neutral insider term,insiders; Mercer avoids it until he knows,"""N-H-I""",2023-27,,track D (Nell S7 tier 4)
+Open session / closed session,,jargon,Public vs classified hearing,"witnesses, members","""I cannot discuss that in an open session."" (Grusch, verbatim)",2023-27,SRC-516,Verified verbatim; model only; do not lift
+Above top secret,,jargon,Popular misconception,insiders correcting outsiders,"""It is a misnomer that there is anything actually above top secret."" (Grusch, verbatim)",any,SRC-516,Verified verbatim
+SCIF,Sensitive Compartmented Information Facility,jargon,Accredited secure room,everyone cleared,"""skiff""; ""take it to the SCIF""",any,SRC-517,"Verified: Borland ""... (SCIF) probably"" (2025); ""skiff"" pronunciation [BK]"
+SAPF,SAP facility,jargon,Secure room accredited for SAP work,program people,"""sap-eff"" [unverified]",any,,track D *
+Read in / read on,,jargon,Granted access to a program,cleared staff,"""Are you read on?""; ""they read me in Tuesday""",any,,track D (Gallaudet 2024 transcript; not re-opened)
+Read out / debrief,,jargon,Formal end of access,cleared staff,"""They read me out the day I left""",any,,track D model
+Bigot list,,jargon,Access roster of a compartment,old hands,"""Is he on the bigot list?""",any,,track D * (verify against DoDM 5205.07)
+PSO,Program Security Officer,jargon,Keeps the access list for a SAP,program staff,"""Call the PSO""",any,,track C S48 (found only)
+Need-to-know,,jargon,Second test for access beyond clearance,everyone cleared,"""Your clearance is fine; you lack need-to-know.""",any,,model line
+Waived SAP,,institutions,USAP reported orally to a few members of Congress,insiders,"""It's waived.""",any,,track D * (verify DoDD 5205.07); load-bearing in ch-32
+Firsthand / secondhand,,jargon,Sorting of witness knowledge,"Mercer, Grusch-type witnesses","""the people with the firsthand knowledge"" (Grusch, verbatim)",2023-27,SRC-516,Verified verbatim
+Administrative terrorism,,jargon,Coinage for career-ending paperwork reprisal,a whistleblower character,"""I call it administrative terrorism."" (Grusch, verbatim)",2023-27,SRC-516,Verified; signature line of a real person: do not lift
+Reprisal,,jargon,Retaliation for protected disclosure,"whistleblowers, lawyers","""That's reprisal and you know it.""",any,,model
+Protected disclosure,,jargon,Lawful whistleblower report,lawyers,"""Make it a protected disclosure to the IG.""",any,,track D (Grusch) model
+Stigma,,jargon,Career cost of reporting UAP,pilots,"""The stigma attached to UAP is real and powerful"" (Graves, verbatim)",2023-27,SRC-516,Verified verbatim
+Safety report / HAZREP,Hazard report,jargon,Navy aviation hazard report,the pilot,"""Our squadron submitted a safety report"" (Graves, verbatim)",any,SRC-516,Verified verbatim
+Classified secret or above,,jargon,Status of UAP videos since 2021,pilots,"""Since 2021 all UAP videos are classified as secret or above."" (Graves, verbatim)",2021-27,SRC-516,Verified; why the pilot's copy is a crime
+Not a UFO fanatic,,culture,Witness self-distancing,the pilot,"""I am not like a UFO fanatic."" (Fravor, verbatim)",any,SRC-516,Verified; real signature line: paraphrase only
+Nobody debriefed us,,culture,Witness grievance,the pilot,"""None of my crew were ever questioned."" (Fravor, verbatim)",any,SRC-516,Verified; paraphrase
+Lane / beyond my lane,,jargon,Area of responsibility,"senior NCOs, staff","""I'm not here to go beyond my lane.""",any,SRC-517,"Verified: Wiggins ""I am not here to make claims beyond my lane"""
+BLUF,Bottom line up front,jargon,Briefing opener,Pentagon staff,"""BLUF: we don't know.""",any,,track D model
+Equities,,jargon,An organisation's stake,Pentagon staff,"""Navy has equities here.""",any,,track D model
+Tasker / suspense,,jargon,Assignment / deadline,Pentagon staff,"""Suspense is Friday.""",any,,track D model
+Murder board,,jargon,Rehearsal grilling before testimony,"staff, witnesses","""Murder board at oh-seven-hundred.""",any,,track D model
+Front office,,jargon,Senior official's staff,Pentagon staff,"""The front office wants it softer.""",any,,track D model
+Glomar,Neither confirm nor deny,jargon,Official non-answer,"press officers, the director","""We'd give you a Glomar.""",any,,track D (Glomar Explorer 1975)
+Track / contact / return,,jargon,Radar or sonar detection,"pilot, CIC, sonar","""Track seven-zero-one-two, no IFF.""",any,,track D model
+Five observables,,jargon,AATIP heuristic of anomalous performance,"Mercer, insiders","""It hit four of the five observables.""",2017-27,,track D: wording unverified
+Circular reporting,,jargon,Same claim returning via several mouths,"skeptics, the director","""That's circular reporting.""",2023-27,,track D (Kirkpatrick SciAm; tier 3/4); not re-opened
+Over-classification,,jargon,Classifying more than rules require,"members of Congress, pilot","""over-classified documents"" (Luna, per transcript)",2023-27,SRC-516,"Fravor ""over classified"" line not found in the part read"
+Signatures,,jargon,"Heat, boom, exhaust, wake",pilot and sensor operators,"""no exhaust plume, no boom""",any,SRC-517,"Verified: Wiggins ""no exhaust plume"""
+Transmedium,,jargon,Moves between air and water without loss,"Mercer, AARO","""It went in at four hundred knots and didn't splash.""",2023-27,,track D model
+Hotwash,,jargon,Quick debrief after an event,"Mercer, staff","""Hotwash in ten.""",any,,track D model
+Disclaimer opener,,culture,Official opening that names whose views these are,serving or former officials; Mercer when testifying,"""The views I share are my own"" (Wiggins); ""I speak for myself and no former agency or company"" (Borland), both verbatim",2023-27,SRC-517,"Verified; model the pattern, do not lift"
+No guidance down,,culture,Complaint that reports go up and nothing comes back,"witnesses, the pilot","""We sent information up, but we got no guidance down"" (Nuccetelli, verbatim)",any,SRC-517,Verified; paraphrase
+Nongermane,,jargon,Ruled outside an amendment scope; how UAP amendments die,"Hill staffers, members","""it was named nongermane"" (Burlison, verbatim)",2023-27,SRC-517,Verified

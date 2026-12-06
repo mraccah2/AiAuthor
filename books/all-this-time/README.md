@@ -13,6 +13,15 @@ Imported 2026-12-05. These are inputs, not canon. Each stage decides what to kee
 | `legacy/research-docs/grey-alien-image-origins.md` | Google Doc |
 | `legacy/research-docs/reliable-witnesses-alien-sightings-claims.md` | Google Doc |
 | `legacy/research-docs/uap-and-underground-sites.md` | Google Doc |
+| `legacy/research-docs/subterrestrial-hypothesis.md` | Google Doc 1PTEbqD59c0hki6NjDdDf-4uO_dRDoJHq4_98rDhI4SU: Moshik's Subterrestrial Hypothesis, the book's chosen answer (main text) (tier 5 until traced) |
+| `legacy/research-docs/cth-evidence-dossier-v2.7.md` | Google Doc 1B2nL4nwStXb6JYYw6xvLoapx5AbGt2IcoVmxP46DvF4: CTH/CHH evidence dossier v2.7: quantified scenario, predictions, sources (tier 5 until traced) |
+| `legacy/research-docs/uap-origin-eth-vs-cth.md` | Google Doc 1X_vCFpi7usjpn28gqsXbqMWKuUdncbDXJ_6znQPp3bU: ETH vs CTH comparison (tier 5 until traced) |
+| `legacy/research-docs/sn-disclosure-scenarios.md` | Google Doc 1JCuPYlJ9K13gWiARPqZ0ZDWJOD3wVHg35v8AxdK70X8: Disclosure scenarios and human responses (tier 5 until traced) |
+| `legacy/research-docs/subterranean-neanderthal-evolution-hypotheses.md` | Google Doc 1Ud2Wiwa4Qg7OgQFVAPAFQjf8tMkakLERQIV33zw4B8c: Evolution and morphology (tier 5 until traced) |
+| `legacy/research-docs/subterranean-neanderthal-technological-advancement.md` | Google Doc 16SmNyb431nyMQVhmO1kdO8yQpckApNt_tohXNxo5oWU: Technology advancement (tier 5 until traced) |
+| `legacy/research-docs/neanderthal-cave-survival-hypothesis.md` | Google Doc 10pDuR8CRJlNojg1kWobSnYo0ZN5zO3N8_nqSfGlIYCc: Cave survival (tier 5 until traced) |
+| `legacy/research-docs/report-sn-hypothesis-uap.md` | Google Doc 18SsOS1tpiQ1YrUxm2TiJo7l4-eJvJsS5lVb_-zA7nH8: Report: SN hypothesis and UAP (tier 5 until traced) |
+| `legacy/research-docs/comparative-technological-timeline.md` | Google Doc 1PdhBxpP5Mv6lWm90FSOsz16TUmmwuuZHm7gTcIqTOfE: Older timeline, superseded by the Hardware Plateau in the STH (tier 5 until traced) |
 
 The research docs appear to be AI-generated research reports. Per `templates/research/sources-tiers.md` they count as
 tier 5 until each claim is traced to the real sources they cite. Run `/research all-this-time import <file>` on each.

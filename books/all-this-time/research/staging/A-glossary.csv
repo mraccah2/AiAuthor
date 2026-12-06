@@ -1,0 +1,40 @@
+term,expansion,domain,meaning,who_uses_it,how_it_is_said,period,source_ids,notes
+AARO,All-domain Anomaly Resolution Office,institutions,The Pentagon office (joint with ODNI) that investigates UAP; director reports to DepSecDef and PDDNI,Everyone in the book,"""AH-roh""",2022-,SRC-112;SRC-111,E-glossary also lists it
+Ops,AARO Operations division,institutions,"AARO's Operations office; in the book, home of field investigations",AARO staff,"""Ops""; ""Ops has it""",2025-,SRC-111,Duties of the real division are not public
+Rapid response,Rapid field response,procedure,"The statutory duty to get investigators, kit and transport to a UAP event fast","AARO staff, Mercer","""rapid response""; ""we roll on it""",2022-,SRC-112;SRC-111,
+GENADMIN,General administrative message,jargon,Joint Staff message format; the 2023 one sets UAP reporting and material disposition,"Officers, intel staff","""GEN-admin""; ""per the May 2023 GENADMIN""",2023-,SRC-111,DTG 191452ZMAY23
+DTG,Date-time group,jargon,"Message timestamp like 191452ZMAY23 (day, time Zulu, month, year)",Military,"""one-nine-one-four-five-two Zulu May twenty-three""",current,SRC-111,Spoken form by convention; unverified in a source
+PURSUE,Presidential Unsealing and Reporting System for UAP Encounters,institutions,"DoW-led, ODNI-supported program that reviews and releases UAP files in tranches","Press, officials, characters","""PURSUE""",2026-,SRC-115,
+Tranche,Release tranche,jargon,One batch of PURSUE file releases,"Press, officials","""Release oh-eight""; ""the next tranche""",2026-,SRC-115,
+Governance Board,UAP Governance Board,institutions,"ODNI-led interagency board (FBI, DoD) coordinating UAP response and declassification",Officials,"""the Board""",2026-,SRC-114,
+War,Department of War,institutions,2025-26 styling of the Department of Defense,"Officials, press","""War""; ""the Department""",2025-,SRC-113;SRC-115,
+OCA,Original classification authority,procedure,An official delegated in writing to classify information originally,"Security staff, lawyers","""O-C-A""",current,SRC-108,
+SCG,Security classification guide,procedure,"A written guide, approved personally by an OCA-level official, telling derivative classifiers what is classified","Security staff, program staff","""the guide""; ""S-C-G""",current,SRC-108,Key prop in ch-07
+Derivative classification,,procedure,Marking new material as classified by following a guide or source document,Everyone cleared,"""derivatively classified""",current,SRC-108,
+NDI,National defense information,procedure,The Espionage Act term for information covered by 18 USC 793,"Lawyers, NCIS","""N-D-I""",current,SRC-105;SRC-113,
+Ninety-two,UCMJ Article 92,procedure,Failure to obey a lawful general order or regulation,"JAGs, officers","""a ninety-two""; ""violation of a lawful general order""",current,SRC-106;SRC-107,
+One-thirty-four,UCMJ Article 134 (general article),procedure,"Used, under clause 3, to charge federal crimes such as 18 USC 1924 or 793 at court-martial",JAGs,"""one-thirty-four, clause three""",current,SRC-106;SRC-107,
+Nineteen twenty-four,18 U.S.C. 1924,procedure,Unauthorized removal and retention of classified material; up to 5 years,"JAGs, NCIS","""a nineteen-twenty-four""",current,SRC-104,Heading wording to be checked
+Seven-ninety-three,18 U.S.C. 793,procedure,"Espionage Act section on gathering, retaining or losing defense information","JAGs, NCIS, press","""seven-ninety-three e""",current,SRC-105,
+SECNAVINST 5510.36,Department of the Navy Information Security Program instruction,procedure,The Navy's rulebook for handling classified material; violations charged under Art. 92,"Navy security managers, JAGs","""fifty-five ten""",current,SRC-106,Letter suffix in 2027 unverified
+FNAEB,Field Naval Aviator Evaluation Board,procedure,Board that reviews whether a naval aviator should keep flying,Navy aviators,"""FEE-nab""",current,SRC-110;SRC-109,Pronunciation is aviator slang; unverified in a source
+DoD CAS,DoD Consolidated Adjudication Services,institutions,Office that adjudicates clearances and receives derogatory information,Security managers,"""CAS""",current,SRC-102,
+SAP,Special access program,procedure,Program with security beyond normal classified handling,"Program staff, Hill staff","""sap"" (one word)",current,SRC-101,
+Waived SAP,,procedure,Unacknowledged SAP whose reporting to Congress SecDef has waived; told only to defense-committee leaders,"Program insiders, Hill","""a waived program""",current,SRC-103;SRC-100,E-glossary also lists it
+Unacknowledged,Unacknowledged SAP,procedure,A SAP whose existence is not confirmed to anyone not authorized,Program insiders,"""unacknowledged""; ""we do not acknowledge""",current,SRC-103,
+Big Eight,,jargon,Slang for the chair and ranking member of the four defense committees told of a waived SAP,"Hill staff, program insiders","""the Big Eight""",current,SRC-100,Slang; not in the regulations read. Not the Gang of Eight (covert action)
+SAPCO,SAP Central (or Coordination) Office,institutions,Office that oversees SAPs: DoD SAPCO (single congressional liaison) and each cognizant authority's SAPCO,"Program staff, Hill","""SAP-co""",current,SRC-101;SRC-102,Expansion varies by document
+CA,Cognizant authority,procedure,The component with security responsibility for a SAP,Program staff,"""the CA""",current,SRC-101;SRC-102,
+SAPOC,SAP Oversight Committee,institutions,Senior DoD SAP body chaired by the Deputy Secretary,Senior officials,"""SAP-ock""",current,SRC-101,Pronunciation unverified
+GAM,Government activity manager,procedure,Government official managing assigned SAPs and their overall security (2025 term),Program staff,"""the GAM""",2025-,SRC-102,Older hands say GPM (government program manager)
+PSO,Program security officer,procedure,Full-time security lead for a SAP; decides on violations,Program staff,"""P-S-O""",current,SRC-102,E-glossary also lists it
+CSSO,Contractor SAP security officer,procedure,Contractor's security officer at each contractor SAP facility,Contractor staff,"""C-S-S-O""",2025-,SRC-102,Older term CPSO
+PAR,Program access request,procedure,"Request, filed by someone already accessed, to read a nominee onto a SAP",Program staff,"""put in a PAR""",current,SRC-103,
+SAPIA,SAP indoctrination agreement,procedure,The nondisclosure agreement signed at read-on,Program staff,"""the SAPIA""; ""SAP-ee-ah""",current,SRC-102;SRC-113,Pronunciation unverified
+Umbrella / compartment,,procedure,Tier 1 and tier 2 of the DoD SAP architecture (sub-compartments below),Program staff,"""under the umbrella""",2024-,SRC-101,
+Urgent concern,,procedure,"Statutory complaint by an IC employee to the ICIG, forwarded via the DNI to the intelligence committees","Whistleblowers, lawyers","""file an urgent concern""",current,SRC-123,
+ICIG,Inspector General of the Intelligence Community,institutions,IC-wide inspector general who judges urgent concerns,"Whistleblowers, lawyers","""I-C-I-G""",current,SRC-123,
+Protected communication,,procedure,A service member's lawful communication to Congress or an IG; reprisal barred,"Lawyers, IGs","""protected comm""",current,SRC-119,
+Speech or Debate,Speech or Debate Clause,procedure,"Constitutional immunity for legislative acts, such as reading documents into a committee record","Hill staff, lawyers","""speech or debate""",current,SRC-120,
+Yankee Blue,,culture,Reported fake saucer program used to haze new commanders of Air Force secret programs,"Insiders, press","""Yankee Blue""",2025-,SRC-116;SRC-117,Contested (memo records not found)
+Robertson playbook,,culture,Character slang for the 1953 panel's debunk-and-watch approach,"The mentor (ch-10), Mercer","""the Robertson playbook""",in-world,SRC-118,Invented phrase; the panel is real

@@ -36,7 +36,7 @@ She has seven days to get a living witness home, on foot and by snowmachine, ahe
 
 **Lena (surname to come), 36, the ally.** She is an Iñupiaq search-and-rescue pilot from Utqiaġvik. The missing crewman is her cousin. She knows the ice better than anyone in the book and has no patience for being told what’s out there. She has her own goal, which is to bring him home.
 
-**Danny Pruitt, 29, the third crew member.** He is the freighter’s loadmaster, and he walked away from the crash. What happens to him turns Jo against Sayre.
+**Wade Pruitt, 29, the third crew member.** He is the freighter’s loadmaster, and he walked away from the crash. What happens to him turns Jo against Sayre.
 
 ## How the truth comes out
 
@@ -67,9 +67,9 @@ Each layer is believable when it arrives, and most contain something true. The r
 
 2.  **Stranded.** Something passes under the ice, lit from within. The helicopter loses all power and comes down hard, and its pilot is killed. A storm closes in. Jo and Teague follow the footprints because the prints lead to shelter.
 
-3.  **The station.** In an abandoned Cold War radar station they find Danny alive, his burned hands expertly bandaged. He says a kid carried him. Jo thinks there was a child stowaway.
+3.  **The station.** In an abandoned Cold War radar station they find Wade alive, his burned hands expertly bandaged. He says a kid carried him. Jo thinks there was a child stowaway.
 
-4.  **The rescue.** Sayre arrives with heat, food and medics. He flies Danny out and asks Jo to sign off on ice as the cause. Hours later she’s told Danny died in the crash. She has his pulse in her notebook, timed long after that.
+4.  **The rescue.** Sayre arrives with heat, food and medics. He flies Wade out and asks Jo to sign off on ice as the cause. Hours later she’s told Wade died in the crash. She has his pulse in her notebook, timed long after that.
 
 5.  **The choice.** Jo finds the “child” hiding beneath the station floor, and sees her face. Sayre asks if there is anyone else in the building. Jo looks at him and says no.
 
